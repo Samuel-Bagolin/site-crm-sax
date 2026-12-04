@@ -136,21 +136,22 @@ html[data-vista=ia]{--s-cl:#4ee08a}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}}
 
 /* ===== visão geral do Grupo: o CRM no centro, IA e marketing em volta ===== */
-#v-grupo{--tinta:#17112a;--roxo:#4a03a2;--roxo2:#2c0166;--laranja:#ff7a00;--papel:#f6f2ec;--fio:#e7e1ea;--cinza:#5d5470;font-family:var(--s-corpo);color:var(--tinta);line-height:1.55}
+.s-marca-nome{display:none!important}
+.s-marca{margin-right:22px}
+.s-secoes{display:none!important}
+html{scroll-padding-top:84px}
+#v-grupo{--tinta:#17112a;--roxo:#4a03a2;--roxo-esc:#1d0548;--laranja:#ff7a00;--papel:#f6f2ec;--fio:#e7e1ea;--cinza:#5d5470;font-family:var(--s-corpo);color:var(--tinta);line-height:1.55;overflow-x:clip}
 :where(#v-grupo) :where(h1,h2,h3,h4){font-family:var(--s-disp);letter-spacing:-.025em;line-height:1.04;margin:0;text-wrap:balance}
 :where(#v-grupo) :where(p){margin:0}
-#v-grupo img{max-width:100%;display:block}
-#v-grupo .h-sec{padding-block:clamp(64px,9vw,120px);border-top:1px solid var(--fio)}
-#v-grupo .h-papel{background:var(--papel)}
-#v-grupo .h-rot{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--roxo);margin-bottom:18px}
-#v-grupo .h-rot i{width:8px;height:8px;border-radius:50%;background:var(--laranja)}
-#v-grupo .h-cab{max-width:760px;margin-bottom:clamp(32px,5vw,56px)}
+#v-grupo img,#v-grupo video{max-width:100%;display:block}
+#v-grupo .h-sec{padding-block:clamp(72px,10vw,136px)}
+#v-grupo .h-cab{max-width:780px;margin-bottom:clamp(36px,5vw,60px)}
 #v-grupo .h-cab.meio{margin-inline:auto;text-align:center}
-#v-grupo .h-cab h2{font-size:clamp(32px,4.6vw,58px);font-weight:800}
+#v-grupo .h-cab h2{font-size:clamp(34px,5vw,64px);font-weight:800}
 #v-grupo .h-cab h2 em{font-style:normal;color:var(--roxo)}
 #v-grupo .h-cab p{font-size:clamp(17px,1.5vw,19px);color:var(--cinza);margin-top:18px;max-width:640px}
 #v-grupo .h-cab.meio p{margin-inline:auto}
-#v-grupo .h-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font:700 16px var(--s-corpo);text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s;white-space:nowrap}
+#v-grupo .h-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font:700 16px var(--s-corpo);text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s;white-space:nowrap;border:0;cursor:pointer}
 #v-grupo .h-btn svg{width:19px;height:19px;flex:none}
 #v-grupo .h-btn.lar{background:var(--laranja);color:var(--tinta);box-shadow:0 5px 0 #b85500}
 #v-grupo .h-btn.lar:hover{background:#ff8f26;transform:translateY(-1px)}
@@ -159,222 +160,202 @@ html[data-vista=ia]{--s-cl:#4ee08a}
 #v-grupo .h-btn.vaz:hover{background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1.5px #fff}
 #v-grupo .h-btn.esc{background:var(--tinta);color:#fff}
 #v-grupo .h-btn.esc:hover{background:#000}
-#v-grupo .h-btn.rox{background:var(--roxo);color:#fff}
-#v-grupo .h-btn.rox:hover{background:#3a0285}
+#v-grupo .h-btn.bra{background:#fff;color:var(--roxo)}
+#v-grupo .h-btn.bra:hover{background:#f1e9ff}
 #v-grupo .h-link{display:inline-flex;align-items:center;gap:8px;font:700 16px var(--s-corpo);color:var(--roxo);text-decoration:none}
 #v-grupo .h-link::after{content:"→";transition:transform .2s}
 #v-grupo .h-link:hover::after{transform:translateX(4px)}
-#v-grupo .h-janela{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -30px rgba(23,17,42,.45),0 0 0 1px rgba(23,17,42,.08)}
-#v-grupo .h-janela-barra{display:flex;align-items:center;gap:7px;height:30px;padding:0 12px;background:#efeaf4;border-bottom:1px solid #e2dbea}
-#v-grupo .h-janela-barra i{width:10px;height:10px;border-radius:50%;background:#d6cde2}
-#v-grupo .h-janela-barra span{margin-left:10px;font:500 12px/1 var(--s-corpo);color:#7b7290;background:#fff;border-radius:6px;padding:5px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-#v-grupo .h-janela img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+
+/* entrada ao rolar: sobe, desfoca menos e aparece */
+.js #v-grupo .rv{opacity:0;transform:translateY(34px);filter:blur(6px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1),filter .8s}
+.js #v-grupo .rv.vis{opacity:1;transform:none;filter:none}
+.js #v-grupo .rv.esq{transform:translateX(-40px)}
+.js #v-grupo .rv.dir{transform:translateX(40px)}
+.js #v-grupo .rv.zoom{transform:scale(.92)}
+.js #v-grupo .rv.esq.vis,.js #v-grupo .rv.dir.vis,.js #v-grupo .rv.zoom.vis{transform:none}
 
 /* herói */
-#v-grupo .h-heroi{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 85% -10%,#7a2cff 0%,transparent 60%),radial-gradient(800px 500px at -10% 110%,#ff7a0033 0%,transparent 60%),var(--roxo);color:#fff;padding-block:clamp(56px,8vw,104px) 0}
-#v-grupo .h-heroi::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1.4px,transparent 1.4px);background-size:26px 26px;pointer-events:none}
-#v-grupo .h-heroi .s-wrap{position:relative}
-#v-grupo .h-heroi-txt{max-width:880px;margin-inline:auto;text-align:center}
-#v-grupo .h-heroi .h-rot{color:#ffb878;justify-content:center}
-#v-grupo .h-heroi h1{font-size:clamp(40px,6.6vw,84px);font-weight:800;letter-spacing:-.035em}
-#v-grupo .h-heroi h1 em{font-style:normal;color:var(--laranja)}
-#v-grupo .h-heroi-sub{font-size:clamp(17px,1.7vw,21px);color:rgba(255,255,255,.84);margin:24px auto 0;max-width:680px}
+#v-grupo .h-heroi{position:relative;overflow:hidden;color:#fff;padding-top:clamp(56px,7vw,96px);background:radial-gradient(900px 520px at 80% 0%,#8a3dff 0%,transparent 62%),radial-gradient(700px 520px at 5% 30%,#2b0a78 0%,transparent 60%),linear-gradient(180deg,#4a03a2 0%,#3a0290 55%,#2a016c 100%)}
+#v-grupo .h-heroi::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.3px,transparent 1.3px);background-size:28px 28px;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent 90%);mask-image:linear-gradient(180deg,#000 30%,transparent 90%);pointer-events:none}
+#v-grupo .h-heroi .s-wrap{position:relative;z-index:1}
+#v-grupo .h-estrela{position:absolute;z-index:0;width:var(--t,34px);height:var(--t,34px);color:#ffb35c;pointer-events:none;filter:drop-shadow(0 0 18px rgba(255,140,40,.55))}
+#v-grupo .h-estrela svg{width:100%;height:100%}
+@media (prefers-reduced-motion:no-preference){#v-grupo .h-estrela{animation:hbrilho 4.8s ease-in-out infinite;animation-delay:var(--d,0s)}}
+@keyframes hbrilho{0%,100%{transform:scale(.8) rotate(0);opacity:.55}50%{transform:scale(1.12) rotate(18deg);opacity:1}}
+#v-grupo .h-heroi-txt{max-width:1120px;margin-inline:auto;text-align:center}
+#v-grupo .h-heroi h1{font-size:clamp(36px,5.3vw,78px);font-weight:800;letter-spacing:-.035em;line-height:1}
+#v-grupo .h-heroi h1 span{display:block}
+@media (min-width:700px){#v-grupo .h-heroi h1 span{white-space:nowrap}}
+#v-grupo .h-heroi h1 em{font-style:normal;background:linear-gradient(90deg,#ffb35c,#ff7a00 60%,#ff9d3d);-webkit-background-clip:text;background-clip:text;color:transparent}
+#v-grupo .h-heroi-sub{font-size:clamp(17px,1.7vw,21px);color:rgba(255,255,255,.84);margin:24px auto 0;max-width:640px}
 #v-grupo .h-heroi-ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:34px}
-#v-grupo .h-heroi-trio{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;margin-top:28px;padding:0;list-style:none}
-#v-grupo .h-heroi-trio a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;font:600 14px/1 var(--s-corpo);border:1px solid rgba(255,255,255,.16)}
-#v-grupo .h-heroi-trio a:hover{background:rgba(255,255,255,.18)}
-#v-grupo .h-heroi-trio b{color:#ffb878;font-weight:700}
-#v-grupo .h-heroi-palco{position:relative;max-width:1120px;margin:clamp(44px,6vw,72px) auto 0}
-#v-grupo .h-heroi-palco .h-janela{border-radius:16px 16px 0 0;box-shadow:0 -10px 80px -20px rgba(0,0,0,.5)}
-#v-grupo .h-flut{position:absolute;display:flex;align-items:center;gap:12px;background:#fff;color:var(--tinta);border-radius:14px;padding:12px 16px;box-shadow:0 24px 50px -18px rgba(23,17,42,.55);font-size:14px;line-height:1.3;max-width:270px}
-#v-grupo .h-flut b{display:block;font-size:14.5px}
-#v-grupo .h-flut small{color:var(--cinza);font-size:13px}
-#v-grupo .h-flut .ic{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;flex:none;color:#fff}
-#v-grupo .h-flut .ic svg{width:20px;height:20px}
-#v-grupo .h-flut.a{left:-28px;top:22%}
-#v-grupo .h-flut.b{right:-28px;top:48%}
-@media (prefers-reduced-motion:no-preference){#v-grupo .h-flut{animation:hflut 6s ease-in-out infinite}#v-grupo .h-flut.b{animation-delay:-3s}}
-@keyframes hflut{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+#v-grupo .h-palco{perspective:1600px;margin-top:clamp(44px,6vw,72px)}
 
-/* clientes */
-#v-grupo .h-clientes{background:#fff;padding-block:34px;border-bottom:1px solid var(--fio)}
-#v-grupo .h-clientes .s-wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 40px}
-#v-grupo .h-clientes p{font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#8a8198}
-#v-grupo .h-cli{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--tinta);opacity:.8;transition:opacity .2s}
-#v-grupo .h-cli:hover{opacity:1}
-#v-grupo .h-cli b{font:800 clamp(20px,2.2vw,26px)/1 var(--s-disp);letter-spacing:-.02em}
-#v-grupo .h-cli span{font-size:13px;color:var(--cinza)}
-
-/* plataforma em abas */
-#v-grupo .h-abas{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:6px;border-radius:999px;background:#fff;border:1px solid var(--fio);width:max-content;max-width:100%;margin:0 auto 28px}
+/* player de demonstrações */
+#v-grupo .h-player{position:relative;max-width:1180px;margin-inline:auto;border-radius:26px;padding:12px;background:linear-gradient(180deg,rgba(255,255,255,.34),rgba(255,255,255,.14));border:1px solid rgba(255,255,255,.38);box-shadow:0 50px 120px -40px rgba(10,0,40,.8),inset 0 1px 0 rgba(255,255,255,.4);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transform-origin:50% 0;will-change:transform}
+#v-grupo .h-barra{display:flex;align-items:center;gap:10px;padding:4px 4px 12px}
+#v-grupo .h-abas{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;padding:2px;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}
 #v-grupo .h-abas::-webkit-scrollbar{display:none}
-#v-grupo .h-abas button{position:relative;overflow:hidden;flex:none;border:0;background:none;cursor:pointer;font:600 15px/1 var(--s-corpo);color:var(--cinza);padding:13px 18px;border-radius:999px;transition:background .2s,color .2s}
-#v-grupo .h-abas button:hover{color:var(--tinta);background:#f3eff7}
-#v-grupo .h-abas button[aria-selected=true]{background:var(--roxo);color:#fff}
-#v-grupo .h-abas button .barra{position:absolute;left:14px;right:14px;bottom:5px;height:2px;border-radius:2px;background:rgba(255,255,255,.35);transform-origin:0 50%;transform:scaleX(0)}
-#v-grupo .h-abas button[aria-selected=true] .barra{background:#ffb878}
-#v-grupo .h-painel{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.5fr);gap:clamp(24px,4vw,56px);align-items:center}
-#v-grupo .h-painel[hidden]{display:none}
-#v-grupo .h-painel>*{min-width:0}
-#v-grupo .h-painel h3{font-size:clamp(28px,3vw,40px);font-weight:800}
-#v-grupo .h-painel p{color:var(--cinza);font-size:17px;margin-top:14px}
-#v-grupo .h-painel ul{list-style:none;padding:0;margin:20px 0 26px;display:grid;gap:10px}
-#v-grupo .h-painel li{display:flex;gap:10px;font-size:15.5px;line-height:1.45}
-#v-grupo .h-painel li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--roxo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/12px no-repeat}
-#v-grupo .h-painel .h-tag{display:inline-block;font:700 11px/1 var(--s-corpo);letter-spacing:.12em;text-transform:uppercase;padding:7px 10px;border-radius:6px;background:#efe6fb;color:var(--roxo);margin-bottom:14px}
-#v-grupo .h-painel .h-tag.ia{background:#dcf5e6;color:#0e6b37}
-#v-grupo .h-painel .h-tag.mk{background:#ffe9d4;color:#8a3d00}
-#v-grupo .h-painel video{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;background:#2b0163}
-#v-grupo .h-controles{display:flex;justify-content:center;gap:10px;margin-top:28px}
-#v-grupo .h-controles button{width:46px;height:46px;border-radius:50%;border:1.5px solid #d5cddf;background:#fff;color:var(--tinta);cursor:pointer;display:grid;place-items:center}
-#v-grupo .h-controles button:hover{background:var(--tinta);color:#fff;border-color:var(--tinta)}
-#v-grupo .h-controles svg{width:18px;height:18px}
+#v-grupo .h-abas button{position:relative;overflow:hidden;flex:none;display:inline-flex;align-items:center;gap:8px;border:0;background:rgba(255,255,255,.82);color:var(--tinta);cursor:pointer;font:700 14.5px/1 var(--s-corpo);padding:11px 16px;border-radius:999px;transition:background .2s,box-shadow .2s}
+#v-grupo .h-abas button:hover{background:#fff}
+#v-grupo .h-abas button svg{width:18px;height:18px;flex:none;color:var(--roxo)}
+#v-grupo .h-abas button[aria-selected=true]{background:#fff;box-shadow:0 0 0 2.5px var(--laranja)}
+#v-grupo .h-abas button .barra{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--laranja);transform-origin:0 50%;transform:scaleX(0)}
+#v-grupo .h-ctrl{display:flex;gap:6px;flex:none}
+#v-grupo .h-ctrl button{width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:var(--tinta);cursor:pointer;display:grid;place-items:center;transition:background .2s}
+#v-grupo .h-ctrl button:hover{background:#fff}
+#v-grupo .h-ctrl svg{width:17px;height:17px}
+#v-grupo .h-barra .h-btn{min-height:42px;padding:0 18px;font-size:14.5px;flex:none}
+#v-grupo .h-tela{position:relative;border-radius:16px;overflow:hidden;background:#f3f1f6;aspect-ratio:16/10}
+#v-grupo .h-tela video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;opacity:0;transition:opacity .5s}
+#v-grupo .h-tela video.on{opacity:1}
+#v-grupo .h-tela video.cont{object-fit:contain;object-position:center;background:#2b0163}
+#v-grupo .h-leg{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 8px 4px}
+#v-grupo .h-leg>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;color:#fff;transition:opacity .35s,transform .35s;min-width:0}
+#v-grupo .h-leg.troca>div{opacity:0;transform:translateY(8px)}
+#v-grupo .h-leg b{display:block;font:800 18px/1.2 var(--s-disp);letter-spacing:-.01em}
+#v-grupo .h-leg p{font-size:14.5px;color:rgba(255,255,255,.8)}
+#v-grupo .h-leg a{display:inline-block;color:#ffb878;font-weight:700;font-size:14px;text-decoration:none}
+#v-grupo .h-leg a:hover{text-decoration:underline;text-underline-offset:3px}
+#v-grupo .h-leg .h-ao-vivo{flex:none;display:inline-flex;align-items:center;gap:7px;font:600 11px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.92);color:var(--tinta);padding:8px 11px;border-radius:999px;max-width:none}
+#v-grupo .h-ao-vivo i{width:7px;height:7px;border-radius:50%;background:#e5243b}
 
-/* camadas: o CRM no centro */
-#v-grupo .h-camadas{background:var(--tinta);color:#fff}
-#v-grupo .h-camadas .h-rot{color:#ffb878}
-#v-grupo .h-camadas .h-cab h2 em{color:var(--laranja)}
-#v-grupo .h-camadas .h-cab p{color:rgba(255,255,255,.72)}
-#v-grupo .h-mapa{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:16px;align-items:stretch}
-#v-grupo .h-mapa>*{min-width:0}
-#v-grupo .h-bloco{border-radius:20px;padding:26px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);display:flex;flex-direction:column;gap:12px;text-decoration:none;color:#fff;transition:background .2s,border-color .2s,transform .2s}
-#v-grupo a.h-bloco:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.3);transform:translateY(-2px)}
-#v-grupo .h-bloco small{font:600 11px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
-#v-grupo .h-bloco h3{font-size:26px;font-weight:800}
-#v-grupo .h-bloco p{color:rgba(255,255,255,.72);font-size:15px}
-#v-grupo .h-bloco .h-ir{margin-top:auto;font-weight:700;font-size:14.5px;color:#ffb878}
-#v-grupo .h-bloco.ia h3{color:#4ee08a}
-#v-grupo .h-bloco.mk h3{color:#ffb878}
-#v-grupo .h-bloco.nucleo{background:linear-gradient(160deg,#5b0dc4,var(--roxo) 55%,#33017a);border-color:transparent;box-shadow:0 30px 80px -30px rgba(122,44,255,.7)}
-#v-grupo .h-bloco.nucleo h3{font-size:clamp(30px,3vw,40px)}
-#v-grupo .h-bloco.nucleo p{color:rgba(255,255,255,.86)}
-#v-grupo .h-modulos{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;padding:0;list-style:none}
-#v-grupo .h-modulos li{font-size:13.5px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16)}
-#v-grupo .h-base{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;border-radius:20px;padding:20px 26px;border:1px dashed rgba(255,255,255,.25)}
-#v-grupo .h-base b{font-family:var(--s-disp);font-size:20px}
-#v-grupo .h-base ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-#v-grupo .h-base li{font:500 13px/1 "JetBrains Mono",ui-monospace,monospace;padding:8px 11px;border-radius:8px;background:rgba(255,255,255,.08);color:rgba(255,255,255,.85)}
+/* clientes no pé do herói */
+#v-grupo .h-clientes{position:relative;text-align:center;padding:clamp(56px,7vw,96px) 0 clamp(110px,12vw,170px)}
+#v-grupo .h-clientes h2{font-size:clamp(26px,3.2vw,42px);font-weight:800;max-width:820px;margin-inline:auto}
+#v-grupo .h-clientes ul{list-style:none;padding:0;margin:clamp(30px,4vw,48px) 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+#v-grupo .h-cli{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:250px;padding:22px 30px;border-radius:20px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;transition:background .2s,transform .2s}
+#v-grupo .h-cli:hover{background:rgba(255,255,255,.14);transform:translateY(-3px)}
+#v-grupo .h-cli b{font:800 clamp(24px,2.6vw,32px)/1 var(--s-disp);letter-spacing:-.02em}
+#v-grupo .h-cli span{font-size:13px;color:rgba(255,255,255,.7);letter-spacing:.06em}
+#v-grupo .h-curva{position:absolute;left:-10%;right:-10%;bottom:-2px;height:clamp(60px,8vw,120px);background:var(--papel);border-radius:50% 50% 0 0/100% 100% 0 0}
+
+/* plataforma: cartões que se empilham ao rolar */
+#v-grupo .h-plat{background:var(--papel);padding-top:clamp(24px,4vw,48px)}
+#v-grupo .h-plat-grade{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+#v-grupo .h-plat-grade>nav{position:sticky;top:120px;align-self:start;z-index:5}
+#v-grupo .h-plat-nav{display:flex;flex-direction:column;gap:6px;list-style:none;margin:0;padding:0}
+#v-grupo .h-plat-nav a{white-space:nowrap;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:999px;color:var(--cinza);text-decoration:none;font:700 15px var(--s-corpo);transition:background .25s,color .25s,box-shadow .25s}
+#v-grupo .h-plat-nav a i{width:9px;height:9px;border-radius:50%;background:#cfc6dc;transition:background .25s,transform .25s}
+#v-grupo .h-plat-nav a:hover{color:var(--tinta)}
+#v-grupo .h-plat-nav a.on{background:#fff;color:var(--tinta);box-shadow:0 10px 30px -12px rgba(74,3,162,.35)}
+#v-grupo .h-plat-nav a.on i{background:var(--laranja);transform:scale(1.3)}
+#v-grupo .h-pilha{display:flex;flex-direction:column;gap:clamp(24px,4vh,44px)}
+#v-grupo .h-cartao{position:sticky;top:calc(104px + var(--i) * 18px);min-height:0;border-radius:30px;padding:clamp(26px,3.4vw,46px);color:#fff;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:center;box-shadow:0 -24px 60px -30px rgba(23,17,42,.55);transform-origin:50% 0;background:var(--fundo)}
+#v-grupo .h-cartao::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 400px at 100% 0%,rgba(255,255,255,.14),transparent 60%);pointer-events:none}
+#v-grupo .h-cartao>*{position:relative;min-width:0}
+#v-grupo .h-cartao .selo{grid-column:1/-1;justify-self:end;display:flex;align-items:center;gap:10px;text-align:right;font-size:13px;color:rgba(255,255,255,.75);line-height:1.25}
+#v-grupo .h-cartao .selo b{display:block;color:#fff;font:800 17px var(--s-disp)}
+#v-grupo .h-cartao .selo span.ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.14);color:var(--c2,#ffb878)}
+#v-grupo .h-cartao .selo svg{width:24px;height:24px}
+#v-grupo .h-cartao h3{font-size:clamp(28px,2.6vw,38px);font-weight:800;max-width:15em}
+#v-grupo .h-cartao h3 em{font-style:normal;color:var(--c2,#ffb878)}
+#v-grupo .h-cartao p.l{font-size:16.5px;color:rgba(255,255,255,.8);margin-top:16px;max-width:520px}
+#v-grupo .h-cartao ul{list-style:none;padding:0;margin:20px 0 24px;display:grid;gap:9px}
+#v-grupo .h-cartao li{display:flex;gap:10px;font-size:15.5px;line-height:1.45;color:rgba(255,255,255,.9)}
+#v-grupo .h-cartao li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--c2,#ffb878) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317112a' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/12px no-repeat}
+#v-grupo .h-cartao .acoes{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+#v-grupo .h-cartao .acoes .h-link{color:var(--c2,#ffb878)}
+#v-grupo .h-cartao .nota{font-size:13px;color:rgba(255,255,255,.6);margin-top:16px}
+#v-grupo .h-vis{border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.18);background:#1d0548}
+#v-grupo .h-vis video{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+#v-grupo .h-vis.q video{aspect-ratio:4/3;object-position:center}
+#v-grupo .h-cartao .h-mods{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px;padding:0;list-style:none}
+#v-grupo .h-mods li{font-size:13.5px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18)}
+#v-grupo .h-mods li::before{display:none}
+#v-grupo .h-abre{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#v-grupo .h-abre div{border-radius:16px;padding:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+#v-grupo .h-abre b{display:block;font:800 17px var(--s-disp);margin-bottom:6px}
+#v-grupo .h-abre span{font-size:14px;color:rgba(255,255,255,.75)}
 
 /* módulos do CRM */
-#v-grupo .h-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--fio);border-left:1px solid var(--fio)}
-#v-grupo .h-mod{padding:28px 26px;border-right:1px solid var(--fio);border-bottom:1px solid var(--fio);background:#fff;transition:background .2s}
-#v-grupo .h-mod:hover{background:#faf7fd}
-#v-grupo .h-mod .n{font:500 12px/1 "JetBrains Mono",ui-monospace,monospace;color:var(--laranja);letter-spacing:.1em}
-#v-grupo .h-mod h3{font-size:22px;font-weight:800;margin:12px 0 8px}
+#v-grupo .h-crm{background:#fff}
+#v-grupo .h-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#v-grupo .h-mod{position:relative;padding:28px 26px;border-radius:22px;background:var(--papel);overflow:hidden;transition:transform .3s,box-shadow .3s,background .3s}
+#v-grupo .h-mod::after{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,0,.22),transparent 65%);opacity:0;transition:opacity .3s}
+#v-grupo .h-mod:hover{transform:translateY(-4px);background:#fff;box-shadow:0 24px 50px -24px rgba(74,3,162,.35),0 0 0 1px var(--fio)}
+#v-grupo .h-mod:hover::after{opacity:1}
+#v-grupo .h-mod .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--roxo);color:#fff;margin-bottom:18px}
+#v-grupo .h-mod .ic svg{width:22px;height:22px}
+#v-grupo .h-mod h3{font-size:21px;font-weight:800;margin-bottom:8px}
 #v-grupo .h-mod p{font-size:15px;color:var(--cinza)}
 #v-grupo .h-mais{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;margin-top:32px}
 #v-grupo .h-mais p{color:var(--cinza);max-width:620px}
 
-/* lado a lado: IA, marketing e sites */
-#v-grupo .h-lado{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
-#v-grupo .h-lado.inv>:first-child{order:2}
-#v-grupo .h-lado .h-cab{margin-bottom:0}
-#v-grupo .h-itens{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:0;border-top:1px solid var(--fio)}
-#v-grupo .h-itens li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:16px 0;border-bottom:1px solid var(--fio)}
-#v-grupo .h-itens .n{grid-row:span 2;font:500 12px/1.6 "JetBrains Mono",ui-monospace,monospace;color:var(--laranja)}
-#v-grupo .h-itens b{font-size:17px}
-#v-grupo .h-itens span{font-size:15px;color:var(--cinza)}
-#v-grupo .h-ctas{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
-#v-grupo .h-ia{background:#0c2a1a;color:#fff}
-#v-grupo .h-ia .h-rot{color:#4ee08a}
-#v-grupo .h-ia .h-rot i{background:#4ee08a}
-#v-grupo .h-ia .h-cab h2 em{color:#4ee08a}
-#v-grupo .h-ia .h-cab p,#v-grupo .h-ia .h-itens span{color:rgba(255,255,255,.72)}
-#v-grupo .h-ia .h-itens,#v-grupo .h-ia .h-itens li{border-color:rgba(255,255,255,.14)}
-#v-grupo .h-ia .h-itens .n{color:#4ee08a}
-#v-grupo .h-ia .h-link{color:#4ee08a}
-#v-grupo .h-nota{font-size:13.5px;color:rgba(255,255,255,.6);margin-top:18px}
-#v-grupo .h-video{border-radius:20px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
-#v-grupo .h-video video{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;background:#2b0163}
-#v-grupo .h-mk .h-cab h2 em{color:#e56d00}
-#v-grupo .h-mk .h-itens .n{color:var(--roxo)}
-#v-grupo .h-duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
-#v-grupo .h-duas>div{border-radius:16px;padding:20px;background:#fff;border:1px solid var(--fio)}
-#v-grupo .h-duas h4{font-size:18px;font-weight:800;margin-bottom:8px}
-#v-grupo .h-duas p{font-size:14.5px;color:var(--cinza)}
-
-/* sites e landing pages */
-#v-grupo .h-sites{background:linear-gradient(180deg,#fff 0%,#f3ecfb 100%)}
-#v-grupo .h-telas{position:relative;padding-bottom:12%}
-#v-grupo .h-telas .h-janela.fr{position:absolute;right:-4%;bottom:0;width:62%;transform:rotate(1.5deg)}
-#v-grupo .h-passos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(40px,6vw,64px);padding:0;list-style:none;counter-reset:p}
-#v-grupo .h-passos li{counter-increment:p;padding:20px;border-radius:16px;background:#fff;border:1px solid var(--fio);font-size:15px;color:var(--cinza)}
-#v-grupo .h-passos li::before{content:counter(p,decimal-leading-zero);display:block;font:500 12px/1 "JetBrains Mono",ui-monospace,monospace;color:var(--laranja);margin-bottom:12px}
-#v-grupo .h-passos b{display:block;color:var(--tinta);font-size:16.5px;margin-bottom:6px}
-
-/* segmentos */
-#v-grupo .h-segs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
-#v-grupo .h-seg{display:flex;flex-direction:column;height:100%;border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--fio);text-decoration:none;color:var(--tinta);transition:transform .2s,box-shadow .2s}
-#v-grupo .h-seg:hover{transform:translateY(-3px);box-shadow:0 24px 50px -24px rgba(23,17,42,.35)}
-#v-grupo .h-seg img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-bottom:1px solid var(--fio)}
-#v-grupo .h-seg div{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
-#v-grupo .h-seg b{font-family:var(--s-disp);font-size:19px;letter-spacing:-.01em}
-#v-grupo .h-seg span{font-size:14px;color:var(--cinza)}
-#v-grupo .h-seg.outro{background:var(--roxo);color:#fff;border-color:transparent;justify-content:space-between;padding:22px}
-#v-grupo .h-seg.outro div{padding:0}
-#v-grupo .h-seg.outro b{font-size:24px}
-#v-grupo .h-seg.outro span{color:rgba(255,255,255,.8);font-size:15px}
-#v-grupo .h-seg.outro em{font-style:normal;font-weight:700;color:#ffb878;margin-top:16px}
-#v-grupo .h-seg.cs{background:var(--papel)}
-#v-grupo .h-segs>li:last-child{grid-column:span 2}
-#v-grupo .h-seg.cs div{justify-content:center}
-
-/* plataforma aberta */
-#v-grupo .h-abertas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-#v-grupo .h-aberta{padding:24px;border-radius:18px;border:1px solid var(--fio);background:#fff}
-#v-grupo .h-aberta .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#efe6fb;color:var(--roxo);margin-bottom:16px}
-#v-grupo .h-aberta .ic svg{width:22px;height:22px}
-#v-grupo .h-aberta h3{font-size:19px;font-weight:800;margin-bottom:8px}
-#v-grupo .h-aberta p{font-size:14.5px;color:var(--cinza)}
+/* segmentos rolando */
+#v-grupo .h-segs{position:relative;overflow:hidden;color:#fff;background:linear-gradient(180deg,#2a016c,#4a03a2)}
+#v-grupo .h-segs .h-cab h2{color:#fff}
+#v-grupo .h-segs .h-cab h2 em{color:var(--laranja)}
+#v-grupo .h-segs .h-cab p{color:rgba(255,255,255,.78)}
+#v-grupo .h-trilho{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;padding:10px max(16px,calc((100vw - var(--s-max))/2 + var(--s-pad))) 30px;cursor:grab;user-select:none;-webkit-user-select:none;overscroll-behavior-x:contain}
+#v-grupo .h-trilho::-webkit-scrollbar{display:none}
+#v-grupo .h-trilho.arrastando{cursor:grabbing}
+#v-grupo .h-seg{flex:0 0 clamp(260px,26vw,340px);display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:#fff;color:var(--tinta);text-decoration:none;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);transition:transform .3s}
+#v-grupo .h-seg:hover{transform:translateY(-6px) rotate(-.6deg)}
+#v-grupo .h-seg img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top left;pointer-events:none;-webkit-user-drag:none}
+#v-grupo .h-seg div{padding:16px 18px 20px;border-top:4px solid var(--c,#4a03a2)}
+#v-grupo .h-seg b{display:block;font:800 19px/1.2 var(--s-disp);letter-spacing:-.01em}
+#v-grupo .h-seg span{display:block;font-size:14px;color:var(--cinza);margin-top:4px}
+#v-grupo .h-seg-ctrl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:8px}
+#v-grupo .h-seg-ctrl .bts{display:flex;gap:8px}
+#v-grupo .h-seg-ctrl button{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center}
+#v-grupo .h-seg-ctrl button:hover{background:rgba(255,255,255,.12)}
+#v-grupo .h-seg-ctrl svg{width:18px;height:18px}
+#v-grupo .h-outro{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin-top:clamp(36px,5vw,56px);padding:clamp(22px,3vw,32px);border-radius:24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+#v-grupo .h-outro b{font:800 clamp(22px,2.4vw,30px)/1.15 var(--s-disp)}
+#v-grupo .h-outro p{color:rgba(255,255,255,.78);margin-top:6px;max-width:560px}
 
 /* dúvidas */
+#v-grupo .h-duv{background:var(--papel)}
 #v-grupo .h-faq{max-width:860px;margin:0 auto}
-#v-grupo .h-faq details{border-bottom:1px solid var(--fio)}
+#v-grupo .h-faq details{border-bottom:1px solid #ddd5e3}
 #v-grupo .h-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font:700 clamp(17px,1.6vw,20px)/1.3 var(--s-disp);letter-spacing:-.01em}
 #v-grupo .h-faq summary::-webkit-details-marker{display:none}
-#v-grupo .h-faq summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#f3eff7;color:var(--roxo);font:500 22px/1 var(--s-corpo);transition:transform .2s}
-#v-grupo .h-faq details[open] summary::after{transform:rotate(45deg)}
+#v-grupo .h-faq summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--roxo);font:500 22px/1 var(--s-corpo);transition:transform .25s,background .25s,color .25s}
+#v-grupo .h-faq details[open] summary::after{transform:rotate(45deg);background:var(--roxo);color:#fff}
 #v-grupo .h-faq details p{padding:0 50px 22px 0;color:var(--cinza);font-size:16px}
 #v-grupo .h-faq a{color:var(--roxo);text-underline-offset:3px}
 
 /* chamada final */
-#v-grupo .h-fim{position:relative;overflow:hidden;background:var(--laranja);color:var(--tinta);padding-block:clamp(64px,8vw,104px)}
-#v-grupo .h-fim .s-wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:32px;align-items:center}
+#v-grupo .h-fim{position:relative;overflow:hidden;background:var(--laranja);color:var(--tinta)}
+#v-grupo .h-fim .s-wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:32px;align-items:end}
+#v-grupo .h-fim-txt{padding-block:clamp(64px,8vw,104px)}
 #v-grupo .h-fim h2{font-size:clamp(34px,5vw,64px);font-weight:800}
 #v-grupo .h-fim p{font-size:clamp(17px,1.6vw,20px);margin:18px 0 30px;max-width:560px}
-#v-grupo .h-fim img{width:100%;max-width:300px;height:auto;margin-inline:auto;margin-bottom:calc(-1 * clamp(64px,8vw,104px))}
+#v-grupo .h-fim img{width:100%;max-width:330px;height:auto;margin:0 auto;align-self:end}
 
 @media (max-width:1100px){
-  #v-grupo .h-mapa{grid-template-columns:1fr 1fr}
-  #v-grupo .h-bloco.nucleo{grid-column:1/-1;order:-1}
-  #v-grupo .h-segs,#v-grupo .h-abertas{grid-template-columns:repeat(3,minmax(0,1fr))}
-  #v-grupo .h-flut.a{left:12px}#v-grupo .h-flut.b{right:12px}
+  #v-grupo .h-plat-grade{grid-template-columns:minmax(0,1fr)}
+  #v-grupo .h-plat-grade>nav{top:70px}
+  #v-grupo .h-plat-nav{flex-direction:row;overflow-x:auto;scrollbar-width:none;background:rgba(246,242,236,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:8px 0;margin-inline:calc(-1 * var(--s-pad));padding-inline:var(--s-pad)}
+  #v-grupo .h-plat-nav::-webkit-scrollbar{display:none}
+  #v-grupo .h-plat-nav a{flex:none}
+  #v-grupo .h-cartao{top:calc(140px + var(--i) * 14px)}
+  #v-grupo .h-grade{grid-template-columns:1fr 1fr}
 }
 @media (max-width:900px){
-  #v-grupo .h-painel,#v-grupo .h-lado{grid-template-columns:1fr}
-  #v-grupo .h-lado.inv>:first-child{order:0}
-  #v-grupo .h-grade{grid-template-columns:1fr 1fr}
-  #v-grupo .h-passos{grid-template-columns:1fr 1fr}
-  #v-grupo .h-segs,#v-grupo .h-abertas{grid-template-columns:1fr 1fr}
+  #v-grupo .h-cartao{grid-template-columns:minmax(0,1fr);position:relative;top:auto;min-height:0}
+  #v-grupo .h-cartao .selo{justify-self:start;text-align:left;flex-direction:row-reverse}
+  #v-grupo .h-barra{flex-wrap:wrap}
+  #v-grupo .h-abas{order:3;flex-basis:100%}
+  #v-grupo .h-barra .h-btn{margin-left:auto}
   #v-grupo .h-fim .s-wrap{grid-template-columns:1fr}
-  #v-grupo .h-fim img{max-width:220px;margin-top:8px}
-  #v-grupo .h-abas{margin-inline:0;justify-content:flex-start}
-  #v-grupo .h-segs>li:last-child{grid-column:1/-1}
+  #v-grupo .h-fim-txt{padding-bottom:8px}
+  #v-grupo .h-fim img{max-width:240px}
 }
 @media (max-width:620px){
   #v-grupo .h-heroi-ctas .h-btn{width:100%}
-  #v-grupo .h-flut{display:none}
-  #v-grupo .h-mapa{grid-template-columns:1fr}
-  #v-grupo .h-grade,#v-grupo .h-passos,#v-grupo .h-duas,#v-grupo .h-abertas{grid-template-columns:1fr}
-  #v-grupo .h-segs{grid-template-columns:1fr 1fr;gap:10px}
-  #v-grupo .h-seg div{padding:12px}
-  #v-grupo .h-seg b{font-size:16px}
-  #v-grupo .h-seg span{font-size:13px}
-  #v-grupo .h-segs>li:last-child{grid-column:1/-1}
+  #v-grupo .h-player{padding:8px;border-radius:20px}
+  #v-grupo .h-tela{aspect-ratio:4/3}
+  #v-grupo .h-leg{padding:10px 4px 4px}
+  #v-grupo .h-leg .h-ao-vivo{display:none}
+  #v-grupo .h-barra .h-btn{display:none}
+  #v-grupo .h-grade,#v-grupo .h-abre{grid-template-columns:1fr}
   #v-grupo .h-faq details p{padding-right:0}
-  #v-grupo .h-telas{padding-bottom:16%}
-  #v-grupo .h-abas button{padding:12px 14px;font-size:14px}
+  #v-grupo .h-cli{min-width:0;width:100%}
+  #v-grupo .h-outro .h-btn{width:100%}
 }
+@media (prefers-reduced-motion:reduce){.js #v-grupo .rv{opacity:1;transform:none;filter:none;transition:none}}
 
 /* ===== cada solução (estilos originais, valendo só dentro da sua área) ===== */
 #v-agencia{color-scheme:dark;
@@ -1371,259 +1352,193 @@ html,body{overflow-x:clip}
 <!-- ===================== GRUPO ===================== -->
 <div class="vista" id="v-grupo">
 <section class="h-heroi" id="g-inicio">
+  <span class="h-estrela" style="left:6%;top:120px;--t:42px" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.7 6.4 5.6 11.3 12 12-6.4.7-11.3 5.6-12 12-.7-6.4-5.6-11.3-12-12C6.4 11.3 11.3 6.4 12 0Z"/></svg></span>
+  <span class="h-estrela" style="right:8%;top:70px;--t:26px;--d:-1.6s" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.7 6.4 5.6 11.3 12 12-6.4.7-11.3 5.6-12 12-.7-6.4-5.6-11.3-12-12C6.4 11.3 11.3 6.4 12 0Z"/></svg></span>
+  <span class="h-estrela" style="right:4%;top:560px;--t:46px;--d:-3s" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.7 6.4 5.6 11.3 12 12-6.4.7-11.3 5.6-12 12-.7-6.4-5.6-11.3-12-12C6.4 11.3 11.3 6.4 12 0Z"/></svg></span>
+  <span class="h-estrela" style="left:3%;top:640px;--t:22px;--d:-2.2s" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.7 6.4 5.6 11.3 12 12-6.4.7-11.3 5.6-12 12-.7-6.4-5.6-11.3-12-12C6.4 11.3 11.3 6.4 12 0Z"/></svg></span>
   <div class="s-wrap">
     <div class="h-heroi-txt">
-      <span class="h-rot"><i></i>Plataforma SAX</span>
-      <h1>O cliente no centro. <em>O CRM</em> no centro de tudo.</h1>
-      <p class="h-heroi-sub">Vendas, atendimento, projetos, financeiro e site numa plataforma só. Em volta dela, a SAX IA e a SAX Agência trabalham em cima dos mesmos dados.</p>
-      <div class="h-heroi-ctas">
+      <h1 class="rv"><span>O cliente no centro.</span><span><em>O CRM</em> no centro de tudo.</span></h1>
+      <p class="h-heroi-sub rv">Vendas, atendimento, projetos, financeiro e site numa plataforma só. Em volta dela, a SAX IA e a SAX Agência trabalham em cima dos mesmos dados.</p>
+      <div class="h-heroi-ctas rv">
         <a class="h-btn lar" href="https://wa.me/5541991998738?text=Oi%21%20Vi%20o%20site%20do%20Grupo%20SAX%20e%20quero%20conhecer%20o%20SAX%20CRM." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Falar com a SAX</a>
-        <a class="h-btn vaz" href="#g-plataforma">Ver a plataforma</a>
-      </div>
-      <ul class="h-heroi-trio">
-        <li><a href="/crm/"><b>CRM</b> vendas, atendimento e gestão</a></li>
-        <li><a href="/ia/"><b>IA</b> agentes que trabalham</a></li>
-        <li><a href="/agencia/"><b>Marketing</b> anúncios e campanhas</a></li>
-      </ul>
-    </div>
-    <div class="h-heroi-palco rv">
-      <div class="h-janela"><div class="h-janela-barra"><i></i><i></i><i></i><span>app.gruposax.com.br/crm</span></div><img src="/assets/plataforma/negocios.webp" width="1600" height="1000" alt="Tela de Negócios do SAX CRM com o funil de vendas em colunas" decoding="async" fetchpriority="high"></div>
-      <div class="h-flut a" aria-hidden="true"><span class="ic" style="background:#25d366"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg></span><span><b>Lead novo no WhatsApp</b><small>entrou direto no funil</small></span></div>
-      <div class="h-flut b" aria-hidden="true"><span class="ic" style="background:#4a03a2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4M16 2v4M3 10h18"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="m9 16 2 2 4-4"/></svg></span><span><b>Próximo passo criado</b><small>pela automação, na agenda</small></span></div>
-    </div>
-  </div>
-</section>
-
-<section class="h-clientes" aria-label="Quem usa o SAX">
-  <div class="s-wrap">
-    <p>Quem já usa o SAX</p>
-    <a class="h-cli" href="https://www.akgimoveis.com.br/" target="_blank" rel="noopener"><b>AKG Imóveis</b><span>imobiliária</span></a>
-    <a class="h-cli" href="https://opudimperfeito.online/" target="_blank" rel="noopener"><b>O Pudim Perfeito</b><span>doceria</span></a>
-  </div>
-</section>
-
-<section class="h-sec h-papel" id="g-plataforma">
-  <div class="s-wrap">
-    <div class="h-cab meio rv">
-      <span class="h-rot"><i></i>Conheça a plataforma</span>
-      <h2>Uma plataforma. <em>Todo o caminho</em> do cliente.</h2>
-      <p>Do primeiro contato à renovação: veja como cada parte do SAX trabalha. As telas abaixo são do sistema de verdade, com dados de demonstração.</p>
-    </div>
-    <div class="h-abas" role="tablist" aria-label="Partes da plataforma">
-      <button type="button" role="tab" aria-selected="true" aria-controls="hp-vendas" id="ht-vendas">Vendas<span class="barra"></span></button>
-      <button type="button" role="tab" aria-selected="false" aria-controls="hp-conversas" id="ht-conversas">Conversas<span class="barra"></span></button>
-      <button type="button" role="tab" aria-selected="false" aria-controls="hp-propostas" id="ht-propostas">Propostas<span class="barra"></span></button>
-      <button type="button" role="tab" aria-selected="false" aria-controls="hp-projetos" id="ht-projetos">Projetos e CS<span class="barra"></span></button>
-      <button type="button" role="tab" aria-selected="false" aria-controls="hp-financeiro" id="ht-financeiro">Financeiro<span class="barra"></span></button>
-      <button type="button" role="tab" aria-selected="false" aria-controls="hp-automacoes" id="ht-automacoes">Automações<span class="barra"></span></button>
-      <button type="button" role="tab" aria-selected="false" aria-controls="hp-ia" id="ht-ia">IA<span class="barra"></span></button>
-      <button type="button" role="tab" aria-selected="false" aria-controls="hp-marketing" id="ht-marketing">Marketing<span class="barra"></span></button>
-    </div>
-
-    <div class="h-painel" role="tabpanel" id="hp-vendas" aria-labelledby="ht-vendas">
-      <div><span class="h-tag">SAX CRM</span><h3>Funil de vendas que mostra onde está o dinheiro.</h3><p>Leads entram pelo WhatsApp, Instagram, site, landing page ou integração e viram negócios num quadro que a equipe inteira entende.</p>
-        <ul><li>Funis e etapas do seu jeito, com campos obrigatórios por etapa</li><li>Rodízio de leads e temperatura quente, morna ou fria</li><li>Filtros salvos, edição em massa e indicadores no topo</li></ul>
-        <a class="h-link" href="/crm/">Conhecer o SAX CRM</a></div>
-      <div class="h-janela"><div class="h-janela-barra"><i></i><i></i><i></i><span>Negócios</span></div><img src="/assets/plataforma/negocios.webp" width="1600" height="1000" alt="Quadro de negócios do SAX CRM" loading="lazy" decoding="async"></div>
-    </div>
-    <div class="h-painel" role="tabpanel" id="hp-conversas" aria-labelledby="ht-conversas" hidden>
-      <div><span class="h-tag">SAX CRM</span><h3>WhatsApp, Instagram e Messenger numa tela só.</h3><p>Todas as conversas da empresa num lugar, com setores, responsáveis e o histórico do cliente ao lado. Ninguém responde no escuro.</p>
-        <ul><li>Vários números de WhatsApp com setores e filas</li><li>Fluxos de atendimento, respostas rápidas e SLA da primeira resposta</li><li>Contato novo vira lead, cliente da base vai para quem cuida dele</li></ul>
-        <a class="h-link" href="/crm/#whatsapp">Ver as conversas</a></div>
-      <div class="h-janela"><div class="h-janela-barra"><i></i><i></i><i></i><span>Conversas</span></div><img src="/assets/pagina/crm-0019a076ae.webp" width="1200" height="767" alt="Tela de Conversas do SAX CRM com WhatsApp" loading="lazy" decoding="async"></div>
-    </div>
-    <div class="h-painel" role="tabpanel" id="hp-propostas" aria-labelledby="ht-propostas" hidden>
-      <div><span class="h-tag">SAX CRM</span><h3>Proposta com cara de página, aceite com um clique.</h3><p>Monte a proposta comercial no próprio negócio e mande um link. O cliente abre, aprova, paga e assina sem sair dali.</p>
-        <ul><li>Capa, blocos de texto, imagens, vídeo e apresentação</li><li>Produtos e serviços separados, com ou sem valor de cada item</li><li>Aviso quando o cliente abre, aceite com CPF ou CNPJ e contrato para assinar</li></ul>
-        <a class="h-link" href="/crm-para-empresas/">Ver para empresas de serviço</a></div>
-      <div class="h-janela"><div class="h-janela-barra"><i></i><i></i><i></i><span>Proposta comercial</span></div><img src="/assets/plataforma/proposta.webp" width="1600" height="944" alt="Página de proposta comercial gerada pelo SAX CRM" loading="lazy" decoding="async"></div>
-    </div>
-    <div class="h-painel" role="tabpanel" id="hp-projetos" aria-labelledby="ht-projetos" hidden>
-      <div><span class="h-tag">SAX CRM</span><h3>Venda ganha vira projeto. Cliente acompanhado vira renovação.</h3><p>No ganho, cada produto vendido abre um projeto de implantação. Depois, o mesmo card segue no acompanhamento contínuo.</p>
-        <ul><li>Onboarding e ongoing com checklist por etapa</li><li>Saúde do projeto, tickets e atividades por produto</li><li>Pesquisas NPS e CSAT enviadas pelo WhatsApp</li></ul>
-        <a class="h-link" href="/melhor-crm-para-customer-success/">Ver para Customer Success</a></div>
-      <div class="h-janela"><div class="h-janela-barra"><i></i><i></i><i></i><span>Projetos</span></div><img src="/assets/plataforma/projetos.webp" width="1600" height="1000" alt="Quadro de projetos do SAX CRM" loading="lazy" decoding="async"></div>
-    </div>
-    <div class="h-painel" role="tabpanel" id="hp-financeiro" aria-labelledby="ht-financeiro" hidden>
-      <div><span class="h-tag">SAX CRM</span><h3>Receita recorrente sem planilha paralela.</h3><p>Produto vendido gera as cobranças. MRR, churn e LTV saem calculados, e o financeiro conversa com o card do cliente.</p>
-        <ul><li>A receber, a pagar, plano de contas e centro de custo</li><li>MRR mês a mês, churn de clientes e de receita</li><li>Cobrança de fatura vencida pelo WhatsApp, com link do Asaas</li></ul>
-        <a class="h-link" href="/crm/">Ver o financeiro</a></div>
-      <div class="h-janela"><div class="h-janela-barra"><i></i><i></i><i></i><span>Receita</span></div><img src="/assets/plataforma/receita.webp" width="1600" height="1000" alt="Painel de receita recorrente do SAX CRM" loading="lazy" decoding="async"></div>
-    </div>
-    <div class="h-painel" role="tabpanel" id="hp-automacoes" aria-labelledby="ht-automacoes" hidden>
-      <div><span class="h-tag">SAX CRM</span><h3>A rotina anda sozinha, sem ninguém esquecer o próximo passo.</h3><p>Quando o card muda de etapa, para ou recebe uma atividade, a automação cria a tarefa, avisa o responsável ou manda a mensagem.</p>
-        <ul><li>Gatilhos por etapa, atividade concluída ou card parado</li><li>Atividades com prazo em dias úteis e responsável certo</li><li>Mensagem de WhatsApp para o cliente do card</li></ul>
-        <a class="h-link" href="/crm/#automacao">Ver as automações</a></div>
-      <div class="h-janela"><div class="h-janela-barra"><i></i><i></i><i></i><span>Automações</span></div><img src="/assets/plataforma/automacoes.webp" width="1600" height="1000" alt="Tela de automações do SAX CRM" loading="lazy" decoding="async"></div>
-    </div>
-    <div class="h-painel" role="tabpanel" id="hp-ia" aria-labelledby="ht-ia" hidden>
-      <div><span class="h-tag ia">SAX IA</span><h3>Agentes que atendem, qualificam e registram no CRM.</h3><p>Um agente preparado com o conhecimento da sua empresa responde o cliente, marca o horário e deixa tudo anotado no card.</p>
-        <ul><li>Atendimento no WhatsApp e no site a qualquer hora</li><li>Qualificação, agendamento e follow-up no prazo</li><li>Passa para uma pessoa quando o assunto foge do combinado</li></ul>
-        <a class="h-link" href="/ia/">Conhecer a SAX IA</a></div>
-      <div class="h-video"><video autoplay muted loop playsinline preload="none" poster="/assets/demo-ia.jpg" aria-label="Demonstração: agente de IA atendendo e agendando"><source src="/assets/demo-ia.webm" type="video/webm"><source src="/assets/demo-ia.mp4" type="video/mp4"></video></div>
-    </div>
-    <div class="h-painel" role="tabpanel" id="hp-marketing" aria-labelledby="ht-marketing" hidden>
-      <div><span class="h-tag mk">SAX Agência</span><h3>Anúncios pedidos pelo WhatsApp, contatos direto no funil.</h3><p>Você manda um áudio, confere o resumo e a campanha vai ao ar no Instagram e no Facebook. Quem chama já cai no CRM.</p>
-        <ul><li>Campanha só sai depois do seu CONFIRMO</li><li>A verba vai direto para a Meta, no seu cartão</li><li>Sem fidelidade</li></ul>
-        <a class="h-link" href="/agencia/">Conhecer a SAX Agência</a></div>
-      <div class="h-video"><video autoplay muted loop playsinline preload="none" poster="/assets/demo-agencia.jpg" aria-label="Demonstração: campanha criada pelo WhatsApp"><source src="/assets/demo-agencia.webm" type="video/webm"><source src="/assets/demo-agencia.mp4" type="video/mp4"></video></div>
-    </div>
-    <div class="h-controles">
-      <button type="button" id="hAnt" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-      <button type="button" id="hPausa" aria-label="Pausar troca automática"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
-      <button type="button" id="hProx" aria-label="Próximo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-    </div>
-  </div>
-</section>
-
-<section class="h-sec h-camadas" id="g-camadas">
-  <div class="s-wrap">
-    <div class="h-cab rv">
-      <span class="h-rot"><i></i>Como o Grupo SAX se organiza</span>
-      <h2>O CRM é o centro. <em>IA e marketing</em> trabalham em volta dele.</h2>
-      <p>Os dados do cliente ficam num lugar só. A IA usa esses dados para atender e o marketing usa para trazer e reativar clientes. Comece pelo CRM e some o resto quando fizer sentido.</p>
-    </div>
-    <div class="h-mapa">
-      <a class="h-bloco ia rv" href="/ia/"><small>Solução complementar</small><h3>SAX IA</h3><p>Agentes de atendimento, vendas e operação, preparados com o conhecimento da sua empresa e ligados ao CRM.</p><span class="h-ir">Conhecer a SAX IA →</span></a>
-      <a class="h-bloco nucleo rv" href="/crm/"><small>O centro da plataforma</small><h3>SAX CRM</h3><p>O cadastro único do cliente e tudo o que acontece com ele: venda, conversa, projeto, cobrança e suporte.</p>
-        <ul class="h-modulos"><li>Leads</li><li>Negócios</li><li>Conversas</li><li>Propostas</li><li>Contratos</li><li>Projetos</li><li>Financeiro</li><li>Tickets</li><li>Agenda</li><li>Relatórios</li><li>Site</li></ul>
-        <span class="h-ir">Conhecer o SAX CRM →</span></a>
-      <a class="h-bloco mk rv" href="/agencia/"><small>Solução complementar</small><h3>Marketing</h3><p>A SAX Agência cuida dos anúncios. No CRM, campanhas de WhatsApp e e-mail, pesquisas e landing pages.</p><span class="h-ir">Conhecer a SAX Agência →</span></a>
-      <div class="h-base rv"><b>Dados e integrações</b><ul><li>API aberta</li><li>Webhooks</li><li>Conector do Claude</li><li>Importar e exportar planilha</li><li>Google Agenda e Gmail</li><li>Asaas</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section class="h-sec" id="g-crm">
-  <div class="s-wrap">
-    <div class="h-cab rv">
-      <span class="h-rot"><i></i>SAX CRM</span>
-      <h2>Tudo o que a empresa faz com o cliente, <em>num sistema só</em>.</h2>
-      <p>Cada módulo conversa com os outros. O que a venda registra, o projeto, o financeiro e o suporte já enxergam.</p>
-    </div>
-    <div class="h-grade">
-      <div class="h-mod rv"><span class="n">01</span><h3>Leads e negócios</h3><p>Caixa de leads, rodízio, funis por produto ou canal e quadro com arrastar e soltar.</p></div>
-      <div class="h-mod rv"><span class="n">02</span><h3>Conversas</h3><p>WhatsApp, Instagram Direct e Messenger com setores, fluxos e SLA de atendimento.</p></div>
-      <div class="h-mod rv"><span class="n">03</span><h3>Propostas e contratos</h3><p>Proposta em página, aceite online, link de pagamento e contrato para assinar.</p></div>
-      <div class="h-mod rv"><span class="n">04</span><h3>Projetos e Customer Success</h3><p>Implantação e acompanhamento, checklist, saúde do cliente, NPS e CSAT.</p></div>
-      <div class="h-mod rv"><span class="n">05</span><h3>Financeiro e receita</h3><p>A receber e a pagar, MRR, churn, LTV, centro de custo e cobrança automática.</p></div>
-      <div class="h-mod rv"><span class="n">06</span><h3>Agenda e atividades</h3><p>Lista de atividades, agenda da equipe, Google Agenda e lembretes na hora certa.</p></div>
-      <div class="h-mod rv"><span class="n">07</span><h3>Tickets e chat da equipe</h3><p>Chamados com prazo por prioridade e um chat interno com canais e chamadas.</p></div>
-      <div class="h-mod rv"><span class="n">08</span><h3>Relatórios e metas</h3><p>Gráficos que você monta e arruma, metas comerciais e de Customer Success.</p></div>
-      <div class="h-mod rv"><span class="n">09</span><h3>Processos</h3><p>Páginas de procedimento no estilo Notion, com tarefas que caem na agenda de quem faz.</p></div>
-    </div>
-    <div class="h-mais rv"><p>E ainda: e-mail pelo Gmail, importação de planilha com desfazer, perfis de acesso, verificação em duas etapas e ferramentas de LGPD.</p><a class="h-btn rox" href="/crm/#planos">Ver os planos do CRM</a></div>
-  </div>
-</section>
-
-<section class="h-sec h-ia" id="g-ia">
-  <div class="s-wrap h-lado">
-    <div>
-      <div class="h-cab rv">
-        <span class="h-rot"><i></i>Solução complementar: SAX IA</span>
-        <h2>Uma IA que conhece <em>a sua empresa</em> e trabalha dentro do CRM.</h2>
-        <p>Não é robô de resposta pronta. Modelamos a linguagem com os seus materiais e criamos agentes que consultam, registram, agendam e avisam a equipe.</p>
-      </div>
-      <ul class="h-itens">
-        <li class="rv"><span class="n">01</span><b>Agente de atendimento</b><span>Responde no WhatsApp e no site, envia valores e passa para uma pessoa quando precisa.</span></li>
-        <li class="rv"><span class="n">02</span><b>Agente de vendas</b><span>Qualifica o contato, agenda reunião ou visita e faz o follow-up no prazo.</span></li>
-        <li class="rv"><span class="n">03</span><b>Agente da operação</b><span>Confere dados, monta relatórios e avisa quando algo sai do esperado.</span></li>
-        <li class="rv"><span class="n">04</span><b>Perguntas aos seus dados</b><span>"Quanto vendemos este mês?" e a resposta vem em números.</span></li>
-      </ul>
-      <div class="h-ctas"><a class="h-btn lar" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20um%20agente%20de%20IA%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero um agente</a><a class="h-link" href="/ia/">Ver a SAX IA</a></div>
-      <p class="h-nota">A SAX IA é contratada à parte, por projeto. O valor é combinado depois do diagnóstico.</p>
-    </div>
-    <div class="h-video rv"><video autoplay muted loop playsinline preload="none" poster="/assets/demo-ia.jpg" aria-label="Demonstração: agente de IA atendendo e agendando"><source src="/assets/demo-ia.webm" type="video/webm"><source src="/assets/demo-ia.mp4" type="video/mp4"></video></div>
-  </div>
-</section>
-
-<section class="h-sec h-papel h-mk" id="g-marketing">
-  <div class="s-wrap h-lado inv">
-    <div>
-      <div class="h-cab rv">
-        <span class="h-rot"><i></i>Solução complementar: Marketing</span>
-        <h2>Traga clientes novos e <em>reative quem já comprou</em>.</h2>
-        <p>Os anúncios ficam com a SAX Agência. O relacionamento com a base sai de dentro do CRM, com os dados que você já tem.</p>
-      </div>
-      <div class="h-duas">
-        <div class="rv"><h4>SAX Agência</h4><p>Anúncios no Instagram e no Facebook pedidos pelo WhatsApp. A campanha só sai com o seu CONFIRMO e a verba vai direto para a Meta. Sem fidelidade.</p></div>
-        <div class="rv"><h4>Marketing no CRM</h4><p>Campanhas de WhatsApp em ritmo seguro, e-mail marketing com descadastro, pesquisas NPS e CSAT e landing pages com pixel da Meta e tag do Google.</p></div>
-      </div>
-      <div class="h-ctas" style="margin-top:28px"><a class="h-btn esc" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20anunciar%20com%20a%20SAX%20Ag%C3%AAncia." target="_blank" rel="noopener">Quero anunciar</a><a class="h-link" href="/agencia/">Ver a SAX Agência</a></div>
-    </div>
-    <div class="h-video rv"><video autoplay muted loop playsinline preload="none" poster="/assets/demo-agencia.jpg" aria-label="Demonstração: campanha criada pelo WhatsApp"><source src="/assets/demo-agencia.webm" type="video/webm"><source src="/assets/demo-agencia.mp4" type="video/mp4"></video></div>
-  </div>
-</section>
-
-<section class="h-sec h-sites" id="g-sites">
-  <div class="s-wrap">
-    <div class="h-lado">
-      <div class="h-cab rv">
-        <span class="h-rot"><i></i>Sites e landing pages</span>
-        <h2>Crie sua landing page <em>por dentro do CRM</em>.</h2>
-        <p>Sem contratar outra ferramenta: você monta a página no editor do SAX, clica no texto para escrever e escolhe as seções. Quem preenche o formulário cai direto nos seus leads.</p>
-        <div class="h-ctas" style="margin-top:28px"><a class="h-btn rox" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20criar%20minha%20landing%20page%20pelo%20SAX%20CRM." target="_blank" rel="noopener">Quero minha landing page</a><a class="h-link" href="/crm/#site">Ver o site no CRM</a></div>
-      </div>
-      <div class="h-telas rv">
-        <div class="h-janela"><div class="h-janela-barra"><i></i><i></i><i></i><span>Leads / Landing pages</span></div><img src="/assets/plataforma/lp_editor.webp" width="1600" height="1000" alt="Editor de landing page dentro do SAX CRM" loading="lazy" decoding="async"></div>
-        <div class="h-janela fr"><div class="h-janela-barra"><i></i><i></i><i></i><span>Página no ar</span></div><img src="/assets/plataforma/lp_publica.webp" width="1600" height="1000" alt="Landing page publicada pelo SAX CRM" loading="lazy" decoding="async"></div>
+        <a class="h-btn vaz" href="#g-plataforma">Conhecer a plataforma</a>
       </div>
     </div>
-    <ol class="h-passos">
-      <li class="rv"><b>Escolha o visual</b>Capa moderna escura ou clássica, cores da sua empresa.</li>
-      <li class="rv"><b>Escreva na própria página</b>Clique no título ou no texto e digite. Arraste as seções para mudar a ordem.</li>
-      <li class="rv"><b>Monte o formulário</b>Escolha os campos. O envio vira lead no CRM, com a campanha de origem.</li>
-      <li class="rv"><b>Publique e meça</b>Link pronto, pixel da Meta e tag do Google. O site completo também pode ter domínio próprio.</li>
-    </ol>
-  </div>
-</section>
 
-<section class="h-sec h-papel" id="g-segmentos">
-  <div class="s-wrap">
-    <div class="h-cab rv">
-      <span class="h-rot"><i></i>Segmentos</span>
-      <h2>Atendemos <em>qualquer segmento</em>, seja qual for o seu.</h2>
-      <p>O SAX já chega pronto para os segmentos abaixo, com os termos, funis e telas de cada um. Se o seu não está na lista, o CRM para empresas se adapta a ele.</p>
+    <div class="h-palco">
+      <div class="h-player" id="hPlayer" aria-label="Demonstrações do SAX">
+        <div class="h-barra">
+          <div class="h-abas" role="tablist" aria-label="Escolha a demonstração">
+            <button type="button" role="tab" data-k="vendas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Vendas<span class="barra"></span></button>
+            <button type="button" role="tab" data-k="conversas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>Conversas<span class="barra"></span></button>
+            <button type="button" role="tab" data-k="projetos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="11" rx="1.5"/><rect x="17" y="4" width="4" height="7" rx="1.5"/></svg>Projetos e CS<span class="barra"></span></button>
+            <button type="button" role="tab" data-k="financeiro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Financeiro<span class="barra"></span></button>
+            <button type="button" role="tab" data-k="automacoes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>Automações<span class="barra"></span></button>
+            <button type="button" role="tab" data-k="landing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h8"/></svg>Landing pages<span class="barra"></span></button>
+            <button type="button" role="tab" data-k="ia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4.5"/></svg>SAX IA<span class="barra"></span></button>
+            <button type="button" role="tab" data-k="marketing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a2 2 0 0 0 2 2h2l5 4V5L7 9H5a2 2 0 0 0-2 2Z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>Marketing<span class="barra"></span></button>
+          </div>
+          <div class="h-ctrl">
+            <button type="button" id="hAnt" aria-label="Demonstração anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+            <button type="button" id="hProx" aria-label="Próxima demonstração"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+            <button type="button" id="hPausa" aria-label="Pausar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+          </div>
+          <a class="h-btn esc" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20ver%20uma%20demonstra%C3%A7%C3%A3o%20do%20SAX%20CRM." target="_blank" rel="noopener">Pedir demonstração</a>
+        </div>
+        <div class="h-tela" id="hTela"></div>
+        <div class="h-leg" id="hLeg"><div><b id="hLegT"></b><p id="hLegP"></p><a id="hLegA" href="/crm/"></a></div><span class="h-ao-vivo"><i></i>Sistema de verdade</span></div>
+      </div>
     </div>
-    <ul class="h-segs">
-      <li class="rv"><a class="h-seg" href="/crm-imobiliaria/"><img src="/assets/segmentos/imobiliaria.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Imobiliárias</b><span>Do lead do portal ao contrato.</span></div></a></li>
-      <li class="rv"><a class="h-seg" href="/crm-loja-de-veiculos/"><img src="/assets/segmentos/veiculos.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Lojas de veículos</b><span>Estoque, OLX e venda registrada.</span></div></a></li>
-      <li class="rv"><a class="h-seg" href="/sistema-clinica-odontologica/"><img src="/assets/segmentos/odontologia.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Odontologia</b><span>Agenda, odontograma e orçamento.</span></div></a></li>
-      <li class="rv"><a class="h-seg" href="/sistema-clinica-estetica/"><img src="/assets/segmentos/estetica.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Estética</b><span>Mapa facial, orçamento e retornos.</span></div></a></li>
-      <li class="rv"><a class="h-seg" href="/sistema-psicologia-fonoaudiologia/"><img src="/assets/segmentos/terapia.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Psicologia e fono</b><span>Prontuário, convênios e sessões em grupo.</span></div></a></li>
-      <li class="rv"><a class="h-seg" href="/sistema-barbearia/"><img src="/assets/segmentos/barbearia.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Barbearias</b><span>Agenda online e clube de assinantes.</span></div></a></li>
-      <li class="rv"><a class="h-seg" href="/sistema-restaurante/"><img src="/assets/segmentos/comercio.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Restaurantes e docerias</b><span>Cardápio digital, totem e caixa.</span></div></a></li>
-      <li class="rv"><a class="h-seg" href="/crm-para-empresas/"><img src="/assets/segmentos/empresas.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Empresas de serviço e SaaS</b><span>Propostas, projetos e MRR.</span></div></a></li>
-      <li class="rv"><a class="h-seg" href="/crm-para-ecommerce/"><img src="/assets/segmentos/ecommerce.webp" width="1200" height="767" alt="" loading="lazy" decoding="async"><div><b>E-commerce</b><span>Pedidos, RFM, estoque e carrinho.</span></div></a></li>
-      <li class="rv"><a class="h-seg cs" href="/melhor-crm-para-customer-success/"><div><b>Customer Success</b><span>Onboarding, ongoing, saúde do cliente e churn.</span></div></a></li>
-      <li class="rv"><a class="h-seg outro" href="https://wa.me/5541991998738?text=Oi%21%20Meu%20segmento%20n%C3%A3o%20est%C3%A1%20na%20lista%20do%20site.%20Quero%20saber%20se%20o%20SAX%20atende." target="_blank" rel="noopener"><div><b>Seu segmento não está aqui?</b><span>Conte o que a sua empresa faz e a gente mostra como o SAX fica no seu dia a dia.</span></div><em>Falar com a SAX →</em></a></li>
+  </div>
+
+  <div class="h-clientes s-wrap">
+    <h2 class="rv">Empresas de segmentos diferentes já crescem com o SAX.</h2>
+    <ul>
+      <li class="rv"><a class="h-cli" href="https://www.akgimoveis.com.br/" target="_blank" rel="noopener"><b>AKG Imóveis</b><span>imobiliária</span></a></li>
+      <li class="rv"><a class="h-cli" href="https://opudimperfeito.online/" target="_blank" rel="noopener"><b>O Pudim Perfeito</b><span>doceria</span></a></li>
     </ul>
   </div>
+  <div class="h-curva" aria-hidden="true"></div>
 </section>
 
-<section class="h-sec" id="g-aberta">
+<section class="h-sec h-plat" id="g-plataforma">
   <div class="s-wrap">
-    <div class="h-cab rv">
-      <span class="h-rot"><i></i>Plataforma aberta</span>
-      <h2>Conecta com <em>o que você já usa</em>.</h2>
-      <p>O SAX não prende os seus dados. Outros sistemas leem e escrevem nele, e você leva tudo para uma planilha quando quiser.</p>
+    <div class="h-cab meio rv">
+      <h2>Um CRM no centro. <em>IA e marketing</em> em volta dele.</h2>
+      <p>Os dados do cliente ficam num lugar só. A IA usa esses dados para atender, o marketing usa para trazer e reativar clientes. Comece pelo CRM e some o resto quando fizer sentido.</p>
     </div>
-    <div class="h-abertas">
-      <div class="h-aberta rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span><h3>API e webhooks</h3><p>API documentada para leads, negócios, conversas e mais, e avisos para o seu sistema quando algo muda.</p></div>
-      <div class="h-aberta rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></span><h3>Conector do Claude</h3><p>Converse com o assistente Claude sobre os seus clientes e negócios, com as permissões de quem conectou.</p></div>
-      <div class="h-aberta rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"/><path d="M9 13h6M9 17h6"/></svg></span><h3>Importar e exportar</h3><p>Traga clientes, leads e negócios de outro sistema por planilha, com prévia e desfazer.</p></div>
-      <div class="h-aberta rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Segurança e LGPD</h3><p>Perfis de acesso, verificação em duas etapas e ferramentas para os pedidos dos titulares.</p></div>
+    <div class="h-plat-grade">
+      <nav aria-label="Partes da plataforma"><ul class="h-plat-nav" id="hPlatNav">
+        <li><a href="#p-crm" class="on"><i></i>SAX CRM</a></li>
+        <li><a href="#p-ia"><i></i>SAX IA</a></li>
+        <li><a href="#p-marketing"><i></i>Marketing</a></li>
+        <li><a href="#p-sites"><i></i>Landing pages</a></li>
+        <li><a href="#p-aberta"><i></i>Plataforma aberta</a></li>
+      </ul></nav>
+      <div class="h-pilha" id="hPilha">
+        <article class="h-cartao" id="p-crm" style="--i:0;--fundo:linear-gradient(140deg,#6a14e0 0%,#4a03a2 45%,#24015c 100%);--c2:#ffb878">
+          <div class="selo"><span><b>SAX CRM</b>o centro da plataforma</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="9"/></svg></span></div>
+          <div>
+            <h3>Tudo o que a empresa faz com o cliente, <em>num sistema só</em>.</h3>
+            <p class="l">O cadastro único do cliente e tudo o que acontece com ele: venda, conversa, proposta, projeto, cobrança e suporte.</p>
+            <ul class="h-mods"><li>Leads</li><li>Negócios</li><li>Conversas</li><li>Propostas</li><li>Contratos</li><li>Projetos</li><li>Financeiro</li><li>Tickets</li><li>Agenda</li><li>Relatórios</li><li>Processos</li></ul>
+            <div class="acoes"><a class="h-btn bra" href="/crm/">Conhecer o SAX CRM</a><a class="h-link" href="/crm/#planos">Ver os planos</a></div>
+          </div>
+          <div class="h-vis"><video muted loop playsinline preload="none" autoplay poster="/assets/demos/projetos.jpg" aria-label="Demonstração: projetos no SAX CRM"><source src="/assets/demos/projetos.webm" type="video/webm"><source src="/assets/demos/projetos.mp4" type="video/mp4"></video></div>
+        </article>
+        <article class="h-cartao" id="p-ia" style="--i:1;--fundo:linear-gradient(140deg,#11603a 0%,#0b3b24 50%,#051a10 100%);--c2:#4ee08a">
+          <div class="selo"><span><b>SAX IA</b>solução complementar</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></span></div>
+          <div>
+            <h3>Uma IA que conhece <em>a sua empresa</em> e trabalha dentro do CRM.</h3>
+            <p class="l">Não é robô de resposta pronta. Modelamos a linguagem com os seus materiais e criamos agentes que consultam, registram, agendam e avisam a equipe.</p>
+            <ul><li>Atendimento no WhatsApp e no site a qualquer hora</li><li>Qualificação, agendamento e follow-up no prazo</li><li>Passa para uma pessoa quando o assunto foge do combinado</li></ul>
+            <div class="acoes"><a class="h-btn bra" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20um%20agente%20de%20IA%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero um agente</a><a class="h-link" href="/ia/">Conhecer a SAX IA</a></div>
+            <p class="nota">Contratada à parte, por projeto. O valor é combinado depois do diagnóstico.</p>
+          </div>
+          <div class="h-vis q"><video muted loop playsinline preload="none" autoplay poster="/assets/demo-ia.jpg" aria-label="Demonstração: agente de IA atendendo e agendando"><source src="/assets/demo-ia.webm" type="video/webm"><source src="/assets/demo-ia.mp4" type="video/mp4"></video></div>
+        </article>
+        <article class="h-cartao" id="p-marketing" style="--i:2;--fundo:linear-gradient(140deg,#8a3a00 0%,#4a1c00 50%,#1d0a00 100%);--c2:#ffb35c">
+          <div class="selo"><span><b>Marketing</b>solução complementar</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a2 2 0 0 0 2 2h2l5 4V5L7 9H5a2 2 0 0 0-2 2Z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg></span></div>
+          <div>
+            <h3>Traga clientes novos e <em>reative quem já comprou</em>.</h3>
+            <p class="l">A SAX Agência cuida dos anúncios no Instagram e no Facebook, pedidos pelo WhatsApp. O relacionamento com a base sai de dentro do CRM.</p>
+            <ul><li>A campanha só sai com o seu CONFIRMO, e a verba vai direto para a Meta</li><li>Campanhas de WhatsApp em ritmo seguro e e-mail marketing com descadastro</li><li>Pesquisas NPS e CSAT enviadas pelo WhatsApp</li></ul>
+            <div class="acoes"><a class="h-btn bra" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20anunciar%20com%20a%20SAX%20Ag%C3%AAncia." target="_blank" rel="noopener">Quero anunciar</a><a class="h-link" href="/agencia/">Conhecer a SAX Agência</a></div>
+          </div>
+          <div class="h-vis q"><video muted loop playsinline preload="none" autoplay poster="/assets/demo-agencia.jpg" aria-label="Demonstração: campanha criada pelo WhatsApp"><source src="/assets/demo-agencia.webm" type="video/webm"><source src="/assets/demo-agencia.mp4" type="video/mp4"></video></div>
+        </article>
+        <article class="h-cartao" id="p-sites" style="--i:3;--fundo:linear-gradient(140deg,#2b2a9e 0%,#17166a 50%,#0a0936 100%);--c2:#a9b8ff">
+          <div class="selo"><span><b>Sites e landing pages</b>feitos no CRM</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></span></div>
+          <div>
+            <h3>Crie sua landing page <em>por dentro do CRM</em>.</h3>
+            <p class="l">Sem contratar outra ferramenta: clique no texto para escrever, escolha as seções e veja no computador e no celular. Quem preenche o formulário cai direto nos seus leads.</p>
+            <ul><li>Visual moderno ou clássico, com as cores da sua empresa</li><li>Formulário que vira lead com a campanha de origem</li><li>Pixel da Meta, tag do Google e site completo com domínio próprio</li></ul>
+            <div class="acoes"><a class="h-btn bra" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20criar%20minha%20landing%20page%20pelo%20SAX%20CRM." target="_blank" rel="noopener">Quero minha landing page</a><a class="h-link" href="/crm/#site">Ver o site no CRM</a></div>
+          </div>
+          <div class="h-vis"><video muted loop playsinline preload="none" autoplay poster="/assets/demos/landing.jpg" aria-label="Demonstração: editor de landing page do SAX CRM"><source src="/assets/demos/landing.webm" type="video/webm"><source src="/assets/demos/landing.mp4" type="video/mp4"></video></div>
+        </article>
+        <article class="h-cartao" id="p-aberta" style="--i:4;--fundo:linear-gradient(140deg,#2c1f4a 0%,#17112a 60%,#0b0714 100%);--c2:#ffb878">
+          <div class="selo"><span><b>Plataforma aberta</b>dados e integrações</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span></div>
+          <div>
+            <h3>Conecta com <em>o que você já usa</em>.</h3>
+            <p class="l">O SAX não prende os seus dados. Outros sistemas leem e escrevem nele, e você leva tudo para uma planilha quando quiser.</p>
+            <div class="acoes" style="margin-top:26px"><a class="h-btn bra" href="https://app.gruposax.com.br/desenvolvedores" target="_blank" rel="noopener">Ver a documentação da API</a></div>
+          </div>
+          <div class="h-abre">
+            <div><b>API e webhooks</b><span>Leads, negócios, conversas e mais, com aviso quando algo muda.</span></div>
+            <div><b>Conector do Claude</b><span>Pergunte ao Claude sobre os seus clientes, com as permissões de quem conectou.</span></div>
+            <div><b>Importar e exportar</b><span>Planilha com prévia e desfazer, de qualquer sistema.</span></div>
+            <div><b>Segurança e LGPD</b><span>Perfis de acesso, verificação em duas etapas e pedidos dos titulares.</span></div>
+          </div>
+        </article>
+      </div>
     </div>
-    <div class="h-mais rv"><p>Para quem desenvolve: a documentação da API é pública.</p><a class="h-link" href="https://app.gruposax.com.br/desenvolvedores" target="_blank" rel="noopener">Ver a documentação da API</a></div>
   </div>
 </section>
 
-<section class="h-sec h-papel" id="g-duvidas">
+<section class="h-sec h-crm" id="g-crm">
   <div class="s-wrap">
-    <div class="h-cab meio rv"><span class="h-rot"><i></i>Dúvidas</span><h2>Perguntas <em>frequentes</em>.</h2></div>
-    <div class="h-faq">
+    <div class="h-cab rv">
+      <h2>Cada módulo conversa com <em>os outros</em>.</h2>
+      <p>O que a venda registra, o projeto, o financeiro e o suporte já enxergam. Ninguém precisa perguntar duas vezes para o cliente.</p>
+    </div>
+    <div class="h-grade">
+      <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/></svg></span><h3>Leads e negócios</h3><p>Caixa de leads, rodízio, funis por produto ou canal e quadro com arrastar e soltar.</p></div>
+      <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span><h3>Conversas</h3><p>WhatsApp, Instagram Direct e Messenger com setores, fluxos e SLA de atendimento.</p></div>
+      <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"/></svg></span><h3>Propostas e contratos</h3><p>Proposta em página, aceite online, link de pagamento e contrato para assinar.</p></div>
+      <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="11" rx="1.5"/><rect x="17" y="4" width="4" height="7" rx="1.5"/></svg></span><h3>Projetos e Customer Success</h3><p>Implantação e acompanhamento, checklist, saúde do cliente, NPS e CSAT.</p></div>
+      <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Financeiro e receita</h3><p>A receber e a pagar, MRR, churn, LTV, centro de custo e cobrança automática.</p></div>
+      <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></span><h3>Agenda e atividades</h3><p>Lista de atividades, agenda da equipe, Google Agenda e lembretes na hora certa.</p></div>
+      <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v4a2 2 0 0 0 0 4v4H4v-4a2 2 0 0 0 0-4Z"/></svg></span><h3>Tickets e chat da equipe</h3><p>Chamados com prazo por prioridade e um chat interno com canais e chamadas.</p></div>
+      <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9v9Z"/><path d="M14 3a7 7 0 0 1 7 7h-7Z"/></svg></span><h3>Relatórios e metas</h3><p>Gráficos que você monta e arruma, metas comerciais e de Customer Success.</p></div>
+      <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5a2.5 2.5 0 0 0 0 5H20"/></svg></span><h3>Processos</h3><p>Páginas de procedimento com tarefas que caem na agenda de quem faz.</p></div>
+    </div>
+    <div class="h-mais rv"><p>E ainda: e-mail pelo Gmail, importação de planilha com desfazer, perfis de acesso, verificação em duas etapas e ferramentas de LGPD.</p><a class="h-btn esc" href="/crm/#planos">Ver os planos do CRM</a></div>
+  </div>
+</section>
+
+<section class="h-sec h-segs" id="g-segmentos">
+  <div class="s-wrap">
+    <div class="h-cab rv">
+      <h2>Atendemos <em>qualquer segmento</em>, seja qual for o seu.</h2>
+      <p>O SAX já chega pronto para os segmentos abaixo, com os termos, funis e telas de cada um. Arraste para o lado ou use as setas.</p>
+    </div>
+  </div>
+  <div class="h-trilho" id="hTrilho" aria-label="Segmentos atendidos">
+    <a class="h-seg" href="/crm-imobiliaria/" style="--c:#4a03a2"><img src="/assets/segmentos/imobiliaria.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Imobiliárias</b><span>Do lead do portal ao contrato.</span></div></a>
+    <a class="h-seg" href="/crm-loja-de-veiculos/" style="--c:#1d1530"><img src="/assets/segmentos/veiculos.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Lojas de veículos</b><span>Estoque, OLX e venda registrada.</span></div></a>
+    <a class="h-seg" href="/sistema-clinica-odontologica/" style="--c:#0f6b63"><img src="/assets/segmentos/odontologia.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Odontologia</b><span>Agenda, odontograma e orçamento.</span></div></a>
+    <a class="h-seg" href="/sistema-clinica-estetica/" style="--c:#a3214f"><img src="/assets/segmentos/estetica.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Estética</b><span>Mapa facial, orçamento e retornos.</span></div></a>
+    <a class="h-seg" href="/sistema-psicologia-fonoaudiologia/" style="--c:#3f5f1f"><img src="/assets/segmentos/terapia.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Psicologia e fono</b><span>Prontuário, convênios e sessões em grupo.</span></div></a>
+    <a class="h-seg" href="/sistema-barbearia/" style="--c:#b34700"><img src="/assets/segmentos/barbearia.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Barbearias</b><span>Agenda online e clube de assinantes.</span></div></a>
+    <a class="h-seg" href="/sistema-restaurante/" style="--c:#8a2c0d"><img src="/assets/segmentos/comercio.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Restaurantes e docerias</b><span>Cardápio digital, totem e caixa.</span></div></a>
+    <a class="h-seg" href="/crm-para-empresas/" style="--c:#1e3a8a"><img src="/assets/segmentos/empresas.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Empresas de serviço e SaaS</b><span>Propostas, projetos e MRR.</span></div></a>
+    <a class="h-seg" href="/crm-para-ecommerce/" style="--c:#0f766e"><img src="/assets/segmentos/ecommerce.webp" width="1200" height="767" alt="" loading="lazy" decoding="async"><div><b>E-commerce</b><span>Pedidos, RFM, estoque e carrinho.</span></div></a>
+    <a class="h-seg" href="/melhor-crm-para-customer-success/" style="--c:#ff7a00"><img src="/assets/demos/projetos.jpg" width="1600" height="1000" alt="" loading="lazy" decoding="async"><div><b>Customer Success</b><span>Onboarding, ongoing e churn.</span></div></a>
+  </div>
+  <div class="s-wrap">
+    <div class="h-seg-ctrl">
+      <div class="bts">
+        <button type="button" id="hSegAnt" aria-label="Voltar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button type="button" id="hSegPausa" aria-label="Pausar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+        <button type="button" id="hSegProx" aria-label="Avançar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="h-outro rv">
+      <div><b>Seu segmento não está aqui?</b><p>O CRM para empresas se adapta ao seu processo. Conte o que a sua empresa faz e a gente mostra como o SAX fica no seu dia a dia.</p></div>
+      <a class="h-btn lar" href="https://wa.me/5541991998738?text=Oi%21%20Meu%20segmento%20n%C3%A3o%20est%C3%A1%20na%20lista%20do%20site.%20Quero%20saber%20se%20o%20SAX%20atende." target="_blank" rel="noopener">Falar com a SAX</a>
+    </div>
+  </div>
+</section>
+
+<section class="h-sec h-duv" id="g-duvidas">
+  <div class="s-wrap">
+    <div class="h-cab meio rv"><h2>Perguntas <em>frequentes</em>.</h2></div>
+    <div class="h-faq rv">
       <details><summary>Preciso contratar tudo junto?</summary><p>Não. O SAX CRM funciona sozinho. A SAX IA e a SAX Agência são soluções complementares que você soma quando fizer sentido, e elas aproveitam os dados que já estão no CRM.</p></details>
       <details><summary>O SAX atende o meu segmento?</summary><p>Atende. Imobiliária, loja de veículos, clínicas, barbearia, restaurante, empresas de serviço, SaaS e e-commerce já têm telas próprias. Para os outros segmentos, o CRM para empresas se adapta ao seu processo. <a href="https://wa.me/5541991998738?text=Oi%21%20Quero%20saber%20se%20o%20SAX%20atende%20o%20meu%20segmento." target="_blank" rel="noopener">Conte o seu caso</a>.</p></details>
+      <details><summary>As telas do vídeo são do sistema de verdade?</summary><p>São. Os vídeos foram gravados no SAX CRM com uma empresa de demonstração, com dados fictícios.</p></details>
       <details><summary>Consigo trazer os dados do sistema que uso hoje?</summary><p>Consegue. A importação por planilha mostra uma prévia antes de gravar, junta registros repetidos e tem desfazer. Outros sistemas também podem mandar dados pela API.</p></details>
       <details><summary>Dá para criar landing page e site sem outra ferramenta?</summary><p>Dá. A landing page e o site são montados no editor do próprio CRM, e o formulário já entrega o contato nos seus leads.</p></details>
       <details><summary>Quanto custa?</summary><p>O CRM tem planos mensais, que você vê na <a href="/crm/#planos">página de planos</a>. A SAX IA é orçada por projeto depois do diagnóstico, e na SAX Agência a verba dos anúncios vai direto para a Meta.</p></details>
@@ -1634,47 +1549,130 @@ html,body{overflow-x:clip}
 
 <section class="h-fim">
   <div class="s-wrap">
-    <div class="rv">
+    <div class="h-fim-txt rv">
       <h2>Coloque o cliente no centro da sua empresa.</h2>
       <p>Conte como a sua empresa funciona hoje. A gente mostra o SAX com o seu processo e diz por onde começar.</p>
       <a class="h-btn esc" href="https://wa.me/5541991998738?text=Oi%21%20Vi%20o%20site%20do%20Grupo%20SAX%20e%20quero%20ver%20o%20SAX%20funcionando%20na%20minha%20empresa." target="_blank" rel="noopener">Falar com a SAX no WhatsApp</a>
     </div>
-    <img src="/assets/canguru-fone.webp" width="520" height="648" alt="" loading="lazy" decoding="async">
+    <img class="rv dir" src="/assets/canguru-fone.webp" width="520" height="648" alt="" loading="lazy" decoding="async">
   </div>
 </section>
 
 <script>
 (function(){
-  var abas=[].slice.call(document.querySelectorAll('#v-grupo .h-abas [role=tab]')); if(!abas.length)return;
-  var pausa=document.getElementById('hPausa'), reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var atual=0, parado=reduz, mexeu=false, t0=0, raf=0, DUR=8000, vista=false;
-  function mostrar(i,foco){
-    atual=(i+abas.length)%abas.length;
-    abas.forEach(function(b,k){var on=k===atual;b.setAttribute('aria-selected',on?'true':'false');b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on;b.querySelector('.barra').style.transform='scaleX(0)';});
-    var b=abas[atual]; if(foco)b.focus();
-    var trilho=b.parentNode; trilho.scrollTo({left:b.offsetLeft-trilho.clientWidth/2+b.offsetWidth/2,behavior:'smooth'});
-    var v=document.getElementById(b.getAttribute('aria-controls')).querySelector('video'); if(v&&!reduz){var p=v.play();if(p&&p.catch)p.catch(function(){});}
-    t0=performance.now();
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* ===== player de demonstrações ===== */
+  var D={
+    vendas:{t:'Funil de vendas que mostra onde está o dinheiro',p:'Arraste o negócio de etapa, veja temperatura, valor e o próximo passo de cada cliente.',a:['Conhecer o SAX CRM','/crm/'],v:'/assets/demos/vendas'},
+    conversas:{t:'WhatsApp, Instagram e Messenger numa tela só',p:'A equipe responde de dentro do CRM, com o histórico do cliente ao lado.',a:['Ver as conversas','/crm/#whatsapp'],v:'/assets/demos/conversas'},
+    projetos:{t:'Venda ganha vira projeto de implantação',p:'Onboarding e acompanhamento com checklist, saúde do cliente e NPS.',a:['Ver para Customer Success','/melhor-crm-para-customer-success/'],v:'/assets/demos/projetos'},
+    financeiro:{t:'Receita recorrente sem planilha paralela',p:'MRR, churn e LTV calculados a partir do que foi vendido.',a:['Ver para empresas de serviço','/crm-para-empresas/'],v:'/assets/demos/financeiro'},
+    automacoes:{t:'A rotina anda sozinha',p:'Quando o card muda de etapa ou para, a automação cria a tarefa ou manda a mensagem.',a:['Ver as automações','/crm/#automacao'],v:'/assets/demos/automacoes'},
+    landing:{t:'Landing page feita por dentro do CRM',p:'Edite o texto na própria página e confira no computador e no celular.',a:['Ver o site no CRM','/crm/#site'],v:'/assets/demos/landing'},
+    ia:{t:'Agentes de IA ligados ao CRM',p:'O agente responde, consulta a agenda, marca o horário e registra no card.',a:['Conhecer a SAX IA','/ia/'],v:'/assets/demo-ia',c:1},
+    marketing:{t:'Anúncios pedidos pelo WhatsApp',p:'Você manda um áudio, confere o resumo e a campanha vai ao ar.',a:['Conhecer a SAX Agência','/agencia/'],v:'/assets/demo-agencia',c:1}
+  };
+  var abas=[].slice.call(document.querySelectorAll('#hPlayer .h-abas [role=tab]')), tela=document.getElementById('hTela');
+  if(abas.length&&tela){
+    var leg=document.getElementById('hLeg'), legT=document.getElementById('hLegT'), legP=document.getElementById('hLegP'), legA=document.getElementById('hLegA'), pausa=document.getElementById('hPausa');
+    var atual=-1, parado=false, visivel=true, vids={}, ultimoTempo=0, parada=0;
+    var ICP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>', ICT='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+    abas.forEach(function(b,i){b.id='hAba-'+b.dataset.k;b.setAttribute('aria-controls','hTela');b.addEventListener('click',function(){mostrar(i);});
+      b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();mostrar(atual+1,true);}else if(e.key==='ArrowLeft'){e.preventDefault();mostrar(atual-1,true);}});});
+    tela.setAttribute('role','tabpanel');
+    function video(k){
+      if(vids[k])return vids[k];
+      var d=D[k], v=document.createElement('video');
+      v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.poster=d.v+'.jpg';
+      if(d.c)v.className='cont';
+      v.innerHTML='<source src="'+d.v+'.webm" type="video/webm"><source src="'+d.v+'.mp4" type="video/mp4">';
+      v.addEventListener('ended',function(){if(!parado)mostrar(atual+1);else{v.currentTime=0;}});
+      v.addEventListener('timeupdate',function(){if(abas[atual].dataset.k!==k||!v.duration)return;abas[atual].querySelector('.barra').style.transform='scaleX('+Math.min(1,v.currentTime/v.duration)+')';});
+      tela.appendChild(v); vids[k]=v; return v;
+    }
+    function tocar(v){if(!v||parado||!visivel)return;var p=v.play();if(p&&p.catch)p.catch(function(){});}
+    function mostrar(i,foco){
+      i=(i+abas.length)%abas.length; if(i===atual)return; atual=i;
+      var k=abas[i].dataset.k, d=D[k], v=video(k);
+      abas.forEach(function(b,j){var on=j===i;b.setAttribute('aria-selected',on?'true':'false');b.tabIndex=on?0:-1;if(!on)b.querySelector('.barra').style.transform='scaleX(0)';});
+      tela.setAttribute('aria-labelledby',abas[i].id);
+      Object.keys(vids).forEach(function(n){var x=vids[n];if(n===k){x.classList.add('on');}else{x.classList.remove('on');x.pause();}});
+      try{v.currentTime=0;}catch(e){}
+      tocar(v); parada=Date.now(); ultimoTempo=0;
+      leg.classList.add('troca');
+      setTimeout(function(){legT.textContent=d.t;legP.textContent=d.p;legA.textContent=d.a[0]+' →';legA.href=d.a[1];leg.classList.remove('troca');},220);
+      var trilho=abas[i].parentNode, b=abas[i];
+      var alvo=b.offsetLeft-(trilho.clientWidth-b.offsetWidth)/2; trilho.scrollTo({left:Math.max(0,alvo),behavior:'smooth'});
+      if(foco)b.focus();
+      /* pré-carrega a próxima */
+      var prox=abas[(i+1)%abas.length].dataset.k; setTimeout(function(){video(prox);},1500);
+    }
+    function setPausa(p){parado=p;pausa.innerHTML=p?ICT:ICP;pausa.setAttribute('aria-label',p?'Continuar':'Pausar');var v=vids[abas[atual].dataset.k];if(p){v&&v.pause();}else tocar(v);}
+    pausa.addEventListener('click',function(){setPausa(!parado);});
+    document.getElementById('hAnt').addEventListener('click',function(){mostrar(atual-1);});
+    document.getElementById('hProx').addEventListener('click',function(){mostrar(atual+1);});
+    /* vídeo que não anda (celular em economia de bateria): passa sozinho em 14 s */
+    setInterval(function(){if(parado||!visivel||document.hidden)return;var v=vids[abas[atual].dataset.k];if(!v)return;
+      if(v.currentTime>ultimoTempo+.05){ultimoTempo=v.currentTime;parada=Date.now();}else if(Date.now()-parada>14000){mostrar(atual+1);}},1000);
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){visivel=es[0].isIntersecting;var v=vids[abas[atual].dataset.k];if(!v)return;if(visivel){parada=Date.now();tocar(v);}else v.pause();},{threshold:.2}).observe(tela);}
+    if(reduz)setPausa(true);
+    mostrar(0);
   }
-  function tique(t){
-    raf=requestAnimationFrame(tique);
-    if(parado||mexeu||!vista||document.hidden){t0=t-(parseFloat(abas[atual].dataset.f||0)*DUR);return;}
-    var f=Math.min(1,(t-t0)/DUR); abas[atual].dataset.f=f; abas[atual].querySelector('.barra').style.transform='scaleX('+f+')';
-    if(f>=1){abas[atual].dataset.f=0;mostrar(atual+1);}
+
+  /* ===== o player se endireita ao rolar ===== */
+  var player=document.getElementById('hPlayer');
+  if(player&&!reduz){
+    var rq=0;
+    function inclina(){rq=0;var r=player.getBoundingClientRect(),h=window.innerHeight;var p=Math.min(1,Math.max(0,(h-r.top)/(h*.75)));
+      var ang=(1-p)*12, esc=.93+.07*p; player.style.transform='rotateX('+ang.toFixed(2)+'deg) scale('+esc.toFixed(3)+')';}
+    window.addEventListener('scroll',function(){if(!rq)rq=requestAnimationFrame(inclina);},{passive:true});window.addEventListener('resize',inclina);inclina();
   }
-  function parar(){parado=true;pausa.setAttribute('aria-label','Continuar troca automática');pausa.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';}
-  function seguir(){parado=false;pausa.setAttribute('aria-label','Pausar troca automática');pausa.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';t0=performance.now();}
-  abas.forEach(function(b,k){b.addEventListener('click',function(){abas[k].dataset.f=0;mostrar(k);parar();});
-    b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();mostrar(atual+1,true);parar();}if(e.key==='ArrowLeft'){e.preventDefault();mostrar(atual-1,true);parar();}});});
-  document.getElementById('hAnt').addEventListener('click',function(){mostrar(atual-1);parar();});
-  document.getElementById('hProx').addEventListener('click',function(){mostrar(atual+1);parar();});
-  pausa.addEventListener('click',function(){parado?seguir():parar();});
-  var sec=document.getElementById('g-plataforma');
-  sec.addEventListener('mouseenter',function(){mexeu=true;});sec.addEventListener('mouseleave',function(){mexeu=false;});
-  sec.addEventListener('focusin',function(){mexeu=true;});sec.addEventListener('focusout',function(){mexeu=false;});
-  if('IntersectionObserver' in window){new IntersectionObserver(function(es){vista=es[0].isIntersecting;},{threshold:.25}).observe(sec);}else vista=true;
-  if(reduz)parar();
-  mostrar(0); raf=requestAnimationFrame(tique);
+
+  /* ===== cartões empilhados ===== */
+  var cartoes=[].slice.call(document.querySelectorAll('#hPilha .h-cartao')), nav=[].slice.call(document.querySelectorAll('#hPlatNav a'));
+  if(cartoes.length){
+    if('IntersectionObserver' in window){var ioC=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){nav.forEach(function(a){var on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);if(on&&a.parentNode.parentNode.scrollWidth>a.parentNode.parentNode.clientWidth){var u=a.parentNode.parentNode;u.scrollTo({left:a.parentNode.offsetLeft-16,behavior:'smooth'});}});}});},{rootMargin:'-30% 0px -60% 0px'});
+      cartoes.forEach(function(c){ioC.observe(c);});}
+    if(!reduz){
+      var rq2=0;
+      function empilha(){rq2=0;var largo=window.innerWidth>900;
+        cartoes.forEach(function(c,i){var prox=cartoes[i+1];if(!largo||!prox){c.style.transform='';c.style.filter='';return;}
+          var r=c.getBoundingClientRect(),n=prox.getBoundingClientRect();var a=Math.min(1,Math.max(0,(r.bottom-n.top)/r.height));
+          c.style.transform='scale('+(1-.06*a).toFixed(3)+')';c.style.filter='brightness('+(1-.35*a).toFixed(3)+')';});}
+      window.addEventListener('scroll',function(){if(!rq2)rq2=requestAnimationFrame(empilha);},{passive:true});window.addEventListener('resize',empilha);empilha();
+    }
+  }
+
+  /* ===== segmentos rolando sozinhos, com mouse, arrasto e setas ===== */
+  var tr=document.getElementById('hTrilho');
+  if(tr){
+    var orig=[].slice.call(tr.children);
+    orig.forEach(function(el){var c=el.cloneNode(true);c.setAttribute('aria-hidden','true');c.tabIndex=-1;tr.appendChild(c);});
+    var metade=0, rodando=!reduz, sobre=false, segPausa=document.getElementById('hSegPausa'), pos=0, ultimo=0, emTela=false;
+    function medir(){metade=tr.children[orig.length].offsetLeft-tr.children[0].offsetLeft;}
+    function laco(t){requestAnimationFrame(laco);var dt=ultimo?Math.min(64,t-ultimo):16;ultimo=t;if(!metade)medir();
+      if(rodando&&!sobre&&!arr&&emTela&&!document.hidden){pos=tr.scrollLeft+dt*.045;tr.scrollLeft=pos;}
+      if(metade&&tr.scrollLeft>=metade)tr.scrollLeft-=metade; else if(metade&&tr.scrollLeft<=0)tr.scrollLeft+=metade;}
+    window.addEventListener('resize',medir);
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){emTela=es[0].isIntersecting;},{threshold:0}).observe(tr);}else emTela=true;
+    tr.addEventListener('mouseenter',function(){sobre=true;});tr.addEventListener('mouseleave',function(){sobre=false;});
+    tr.addEventListener('focusin',function(){sobre=true;});tr.addEventListener('focusout',function(){sobre=false;});
+    tr.addEventListener('touchstart',function(){sobre=true;},{passive:true});tr.addEventListener('touchend',function(){setTimeout(function(){sobre=false;},1800);},{passive:true});
+    /* arrastar com o mouse */
+    var arr=false, x0=0, s0=0, moveu=false;
+    tr.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button!==0)return;arr=true;moveu=false;x0=e.clientX;s0=tr.scrollLeft;tr.classList.add('arrastando');});
+    window.addEventListener('pointermove',function(e){if(!arr)return;var dx=e.clientX-x0;if(Math.abs(dx)>4)moveu=true;tr.scrollLeft=s0-dx;});
+    window.addEventListener('pointerup',function(){if(!arr)return;arr=false;tr.classList.remove('arrastando');});
+    tr.addEventListener('click',function(e){if(moveu){e.preventDefault();e.stopPropagation();moveu=false;}},true);
+    tr.addEventListener('dragstart',function(e){e.preventDefault();});
+    function passo(){var c=tr.children[0];return c?c.getBoundingClientRect().width+18:320;}
+    document.getElementById('hSegAnt').addEventListener('click',function(){if(tr.scrollLeft<passo()+4&&metade)tr.scrollLeft+=metade;tr.scrollBy({left:-passo(),behavior:'smooth'});});
+    document.getElementById('hSegProx').addEventListener('click',function(){tr.scrollBy({left:passo(),behavior:'smooth'});});
+    function setSeg(p){rodando=!p;segPausa.innerHTML=p?'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>':'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';segPausa.setAttribute('aria-label',p?'Continuar':'Pausar');}
+    segPausa.addEventListener('click',function(){setSeg(rodando);});
+    if(reduz)setSeg(true);
+    requestAnimationFrame(laco);
+  }
 })();
 </script>
 </div>
@@ -2432,7 +2430,7 @@ html,body{overflow-x:clip}
 (function(){
   var WA='https://wa.me/5541991998738?text=';
   var V={
-    grupo:{rot:'GRUPO',path:'/',titulo:'Grupo SAX | CRM com IA e marketing para o seu negócio',desc:'Grupo SAX: SAX Agência para anunciar pelo WhatsApp, SAX CRM para organizar clientes e vendas e SAX IA para criar agentes de inteligência artificial para o seu negócio.',cta:['Fale com a gente',WA+encodeURIComponent('Oi! Vi o site do Grupo SAX e quero conversar.')],duv:'#g-duvidas',sec:[['#g-plataforma','Plataforma'],['#g-crm','CRM'],['#g-ia','IA'],['#g-marketing','Marketing'],['#g-sites','Landing pages'],['#g-segmentos','Segmentos'],['#g-duvidas','Dúvidas']]},
+    grupo:{rot:'GRUPO',path:'/',titulo:'Grupo SAX | CRM com IA e marketing para o seu negócio',desc:'Grupo SAX: SAX Agência para anunciar pelo WhatsApp, SAX CRM para organizar clientes e vendas e SAX IA para criar agentes de inteligência artificial para o seu negócio.',cta:['Fale com a gente',WA+encodeURIComponent('Oi! Vi o site do Grupo SAX e quero conversar.')],duv:'#g-duvidas',sec:[['#g-plataforma','Plataforma'],['#g-crm','CRM'],['#g-segmentos','Segmentos'],['#g-duvidas','Dúvidas']]},
     agencia:{rot:'AGÊNCIA',path:'/agencia/',titulo:'SAX Agência | Gestor de tráfego pelo WhatsApp',desc:'SAX Agência é o gestor de tráfego que trabalha pelo WhatsApp. Você manda um áudio e a campanha de Meta Ads sai pronta, por menos do que custa uma agência.',cta:['Chamar no WhatsApp',WA+encodeURIComponent('Oi! Vi o site da SAX Agência e quero entender como funciona.')],duv:'#ag-duvidas',sec:[['#ag-preco','Preço'],['#ag-como','Como funciona'],['#ag-confirmo','Segurança'],['#ag-para-quem','Para quem é'],['#ag-duvidas','Dúvidas']]},
     crm:{rot:'CRM',path:'/crm/',titulo:'SAX CRM | O CRM que fala a língua do seu negócio',desc:'CRM para imobiliária, loja de veículos, odontologia, clínica terapêutica, barbearia, estética, restaurante, empresas de serviço e e-commerce, com WhatsApp, Instagram, agenda e financeiro.',cta:['Criar conta','https://app.gruposax.com.br/cadastro'],duv:'#duvidas',sec:[['#segmentos','Segmentos'],['#whatsapp','WhatsApp'],['#instagram','Instagram'],['#automacao','Automações'],['#site','Site próprio'],['#planos','Planos'],['#duvidas','Dúvidas']]},
     ia:{rot:'IA',path:'/ia/',titulo:'SAX IA | Agentes e modelos de linguagem para o seu negócio',desc:'SAX IA cria agentes de inteligência artificial e modelos de linguagem ajustados ao seu negócio: atendimento no WhatsApp, qualificação de clientes, agendamento e automação da rotina.',cta:['Quero um agente',WA+encodeURIComponent('Oi! Vi o site da SAX IA e quero entender como um agente de IA pode ajudar no meu negócio.')],duv:'#ia-duvidas',sec:[['#ia-agentes','Agentes'],['#ia-como','Como funciona'],['#ia-seguranca','Segurança'],['#ia-duvidas','Dúvidas']]}
