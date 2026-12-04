@@ -271,15 +271,23 @@ html{scroll-padding-top:84px}
 #v-grupo .h-unir{position:relative;overflow:hidden;color:#fff;text-align:center;padding-block:clamp(64px,8vw,104px);background:radial-gradient(700px 300px at 50% 0%,rgba(138,61,255,.55),transparent 70%),linear-gradient(180deg,#2a016c,#1d0548)}
 #v-grupo .h-unir h2{font-size:clamp(28px,3.4vw,44px);font-weight:800;max-width:900px;margin-inline:auto}
 #v-grupo .h-unir h2 em{font-style:normal;color:var(--laranja)}
-#v-grupo .h-pills{list-style:none;padding:0;margin:clamp(30px,4vw,44px) auto 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;max-width:1000px}
-#v-grupo .h-pill{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 24px;border-radius:999px;border:1px solid rgba(255,255,255,.32);font:700 17px var(--s-corpo);color:#fff;background:rgba(255,255,255,.04);transition:background .25s,border-color .25s,transform .25s}
-#v-grupo .h-pill:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6);transform:translateY(-2px)}
-#v-grupo .h-pill img{height:24px;width:auto}
-#v-grupo .h-pill.sax{background:var(--laranja);border-color:transparent;color:var(--tinta)}
-#v-grupo .h-pill-seta{font-size:26px;color:var(--laranja);padding:0 4px}
+#v-grupo .h-doc-palco{display:flex;justify-content:center;margin:clamp(34px,4vw,52px) auto 0;height:150px;align-items:flex-end}
+#v-grupo .h-doc{--t:64px;list-style:none;margin:0;display:flex;align-items:flex-end;gap:12px;padding:0 14px 14px;height:calc(var(--t) + 26px);box-sizing:border-box;overflow:visible;border-radius:26px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);box-shadow:0 30px 60px -24px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.3);backdrop-filter:blur(20px) saturate(1.4);-webkit-backdrop-filter:blur(20px) saturate(1.4)}
+#v-grupo .h-doc-item{position:relative;width:var(--t);height:var(--t);flex:none;transition:width .18s cubic-bezier(.2,.8,.2,1),height .18s cubic-bezier(.2,.8,.2,1)}
+#v-grupo .h-doc.ativo .h-doc-item{transition:width .06s linear,height .06s linear}
+#v-grupo .h-doc-item img{width:100%;height:100%;display:block;border-radius:22.5%;box-shadow:0 8px 18px -8px rgba(0,0,0,.55);user-select:none;-webkit-user-drag:none}
+#v-grupo .h-doc-nome{position:absolute;left:50%;bottom:calc(100% + 14px);transform:translate(-50%,6px);white-space:nowrap;padding:6px 11px;border-radius:8px;background:rgba(23,17,42,.92);color:#fff;font:600 13px var(--s-corpo);opacity:0;pointer-events:none;transition:opacity .15s,transform .15s}
+#v-grupo .h-doc-nome::after{content:"";position:absolute;left:50%;top:100%;margin-left:-6px;border:6px solid transparent;border-top-color:rgba(23,17,42,.92)}
+#v-grupo .h-doc-item:hover .h-doc-nome,#v-grupo .h-doc-item:focus-within .h-doc-nome{opacity:1;transform:translate(-50%,0)}
+#v-grupo .h-doc-sep{width:1px;height:var(--t);margin:0 2px;background:rgba(255,255,255,.35)}
+#v-grupo .h-doc-ponto{position:absolute;left:50%;bottom:-9px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#fff}
+#v-grupo .h-doc-item.sax img{box-shadow:0 0 0 2px var(--laranja),0 10px 24px -8px rgba(255,122,0,.6)}
+@media (prefers-reduced-motion:no-preference){#v-grupo .h-doc-item.sax{animation:hpulo 2.8s ease-in-out 1.2s 2}}
+@keyframes hpulo{0%,40%,100%{transform:translateY(0)}20%{transform:translateY(-18px)}}
+@media (max-width:620px){#v-grupo .h-doc{--t:48px;gap:8px;padding:0 10px 11px;border-radius:20px}#v-grupo .h-doc-palco{height:auto}#v-grupo .h-doc-nome{display:none}}
 #v-grupo .h-unir p{max-width:620px;margin:28px auto 28px;color:rgba(255,255,255,.8);font-size:clamp(16px,1.4vw,18px)}
 #v-grupo .h-unir small{display:block;margin-top:22px;font-size:12px;color:rgba(255,255,255,.5)}
-@media (max-width:620px){#v-grupo .h-pill{min-height:48px;padding:0 18px;font-size:15px}#v-grupo .h-unir .h-btn{width:100%}}
+@media (max-width:620px){#v-grupo .h-unir .h-btn{width:100%}}
 
 /* módulos do CRM */
 #v-grupo .h-crm{background:#fff}
@@ -1492,7 +1500,7 @@ html,body{overflow-x:clip}
 <section class="h-unir" id="g-unir">
   <div class="s-wrap">
     <h2 class="rv">Já pensou unir o chat da equipe e os seus processos <em>numa ferramenta só</em>?</h2>
-    <ul class="h-pills"><li class="rv"><span class="h-pill" data-marca="slack">Slack</span></li><li class="rv"><span class="h-pill" data-marca="teams">Microsoft Teams</span></li><li class="rv"><span class="h-pill" data-marca="googlechat">Google Chat</span></li><li class="rv"><span class="h-pill" data-marca="notion">Notion</span></li><li class="rv h-pill-seta" aria-hidden="true">→</li><li class="rv"><span class="h-pill sax">Tudo no SAX</span></li></ul>
+    <div class="h-doc-palco rv"><ul class="h-doc" id="hDock" aria-label="Ferramentas que o SAX junta"><li class="h-doc-item"><img src="/assets/marcas/slack.png" width="256" height="256" alt="Slack" loading="lazy" decoding="async"><span class="h-doc-nome">Slack</span></li><li class="h-doc-item"><img src="/assets/marcas/teams.png" width="256" height="256" alt="Microsoft Teams" loading="lazy" decoding="async"><span class="h-doc-nome">Microsoft Teams</span></li><li class="h-doc-item"><img src="/assets/marcas/googlechat.png" width="256" height="256" alt="Google Chat" loading="lazy" decoding="async"><span class="h-doc-nome">Google Chat</span></li><li class="h-doc-item"><img src="/assets/marcas/notion.png" width="256" height="256" alt="Notion" loading="lazy" decoding="async"><span class="h-doc-nome">Notion</span></li><li class="h-doc-sep" aria-hidden="true"></li><li class="h-doc-item sax"><img src="/assets/marcas/sax.png" width="256" height="256" alt="SAX" loading="lazy" decoding="async"><span class="h-doc-nome">Tudo no SAX</span><i class="h-doc-ponto" aria-hidden="true"></i></li></ul></div>
     <p class="rv">A conversa do time e os processos da empresa no mesmo lugar dos clientes e dos negócios. Menos ferramentas para pagar, menos abas abertas.</p>
     <a class="h-btn lar rv" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20juntar%20o%20chat%20da%20equipe%20e%20os%20processos%20no%20SAX." target="_blank" rel="noopener">Quero tudo num lugar só</a>
     <small class="rv">Slack, Microsoft Teams, Google Chat e Notion são marcas dos seus donos, citadas só para comparação.</small>
@@ -1663,6 +1671,17 @@ html,body{overflow-x:clip}
           c.style.transform='scale('+(1-.06*a).toFixed(3)+')';c.style.filter='brightness('+(1-.35*a).toFixed(3)+')';});}
       window.addEventListener('scroll',function(){if(!rq2)rq2=requestAnimationFrame(empilha);},{passive:true});window.addEventListener('resize',empilha);empilha();
     }
+  }
+
+  /* ===== dock no jeito do Mac: os ícones crescem perto do mouse ===== */
+  var dock=document.getElementById('hDock');
+  if(dock){
+    var dIt=[].slice.call(dock.querySelectorAll('.h-doc-item')), base=0, MAX=1.9, RAIO=170;
+    function dBase(){base=parseFloat(getComputedStyle(dock).getPropertyValue('--t'))||64;}
+    dBase();window.addEventListener('resize',dBase);
+    dock.addEventListener('mousemove',function(e){if(window.innerWidth<=620)return;dock.classList.add('ativo');
+      dIt.forEach(function(it){var r=it.getBoundingClientRect(),c=r.left+r.width/2,d=Math.abs(e.clientX-c);var f=Math.max(0,1-d/RAIO);var t=base*(1+(MAX-1)*Math.cos((1-f)*Math.PI/2)*f);it.style.width=it.style.height=t.toFixed(1)+'px';});});
+    dock.addEventListener('mouseleave',function(){dock.classList.remove('ativo');dIt.forEach(function(it){it.style.width=it.style.height='';});});
   }
 
   /* ===== segmentos rolando sozinhos, com mouse, arrasto e setas ===== */
