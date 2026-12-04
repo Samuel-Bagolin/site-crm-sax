@@ -180,7 +180,7 @@ html{scroll-padding-top:84px}
 #v-grupo .h-heroi .s-wrap{position:relative;z-index:1}
 #v-grupo .h-estrela{position:absolute;z-index:0;width:var(--t,34px);height:var(--t,34px);color:#ffb35c;pointer-events:none;filter:drop-shadow(0 0 18px rgba(255,140,40,.55))}
 #v-grupo .h-estrela svg{width:100%;height:100%}
-@media (prefers-reduced-motion:no-preference){#v-grupo .h-estrela{animation:hbrilho 4.8s ease-in-out infinite;animation-delay:var(--d,0s)}}
+#v-grupo .h-estrela{animation:hbrilho 4.8s ease-in-out infinite;animation-delay:var(--d,0s)}
 @keyframes hbrilho{0%,100%{transform:scale(.8) rotate(0);opacity:.55}50%{transform:scale(1.12) rotate(18deg);opacity:1}}
 #v-grupo .h-heroi-txt{max-width:1120px;margin-inline:auto;text-align:center}
 #v-grupo .h-heroi h1{font-size:clamp(36px,5.3vw,78px);font-weight:800;letter-spacing:-.035em;line-height:1}
@@ -267,36 +267,19 @@ html{scroll-padding-top:84px}
 #v-grupo .h-abre b{display:block;font:800 17px var(--s-disp);margin-bottom:6px}
 #v-grupo .h-abre span{font-size:14px;color:rgba(255,255,255,.75)}
 
-/* chat e processos num lugar só */
-#v-grupo .h-unir{background:#fff;overflow:hidden}
-#v-grupo .h-unir-grade{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center}
-#v-grupo .h-unir .h-cab{margin-bottom:0}
-#v-grupo .h-unir .h-cab h2{font-size:clamp(30px,3.3vw,46px)}
-#v-grupo .h-ferr{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:28px 0 8px}
-#v-grupo .h-ferr span{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:var(--papel);border:1px solid var(--fio);font:700 14.5px var(--s-corpo);color:var(--tinta)}
-#v-grupo .h-ferr span svg{width:18px;height:18px;color:var(--cinza)}
-#v-grupo .h-ferr .seta{background:none;border:0;padding:0 4px;color:var(--laranja);font-size:22px}
-#v-grupo .h-ferr .sax{background:var(--roxo);color:#fff;border-color:transparent}
-#v-grupo .h-ferr .sax svg{color:#ffb878}
-#v-grupo .h-ferr-nota{font-size:12.5px;color:#8a8198;margin-bottom:24px}
-#v-grupo .h-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px}
-#v-grupo .h-duo div{padding:18px;border-radius:18px;background:var(--papel)}
-#v-grupo .h-duo b{display:flex;align-items:center;gap:8px;font:800 18px var(--s-disp);margin-bottom:8px}
-#v-grupo .h-duo b svg{width:20px;height:20px;color:var(--roxo)}
-#v-grupo .h-duo ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-#v-grupo .h-duo li{font-size:14.5px;color:var(--cinza);padding-left:16px;position:relative}
-#v-grupo .h-duo li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--laranja)}
-#v-grupo .h-unir-player{border-radius:24px;padding:10px;background:linear-gradient(160deg,#4a03a2,#24015c);box-shadow:0 40px 90px -36px rgba(74,3,162,.6)}
-#v-grupo .h-unir-abas{display:flex;gap:6px;padding:4px 4px 10px}
-#v-grupo .h-unir-abas button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:11px 14px;background:rgba(255,255,255,.12);color:#fff;font:700 14.5px var(--s-corpo);cursor:pointer;position:relative;overflow:hidden}
-#v-grupo .h-unir-abas button svg{width:18px;height:18px}
-#v-grupo .h-unir-abas button[aria-selected=true]{background:#fff;color:var(--roxo)}
-#v-grupo .h-unir-abas .barra{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--laranja);transform-origin:0 50%;transform:scaleX(0)}
-#v-grupo .h-unir-tela{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:#f3f1f6}
-#v-grupo .h-unir-tela video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;opacity:0;transition:opacity .45s}
-#v-grupo .h-unir-tela video.on{opacity:1}
-@media (max-width:900px){#v-grupo .h-unir-grade{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:620px){#v-grupo .h-duo{grid-template-columns:1fr}#v-grupo .h-unir-tela{aspect-ratio:4/3}}
+/* chat e processos num lugar só: faixa com as ferramentas */
+#v-grupo .h-unir{position:relative;overflow:hidden;color:#fff;text-align:center;padding-block:clamp(64px,8vw,104px);background:radial-gradient(700px 300px at 50% 0%,rgba(138,61,255,.55),transparent 70%),linear-gradient(180deg,#2a016c,#1d0548)}
+#v-grupo .h-unir h2{font-size:clamp(28px,3.4vw,44px);font-weight:800;max-width:900px;margin-inline:auto}
+#v-grupo .h-unir h2 em{font-style:normal;color:var(--laranja)}
+#v-grupo .h-pills{list-style:none;padding:0;margin:clamp(30px,4vw,44px) auto 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;max-width:1000px}
+#v-grupo .h-pill{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 24px;border-radius:999px;border:1px solid rgba(255,255,255,.32);font:700 17px var(--s-corpo);color:#fff;background:rgba(255,255,255,.04);transition:background .25s,border-color .25s,transform .25s}
+#v-grupo .h-pill:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6);transform:translateY(-2px)}
+#v-grupo .h-pill img{height:24px;width:auto}
+#v-grupo .h-pill.sax{background:var(--laranja);border-color:transparent;color:var(--tinta)}
+#v-grupo .h-pill-seta{font-size:26px;color:var(--laranja);padding:0 4px}
+#v-grupo .h-unir p{max-width:620px;margin:28px auto 28px;color:rgba(255,255,255,.8);font-size:clamp(16px,1.4vw,18px)}
+#v-grupo .h-unir small{display:block;margin-top:22px;font-size:12px;color:rgba(255,255,255,.5)}
+@media (max-width:620px){#v-grupo .h-pill{min-height:48px;padding:0 18px;font-size:15px}#v-grupo .h-unir .h-btn{width:100%}}
 
 /* módulos do CRM */
 #v-grupo .h-crm{background:#fff}
@@ -385,7 +368,6 @@ html{scroll-padding-top:84px}
   #v-grupo .h-cli{width:100%;max-width:300px;height:116px}
   #v-grupo .h-outro .h-btn{width:100%}
 }
-@media (prefers-reduced-motion:reduce){.js #v-grupo .rv{opacity:1;transform:none;filter:none;transition:none}}
 
 /* ===== cada solução (estilos originais, valendo só dentro da sua área) ===== */
 #v-agencia{color-scheme:dark;
@@ -1417,7 +1399,7 @@ html,body{overflow-x:clip}
           <a class="h-btn esc" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20ver%20uma%20demonstra%C3%A7%C3%A3o%20do%20SAX%20CRM." target="_blank" rel="noopener">Pedir demonstração</a>
         </div>
         <div class="h-tela" id="hTela"></div>
-        <div class="h-leg" id="hLeg"><div><b id="hLegT"></b><p id="hLegP"></p><a id="hLegA" href="/crm/"></a></div><span class="h-ao-vivo"><i></i>Sistema de verdade</span></div>
+        <div class="h-leg" id="hLeg"><div><b id="hLegT"></b><p id="hLegP"></p><a id="hLegA" href="/crm/"></a></div></div>
       </div>
     </div>
   </div>
@@ -1507,33 +1489,13 @@ html,body{overflow-x:clip}
   </div>
 </section>
 
-<section class="h-sec h-unir" id="g-unir">
-  <div class="s-wrap h-unir-grade">
-    <div>
-      <div class="h-cab rv">
-        <h2>Já pensou unir o chat da equipe e os seus processos <em>numa ferramenta só</em>?</h2>
-        <p>A conversa do time, como no Slack, no Microsoft Teams e no Google Chat. Os processos documentados, como no Notion. Tudo isso dentro do SAX, ao lado dos clientes e dos negócios.</p>
-      </div>
-      <div class="h-ferr rv" aria-label="Ferramentas que o SAX junta">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>Slack</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6"/></svg>Microsoft Teams</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>Google Chat</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5a2.5 2.5 0 0 0 0 5H20"/></svg>Notion</span><span class="seta" aria-hidden="true">→</span><span class="sax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="9"/></svg>SAX</span>
-      </div>
-      <p class="h-ferr-nota rv">Slack, Microsoft Teams, Google Chat e Notion são marcas dos seus donos, citadas só para comparação.</p>
-      <div class="h-duo">
-        <div class="rv"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>Chat da equipe</b><ul><li>Canais, mensagens diretas e tópicos</li><li>Reações, menções e mensagens fixadas</li><li>Chamadas de voz e vídeo com tela</li></ul></div>
-        <div class="rv"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5a2.5 2.5 0 0 0 0 5H20"/></svg>Processos</b><ul><li>Páginas em árvore, com imagem, vídeo e PDF</li><li>Tarefa com responsável cai na agenda</li><li>Histórico de versões e pedido de atualização</li></ul></div>
-      </div>
-      <div class="h-ctas rv"><a class="h-btn esc" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20ver%20o%20chat%20da%20equipe%20e%20os%20processos%20do%20SAX." target="_blank" rel="noopener">Quero ver o chat e os processos</a></div>
-    </div>
-    <div class="h-unir-player rv zoom">
-      <div class="h-unir-abas" role="tablist" aria-label="Escolha a demonstração">
-        <button type="button" role="tab" aria-selected="true" data-v="chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>Chat da equipe<span class="barra"></span></button>
-        <button type="button" role="tab" aria-selected="false" data-v="processos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5a2.5 2.5 0 0 0 0 5H20"/></svg>Processos<span class="barra"></span></button>
-      </div>
-      <div class="h-unir-tela" role="tabpanel" aria-label="Demonstração">
-        <video class="on" data-v="chat" muted playsinline preload="none" poster="/assets/demos/chat.jpg" aria-label="Demonstração do chat da equipe"><source src="/assets/demos/chat.webm" type="video/webm"><source src="/assets/demos/chat.mp4" type="video/mp4"></video>
-        <video data-v="processos" muted playsinline preload="none" poster="/assets/demos/processos.jpg" aria-label="Demonstração dos processos"><source src="/assets/demos/processos.webm" type="video/webm"><source src="/assets/demos/processos.mp4" type="video/mp4"></video>
-      </div>
-    </div>
+<section class="h-unir" id="g-unir">
+  <div class="s-wrap">
+    <h2 class="rv">Já pensou unir o chat da equipe e os seus processos <em>numa ferramenta só</em>?</h2>
+    <ul class="h-pills"><li class="rv"><span class="h-pill" data-marca="slack">Slack</span></li><li class="rv"><span class="h-pill" data-marca="teams">Microsoft Teams</span></li><li class="rv"><span class="h-pill" data-marca="googlechat">Google Chat</span></li><li class="rv"><span class="h-pill" data-marca="notion">Notion</span></li><li class="rv h-pill-seta" aria-hidden="true">→</li><li class="rv"><span class="h-pill sax">Tudo no SAX</span></li></ul>
+    <p class="rv">A conversa do time e os processos da empresa no mesmo lugar dos clientes e dos negócios. Menos ferramentas para pagar, menos abas abertas.</p>
+    <a class="h-btn lar rv" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20juntar%20o%20chat%20da%20equipe%20e%20os%20processos%20no%20SAX." target="_blank" rel="noopener">Quero tudo num lugar só</a>
+    <small class="rv">Slack, Microsoft Teams, Google Chat e Notion são marcas dos seus donos, citadas só para comparação.</small>
   </div>
 </section>
 
@@ -1620,7 +1582,7 @@ html,body{overflow-x:clip}
 
 <script>
 (function(){
-  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reduz=false; /* a home anda sozinha mesmo com "reduzir animações" ligado no sistema (pedido do Samuel) */
   /* ===== player de demonstrações ===== */
   var D={
     vendas:{t:'Funil de vendas que mostra onde está o dinheiro',p:'Arraste o negócio de etapa, veja temperatura, valor e o próximo passo de cada cliente.',a:['Conhecer o SAX CRM','/crm/'],v:'/assets/demos/vendas'},
@@ -1667,7 +1629,7 @@ html,body{overflow-x:clip}
       /* pré-carrega a próxima */
       var prox=abas[(i+1)%abas.length].dataset.k; setTimeout(function(){video(prox);},1500);
     }
-    function setPausa(p){parado=p;pausa.innerHTML=p?ICT:ICP;pausa.setAttribute('aria-label',p?'Continuar':'Pausar');var v=vids[abas[atual].dataset.k];if(p){v&&v.pause();}else tocar(v);}
+    function setPausa(p){parado=p;pausa.innerHTML=p?ICT:ICP;pausa.setAttribute('aria-label',p?'Continuar':'Pausar');if(atual<0)return;var v=vids[abas[atual].dataset.k];if(p){v&&v.pause();}else tocar(v);}
     pausa.addEventListener('click',function(){setPausa(!parado);});
     document.getElementById('hAnt').addEventListener('click',function(){mostrar(atual-1);});
     document.getElementById('hProx').addEventListener('click',function(){mostrar(atual+1);});
@@ -1701,19 +1663,6 @@ html,body{overflow-x:clip}
           c.style.transform='scale('+(1-.06*a).toFixed(3)+')';c.style.filter='brightness('+(1-.35*a).toFixed(3)+')';});}
       window.addEventListener('scroll',function(){if(!rq2)rq2=requestAnimationFrame(empilha);},{passive:true});window.addEventListener('resize',empilha);empilha();
     }
-  }
-
-  /* ===== chat e processos: duas demonstrações que se revezam ===== */
-  var ua=[].slice.call(document.querySelectorAll('#g-unir .h-unir-abas [role=tab]')), uv=[].slice.call(document.querySelectorAll('#g-unir .h-unir-tela video'));
-  if(ua.length===2&&uv.length===2){
-    var ui=0, uvis=false;
-    function uplay(v){if(!uvis||reduz)return;var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});}
-    function umostrar(i){ui=i;ua.forEach(function(b,j){b.setAttribute('aria-selected',j===i?'true':'false');if(j!==i)b.querySelector('.barra').style.transform='scaleX(0)';});
-      uv.forEach(function(v,j){if(j===i){v.classList.add('on');try{v.currentTime=0;}catch(e){}uplay(v);}else{v.classList.remove('on');v.pause();}});}
-    ua.forEach(function(b,i){b.addEventListener('click',function(){umostrar(i);});});
-    uv.forEach(function(v,i){v.addEventListener('ended',function(){umostrar(1-i);});
-      v.addEventListener('timeupdate',function(){if(i===ui&&v.duration)ua[i].querySelector('.barra').style.transform='scaleX('+Math.min(1,v.currentTime/v.duration)+')';});});
-    if('IntersectionObserver' in window){new IntersectionObserver(function(es){uvis=es[0].isIntersecting;var v=uv[ui];if(uvis)uplay(v);else v.pause();},{threshold:.3}).observe(uv[0].parentNode);}else{uvis=true;uplay(uv[0]);}
   }
 
   /* ===== segmentos rolando sozinhos, com mouse, arrasto e setas ===== */
@@ -2503,7 +2452,7 @@ html,body{overflow-x:clip}
 (function(){
   var WA='https://wa.me/5541991998738?text=';
   var V={
-    grupo:{rot:'GRUPO',path:'/',titulo:'Grupo SAX | CRM com IA e marketing para o seu negócio',desc:'Grupo SAX: SAX Agência para anunciar pelo WhatsApp, SAX CRM para organizar clientes e vendas e SAX IA para criar agentes de inteligência artificial para o seu negócio.',cta:['Fale com a gente',WA+encodeURIComponent('Oi! Vi o site do Grupo SAX e quero conversar.')],duv:'#g-duvidas',sec:[['#g-plataforma','Plataforma'],['#g-unir','Chat e processos'],['#g-crm','CRM'],['#g-segmentos','Segmentos'],['#g-duvidas','Dúvidas']]},
+    grupo:{rot:'GRUPO',path:'/',titulo:'Grupo SAX | CRM com IA e marketing para o seu negócio',desc:'Grupo SAX: SAX Agência para anunciar pelo WhatsApp, SAX CRM para organizar clientes e vendas e SAX IA para criar agentes de inteligência artificial para o seu negócio.',cta:['Fale com a gente',WA+encodeURIComponent('Oi! Vi o site do Grupo SAX e quero conversar.')],duv:'#g-duvidas',sec:[['#g-plataforma','Plataforma'],['#g-crm','CRM'],['#g-segmentos','Segmentos'],['#g-duvidas','Dúvidas']]},
     agencia:{rot:'AGÊNCIA',path:'/agencia/',titulo:'SAX Agência | Gestor de tráfego pelo WhatsApp',desc:'SAX Agência é o gestor de tráfego que trabalha pelo WhatsApp. Você manda um áudio e a campanha de Meta Ads sai pronta, por menos do que custa uma agência.',cta:['Chamar no WhatsApp',WA+encodeURIComponent('Oi! Vi o site da SAX Agência e quero entender como funciona.')],duv:'#ag-duvidas',sec:[['#ag-preco','Preço'],['#ag-como','Como funciona'],['#ag-confirmo','Segurança'],['#ag-para-quem','Para quem é'],['#ag-duvidas','Dúvidas']]},
     crm:{rot:'CRM',path:'/crm/',titulo:'SAX CRM | O CRM que fala a língua do seu negócio',desc:'CRM para imobiliária, loja de veículos, odontologia, clínica terapêutica, barbearia, estética, restaurante, empresas de serviço e e-commerce, com WhatsApp, Instagram, agenda e financeiro.',cta:['Criar conta','https://app.gruposax.com.br/cadastro'],duv:'#duvidas',sec:[['#segmentos','Segmentos'],['#whatsapp','WhatsApp'],['#instagram','Instagram'],['#automacao','Automações'],['#site','Site próprio'],['#planos','Planos'],['#duvidas','Dúvidas']]},
     ia:{rot:'IA',path:'/ia/',titulo:'SAX IA | Agentes e modelos de linguagem para o seu negócio',desc:'SAX IA cria agentes de inteligência artificial e modelos de linguagem ajustados ao seu negócio: atendimento no WhatsApp, qualificação de clientes, agendamento e automação da rotina.',cta:['Quero um agente',WA+encodeURIComponent('Oi! Vi o site da SAX IA e quero entender como um agente de IA pode ajudar no meu negócio.')],duv:'#ia-duvidas',sec:[['#ia-agentes','Agentes'],['#ia-como','Como funciona'],['#ia-seguranca','Segurança'],['#ia-duvidas','Dúvidas']]}
@@ -2563,9 +2512,9 @@ html,body{overflow-x:clip}
   if(!('IntersectionObserver' in window)){alvos.forEach(function(el){el.classList.add('vis');});}
   else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}});},{rootMargin:'0px 0px -6% 0px',threshold:.05});alvos.forEach(function(el){io.observe(el);});}
   /* vídeos só tocam na tela */
-  var vids=[].slice.call(document.querySelectorAll('video:not(.g-sim):not(.h-unir-tela video)'));
+  var vids=[].slice.call(document.querySelectorAll('video:not(.g-sim)'));
   var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduz){vids.forEach(function(v){v.removeAttribute('autoplay');v.pause();});}
+  if(reduz){vids.forEach(function(v){if(v.closest('#v-grupo'))return;v.removeAttribute('autoplay');v.pause();});}
   else if('IntersectionObserver' in window){var vo=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();});},{threshold:.2});vids.forEach(function(v){vo.observe(v);});}
   /* carrossel de segmentos */
   var car=document.querySelector('.g-trilho');
