@@ -290,6 +290,41 @@ html{scroll-padding-top:84px}
 @media (max-width:620px){#v-grupo .h-unir .h-btn{width:100%}}
 @media (max-width:620px){#v-grupo .h-estrela{width:calc(var(--t) * .5);opacity:.85}#v-grupo .h-estrela:nth-of-type(1),#v-grupo .h-estrela:nth-of-type(4){display:none}#v-grupo .h-estrela:nth-of-type(2){top:14px!important;right:6%!important}}
 
+/* WhatsApp da equipe inteira */
+#v-grupo .h-wz{background:linear-gradient(180deg,#f2fbf5,#fff)}
+#v-grupo .h-wz .h-cab h2 em{color:#0f9d58}
+#v-grupo .h-wz-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+#v-grupo .h-wz .h-cab{margin-bottom:0}
+#v-grupo .h-wz-lista{list-style:none;padding:0;margin:26px 0 28px;display:grid;gap:14px}
+#v-grupo .h-wz-lista li{position:relative;padding-left:34px}
+#v-grupo .h-wz-lista li::before{content:"";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:#25d366 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/13px no-repeat}
+#v-grupo .h-wz-lista b{display:block;font-size:17px}
+#v-grupo .h-wz-lista span{font-size:15px;color:var(--cinza)}
+#v-grupo .h-btn.wz{background:#25d366;color:#06301a;box-shadow:0 5px 0 #149447}
+#v-grupo .h-btn.wz:hover{background:#3ee07a}
+#v-grupo .h-btn.wz svg{fill:currentColor}
+#v-grupo .h-wz-nota{font-size:13px;color:#7a7288;margin-top:18px;max-width:520px}
+#v-grupo .h-wz-palco{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;margin-inline:auto;border-radius:32px;background:radial-gradient(circle at 50% 50%,#d9f7e4,#f2fbf5 70%);border:1px solid #d3eedc}
+#v-grupo .h-wz-linhas{position:absolute;inset:6%;width:88%;height:88%}
+#v-grupo .h-wz-linhas line{stroke:#25d366;stroke-width:.5;stroke-dasharray:1.6 1.6;vector-effect:non-scaling-stroke;stroke-width:2;animation:hfluxo 1.4s linear infinite;opacity:.7}
+@keyframes hfluxo{to{stroke-dashoffset:-6.4}}
+#v-grupo .h-wz-hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34%;aspect-ratio:1/1;border-radius:50%;background:linear-gradient(150deg,#6a14e0,#4a03a2);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 0 0 12px rgba(74,3,162,.08),0 30px 60px -20px rgba(74,3,162,.6);text-align:center}
+#v-grupo .h-wz-hub::after{content:"";position:absolute;inset:-12px;border-radius:50%;border:2px solid rgba(37,211,102,.5);animation:honda 2.4s ease-out infinite}
+@keyframes honda{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
+#v-grupo .h-wz-hub .ic{width:36px;height:36px;border-radius:50%;background:#25d366;display:grid;place-items:center}
+#v-grupo .h-wz-hub .ic svg{width:21px;height:21px;fill:#fff}
+#v-grupo .h-wz-hub b{font:800 clamp(18px,2vw,24px) var(--s-disp);margin-top:4px}
+#v-grupo .h-wz-hub small{font-size:12px;opacity:.8}
+#v-grupo .h-wz-chip{position:absolute;translate:-50% -50%;display:flex;align-items:center;gap:9px;padding:9px 12px 9px 9px;border-radius:14px;background:#fff;box-shadow:0 14px 30px -14px rgba(10,60,30,.35),0 0 0 1px #e3efe7;white-space:nowrap;animation:hboia 5s ease-in-out infinite}
+#v-grupo .h-wz-chip:nth-child(odd){animation-delay:-2.5s}
+@keyframes hboia{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+#v-grupo .h-wz-chip .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#e8f8ee;color:#0f7a3e;font:700 12px var(--s-corpo)}
+#v-grupo .h-wz-chip b{display:block;font-size:14px;line-height:1.1}
+#v-grupo .h-wz-chip small{font-size:12px;color:var(--cinza)}
+#v-grupo .h-wz-chip .on{width:8px;height:8px;border-radius:50%;background:#25d366;box-shadow:0 0 0 3px rgba(37,211,102,.2)}
+@media (max-width:900px){#v-grupo .h-wz-grade{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){#v-grupo .h-wz-chip{padding:6px 9px 6px 6px;gap:6px}#v-grupo .h-wz-chip .av{width:24px;height:24px;font-size:10px}#v-grupo .h-wz-chip b{font-size:12px}#v-grupo .h-wz-chip small,#v-grupo .h-wz-hub small{display:none}#v-grupo .h-wz .h-btn{width:100%}}
+
 /* módulos do CRM */
 #v-grupo .h-crm{background:#fff}
 #v-grupo .h-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -309,7 +344,8 @@ html{scroll-padding-top:84px}
 #v-grupo .h-segs .h-cab h2{color:#fff}
 #v-grupo .h-segs .h-cab h2 em{color:var(--laranja)}
 #v-grupo .h-segs .h-cab p{color:rgba(255,255,255,.78)}
-#v-grupo .h-trilho{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;padding:10px max(16px,calc((100vw - var(--s-max))/2 + var(--s-pad))) 30px;cursor:grab;user-select:none;-webkit-user-select:none;overscroll-behavior-x:contain}
+#v-grupo .h-trilho{overflow:hidden;padding:10px 0 30px;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+#v-grupo .h-faixa{display:flex;gap:18px;width:max-content;padding-left:max(16px,calc((100vw - var(--s-max))/2 + var(--s-pad)));will-change:transform}
 #v-grupo .h-trilho::-webkit-scrollbar{display:none}
 #v-grupo .h-trilho.arrastando{cursor:grabbing}
 #v-grupo .h-seg{flex:0 0 clamp(260px,26vw,340px);display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:#fff;color:var(--tinta);text-decoration:none;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);transition:transform .3s}
@@ -1508,6 +1544,30 @@ html,body{overflow-x:clip}
   </div>
 </section>
 
+<section class="h-sec h-wz" id="g-whatsapp">
+  <div class="s-wrap h-wz-grade">
+    <div>
+      <div class="h-cab rv">
+        <h2>O WhatsApp de <em>toda a sua equipe</em> dentro do SAX.</h2>
+        <p>Cada vendedor e cada setor conecta o próprio WhatsApp lendo um QR code, do mesmo jeito que no WhatsApp Web. As conversas de todos os números ficam no CRM, ligadas ao cliente e ao negócio.</p>
+      </div>
+      <ul class="h-wz-lista">
+        <li class="rv"><b>Um número por vendedor ou por setor</b><span>Os planos já incluem números de WhatsApp, e você soma outros quando a equipe crescer.</span></li>
+        <li class="rv"><b>O gestor vê tudo, cada um vê o seu</b><span>Setores, responsáveis e transferência de conversa entre a equipe.</span></li>
+        <li class="rv"><b>O cliente fica com a empresa</b><span>Se um vendedor sair, as conversas e o histórico continuam no CRM.</span></li>
+        <li class="rv"><b>Sem aprovação da Meta e sem custo por mensagem</b><span>Conecta em minutos, com o número que a equipe já usa.</span></li>
+      </ul>
+      <div class="h-ctas rv"><a class="h-btn wz" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20colocar%20o%20WhatsApp%20de%20toda%20a%20minha%20equipe%20no%20SAX." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>Quero minha equipe no SAX</a></div>
+      <p class="h-wz-nota rv">Conexão não oficial, por QR code. Evite disparos em massa para o WhatsApp não bloquear o número; nas campanhas o SAX envia em ritmo seguro.</p>
+    </div>
+    <div class="h-wz-palco rv zoom" aria-hidden="true">
+      <svg class="h-wz-linhas" viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="14" y1="16" x2="50" y2="50"/><line x1="88" y1="10" x2="50" y2="50"/><line x1="86" y1="56" x2="50" y2="50"/><line x1="84" y1="94" x2="50" y2="50"/><line x1="18" y1="92" x2="50" y2="50"/><line x1="14" y1="54" x2="50" y2="50"/></svg>
+      <div class="h-wz-hub"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></span><b>SAX</b><small>todas as conversas</small></div>
+      <div class="h-wz-chip" style="left:18.3%;top:20.1%"><span class="av">AN</span><span><b>Ana</b><small>Vendas</small></span><i class="on" aria-hidden="true"></i></div><div class="h-wz-chip" style="left:83.4%;top:14.8%"><span class="av">BR</span><span><b>Bruno</b><small>Vendas</small></span><i class="on" aria-hidden="true"></i></div><div class="h-wz-chip" style="left:81.7%;top:55.3%"><span class="av">CS</span><span><b>Comercial</b><small>Setor</small></span><i class="on" aria-hidden="true"></i></div><div class="h-wz-chip" style="left:79.9%;top:88.7%"><span class="av">SU</span><span><b>Suporte</b><small>Setor</small></span><i class="on" aria-hidden="true"></i></div><div class="h-wz-chip" style="left:21.8%;top:87.0%"><span class="av">FI</span><span><b>Financeiro</b><small>Setor</small></span><i class="on" aria-hidden="true"></i></div><div class="h-wz-chip" style="left:18.3%;top:53.5%"><span class="av">LU</span><span><b>Lucas</b><small>Vendas</small></span><i class="on" aria-hidden="true"></i></div>
+    </div>
+  </div>
+</section>
+
 <section class="h-sec h-crm" id="g-crm">
   <div class="s-wrap">
     <div class="h-cab rv">
@@ -1533,20 +1593,21 @@ html,body{overflow-x:clip}
   <div class="s-wrap">
     <div class="h-cab rv">
       <h2>Atendemos <em>qualquer segmento</em>, seja qual for o seu.</h2>
-      <p>O SAX já chega pronto para os segmentos abaixo, com os termos, funis e telas de cada um. Arraste para o lado ou use as setas.</p>
+      <p>O SAX já chega pronto para os segmentos abaixo, com os termos, funis e telas de cada um. Eles passam sozinhos; arraste para o lado ou use as setas.</p>
     </div>
   </div>
-  <div class="h-trilho" id="hTrilho" aria-label="Segmentos atendidos">
-    <a class="h-seg" href="/crm-imobiliaria/" style="--c:#4a03a2"><img src="/assets/segmentos/imobiliaria.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Imobiliárias</b><span>Do lead do portal ao contrato.</span></div></a>
-    <a class="h-seg" href="/crm-loja-de-veiculos/" style="--c:#1d1530"><img src="/assets/segmentos/veiculos.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Lojas de veículos</b><span>Estoque, OLX e venda registrada.</span></div></a>
-    <a class="h-seg" href="/sistema-clinica-odontologica/" style="--c:#0f6b63"><img src="/assets/segmentos/odontologia.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Odontologia</b><span>Agenda, odontograma e orçamento.</span></div></a>
-    <a class="h-seg" href="/sistema-clinica-estetica/" style="--c:#a3214f"><img src="/assets/segmentos/estetica.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Estética</b><span>Mapa facial, orçamento e retornos.</span></div></a>
-    <a class="h-seg" href="/sistema-psicologia-fonoaudiologia/" style="--c:#3f5f1f"><img src="/assets/segmentos/terapia.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Psicologia e fono</b><span>Prontuário, convênios e sessões em grupo.</span></div></a>
-    <a class="h-seg" href="/sistema-barbearia/" style="--c:#b34700"><img src="/assets/segmentos/barbearia.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Barbearias</b><span>Agenda online e clube de assinantes.</span></div></a>
-    <a class="h-seg" href="/sistema-restaurante/" style="--c:#8a2c0d"><img src="/assets/segmentos/comercio.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Restaurantes e docerias</b><span>Cardápio digital, totem e caixa.</span></div></a>
-    <a class="h-seg" href="/crm-para-empresas/" style="--c:#1e3a8a"><img src="/assets/segmentos/empresas.webp" width="900" height="575" alt="" loading="lazy" decoding="async"><div><b>Empresas de serviço e SaaS</b><span>Propostas, projetos e MRR.</span></div></a>
-    <a class="h-seg" href="/crm-para-ecommerce/" style="--c:#0f766e"><img src="/assets/segmentos/ecommerce.webp" width="1200" height="767" alt="" loading="lazy" decoding="async"><div><b>E-commerce</b><span>Pedidos, RFM, estoque e carrinho.</span></div></a>
-    <a class="h-seg" href="/melhor-crm-para-customer-success/" style="--c:#ff7a00"><img src="/assets/demos/projetos.jpg" width="1600" height="1000" alt="" loading="lazy" decoding="async"><div><b>Customer Success</b><span>Onboarding, ongoing e churn.</span></div></a>
+  <div class="h-trilho" id="hTrilho" aria-label="Segmentos atendidos"><div class="h-faixa" id="hFaixa">
+    <a class="h-seg" href="/crm-imobiliaria/" style="--c:#4a03a2"><img src="/assets/segmentos/imobiliaria.webp" width="900" height="575" alt="" decoding="async"><div><b>Imobiliárias</b><span>Do lead do portal ao contrato.</span></div></a>
+    <a class="h-seg" href="/crm-loja-de-veiculos/" style="--c:#1d1530"><img src="/assets/segmentos/veiculos.webp" width="900" height="575" alt="" decoding="async"><div><b>Lojas de veículos</b><span>Estoque, OLX e venda registrada.</span></div></a>
+    <a class="h-seg" href="/sistema-clinica-odontologica/" style="--c:#0f6b63"><img src="/assets/segmentos/odontologia.webp" width="900" height="575" alt="" decoding="async"><div><b>Odontologia</b><span>Agenda, odontograma e orçamento.</span></div></a>
+    <a class="h-seg" href="/sistema-clinica-estetica/" style="--c:#a3214f"><img src="/assets/segmentos/estetica.webp" width="900" height="575" alt="" decoding="async"><div><b>Estética</b><span>Mapa facial, orçamento e retornos.</span></div></a>
+    <a class="h-seg" href="/sistema-psicologia-fonoaudiologia/" style="--c:#3f5f1f"><img src="/assets/segmentos/terapia.webp" width="900" height="575" alt="" decoding="async"><div><b>Psicologia e fono</b><span>Prontuário, convênios e sessões em grupo.</span></div></a>
+    <a class="h-seg" href="/sistema-barbearia/" style="--c:#b34700"><img src="/assets/segmentos/barbearia.webp" width="900" height="575" alt="" decoding="async"><div><b>Barbearias</b><span>Agenda online e clube de assinantes.</span></div></a>
+    <a class="h-seg" href="/sistema-restaurante/" style="--c:#8a2c0d"><img src="/assets/segmentos/comercio.webp" width="900" height="575" alt="" decoding="async"><div><b>Restaurantes e docerias</b><span>Cardápio digital, totem e caixa.</span></div></a>
+    <a class="h-seg" href="/crm-para-empresas/" style="--c:#1e3a8a"><img src="/assets/segmentos/empresas.webp" width="900" height="575" alt="" decoding="async"><div><b>Empresas de serviço e SaaS</b><span>Propostas, projetos e MRR.</span></div></a>
+    <a class="h-seg" href="/crm-para-ecommerce/" style="--c:#0f766e"><img src="/assets/segmentos/ecommerce.webp" width="1200" height="767" alt="" decoding="async"><div><b>E-commerce</b><span>Pedidos, RFM, estoque e carrinho.</span></div></a>
+    <a class="h-seg" href="/melhor-crm-para-customer-success/" style="--c:#ff7a00"><img src="/assets/demos/projetos.jpg" width="1600" height="1000" alt="" decoding="async"><div><b>Customer Success</b><span>Onboarding, ongoing e churn.</span></div></a>
+  </div>
   </div>
   <div class="s-wrap">
     <div class="h-seg-ctrl">
@@ -1614,7 +1675,7 @@ html,body{overflow-x:clip}
     function video(k){
       if(vids[k])return vids[k];
       var d=D[k], v=document.createElement('video');
-      v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.poster=d.v+'.jpg';
+      v.muted=true;v.defaultMuted=true;v.defaultPlaybackRate=1.5;v.addEventListener('play',function(){v.playbackRate=1.5;});v.setAttribute('muted','');v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.poster=d.v+'.jpg';
       if(d.c)v.className='cont';
       v.innerHTML='<source src="'+d.v+'.webm" type="video/webm"><source src="'+d.v+'.mp4" type="video/mp4">';
       v.addEventListener('ended',function(){if(!parado)mostrar(atual+1);else{v.currentTime=0;}});
@@ -1685,34 +1746,43 @@ html,body{overflow-x:clip}
     dock.addEventListener('mouseleave',function(){dock.classList.remove('ativo');dIt.forEach(function(it){it.style.width=it.style.height='';});});
   }
 
-  /* ===== segmentos rolando sozinhos, com mouse, arrasto e setas ===== */
-  var tr=document.getElementById('hTrilho');
-  if(tr){
-    var orig=[].slice.call(tr.children);
-    orig.forEach(function(el){var c=el.cloneNode(true);c.setAttribute('aria-hidden','true');c.tabIndex=-1;tr.appendChild(c);});
-    var metade=0, rodando=!reduz, sobre=false, segPausa=document.getElementById('hSegPausa'), pos=0, ultimo=0, emTela=false;
-    function medir(){metade=tr.children[orig.length].offsetLeft-tr.children[0].offsetLeft;}
-    function laco(t){requestAnimationFrame(laco);var dt=ultimo?Math.min(64,t-ultimo):16;ultimo=t;if(!metade)medir();
-      if(rodando&&!sobre&&!arr&&emTela&&!document.hidden){pos=tr.scrollLeft+dt*.045;tr.scrollLeft=pos;}
-      if(metade&&tr.scrollLeft>=metade)tr.scrollLeft-=metade; else if(metade&&tr.scrollLeft<=0)tr.scrollLeft+=metade;}
-    window.addEventListener('resize',medir);
-    if('IntersectionObserver' in window){new IntersectionObserver(function(es){emTela=es[0].isIntersecting;},{threshold:0}).observe(tr);}else emTela=true;
+  /* vídeos da home um pouco mais rápidos */
+  [].forEach.call(document.querySelectorAll('#v-grupo video'),function(v){v.defaultPlaybackRate=1.5;v.addEventListener('play',function(){v.playbackRate=1.5;});});
+  /* ===== segmentos rolando sozinhos (transform, funciona igual no Safari), com mouse, toque, arrasto e setas ===== */
+  var tr=document.getElementById('hTrilho'), fx=document.getElementById('hFaixa');
+  if(tr&&fx){
+    var orig=[].slice.call(fx.children);
+    orig.forEach(function(el){var c=el.cloneNode(true);c.setAttribute('aria-hidden','true');c.tabIndex=-1;fx.appendChild(c);});
+    var metade=0,x=0,alvo=null,rodando=true,sobre=false,emTela=true,ultimo=0,segPausa=document.getElementById('hSegPausa');
+    var VEL=.055; /* px por ms */
+    function medir(){metade=fx.children[orig.length].offsetLeft-fx.children[0].offsetLeft;}
+    function norm(){if(!metade)return;while(x>=metade)x-=metade;while(x<0)x+=metade;}
+    function pintar(){fx.style.transform='translate3d('+(-x).toFixed(2)+'px,0,0)';}
+    function laco(t){requestAnimationFrame(laco);var dt=ultimo?Math.min(64,t-ultimo):16;ultimo=t;if(!metade)medir();if(!emTela||document.hidden)return;
+      if(alvo!==null){var d=alvo-x;if(Math.abs(d)<.5){x=alvo;alvo=null;}else x+=d*Math.min(1,dt/120);}
+      else if(rodando&&!sobre&&!arr)x+=dt*VEL;
+      if(alvo===null)norm();pintar();}
+    window.addEventListener('resize',function(){medir();norm();pintar();});
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){emTela=es[0].isIntersecting;},{rootMargin:'200px 0px'}).observe(tr);}
     tr.addEventListener('mouseenter',function(){sobre=true;});tr.addEventListener('mouseleave',function(){sobre=false;});
     tr.addEventListener('focusin',function(){sobre=true;});tr.addEventListener('focusout',function(){sobre=false;});
-    tr.addEventListener('touchstart',function(){sobre=true;},{passive:true});tr.addEventListener('touchend',function(){setTimeout(function(){sobre=false;},1800);},{passive:true});
-    /* arrastar com o mouse */
-    var arr=false, x0=0, s0=0, moveu=false;
-    tr.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button!==0)return;arr=true;moveu=false;x0=e.clientX;s0=tr.scrollLeft;tr.classList.add('arrastando');});
-    window.addEventListener('pointermove',function(e){if(!arr)return;var dx=e.clientX-x0;if(Math.abs(dx)>4)moveu=true;tr.scrollLeft=s0-dx;});
-    window.addEventListener('pointerup',function(){if(!arr)return;arr=false;tr.classList.remove('arrastando');});
+    /* arrastar com mouse ou dedo */
+    var arr=false,x0=0,y0=0,s0=0,moveu=false,horiz=null,pid=null;
+    tr.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&e.button!==0)return;arr=true;moveu=false;horiz=null;x0=e.clientX;y0=e.clientY;s0=x;alvo=null;pid=e.pointerId;});
+    window.addEventListener('pointermove',function(e){if(!arr||e.pointerId!==pid)return;var dx=e.clientX-x0,dy=e.clientY-y0;
+      if(horiz===null&&(Math.abs(dx)>6||Math.abs(dy)>6)){horiz=Math.abs(dx)>Math.abs(dy);if(horiz){tr.classList.add('arrastando');try{tr.setPointerCapture(pid);}catch(err){}}}
+      if(!horiz){if(horiz===false)arr=false;return;}
+      moveu=true;x=s0-dx;norm();if(x!==s0-dx){s0=x+dx;}pintar();});
+    function solta(){if(!arr)return;arr=false;tr.classList.remove('arrastando');if(window.matchMedia('(hover:none)').matches){sobre=true;setTimeout(function(){sobre=false;},1500);}}
+    window.addEventListener('pointerup',solta);window.addEventListener('pointercancel',solta);
     tr.addEventListener('click',function(e){if(moveu){e.preventDefault();e.stopPropagation();moveu=false;}},true);
     tr.addEventListener('dragstart',function(e){e.preventDefault();});
-    function passo(){var c=tr.children[0];return c?c.getBoundingClientRect().width+18:320;}
-    document.getElementById('hSegAnt').addEventListener('click',function(){if(tr.scrollLeft<passo()+4&&metade)tr.scrollLeft+=metade;tr.scrollBy({left:-passo(),behavior:'smooth'});});
-    document.getElementById('hSegProx').addEventListener('click',function(){tr.scrollBy({left:passo(),behavior:'smooth'});});
+    function passo(){var c=fx.children[0];return c?c.getBoundingClientRect().width+18:320;}
+    function ir(d){norm();if(d<0&&x<passo())x+=metade;alvo=(alvo===null?x:alvo)+d*passo();}
+    document.getElementById('hSegAnt').addEventListener('click',function(){ir(-1);});
+    document.getElementById('hSegProx').addEventListener('click',function(){ir(1);});
     function setSeg(p){rodando=!p;segPausa.innerHTML=p?'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>':'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';segPausa.setAttribute('aria-label',p?'Continuar':'Pausar');}
     segPausa.addEventListener('click',function(){setSeg(rodando);});
-    if(reduz)setSeg(true);
     requestAnimationFrame(laco);
   }
 })();
@@ -2472,7 +2542,7 @@ html,body{overflow-x:clip}
 (function(){
   var WA='https://wa.me/5541991998738?text=';
   var V={
-    grupo:{rot:'GRUPO',path:'/',titulo:'Grupo SAX | CRM com IA e marketing para o seu negócio',desc:'Grupo SAX: SAX Agência para anunciar pelo WhatsApp, SAX CRM para organizar clientes e vendas e SAX IA para criar agentes de inteligência artificial para o seu negócio.',cta:['Fale com a gente',WA+encodeURIComponent('Oi! Vi o site do Grupo SAX e quero conversar.')],duv:'#g-duvidas',sec:[['#g-plataforma','Plataforma'],['#g-crm','CRM'],['#g-segmentos','Segmentos'],['#g-duvidas','Dúvidas']]},
+    grupo:{rot:'GRUPO',path:'/',titulo:'Grupo SAX | CRM com IA e marketing para o seu negócio',desc:'Grupo SAX: SAX Agência para anunciar pelo WhatsApp, SAX CRM para organizar clientes e vendas e SAX IA para criar agentes de inteligência artificial para o seu negócio.',cta:['Fale com a gente',WA+encodeURIComponent('Oi! Vi o site do Grupo SAX e quero conversar.')],duv:'#g-duvidas',sec:[['#g-plataforma','Plataforma'],['#g-whatsapp','WhatsApp'],['#g-crm','CRM'],['#g-segmentos','Segmentos'],['#g-duvidas','Dúvidas']]},
     agencia:{rot:'AGÊNCIA',path:'/agencia/',titulo:'SAX Agência | Gestor de tráfego pelo WhatsApp',desc:'SAX Agência é o gestor de tráfego que trabalha pelo WhatsApp. Você manda um áudio e a campanha de Meta Ads sai pronta, por menos do que custa uma agência.',cta:['Chamar no WhatsApp',WA+encodeURIComponent('Oi! Vi o site da SAX Agência e quero entender como funciona.')],duv:'#ag-duvidas',sec:[['#ag-preco','Preço'],['#ag-como','Como funciona'],['#ag-confirmo','Segurança'],['#ag-para-quem','Para quem é'],['#ag-duvidas','Dúvidas']]},
     crm:{rot:'CRM',path:'/crm/',titulo:'SAX CRM | O CRM que fala a língua do seu negócio',desc:'CRM para imobiliária, loja de veículos, odontologia, clínica terapêutica, barbearia, estética, restaurante, empresas de serviço e e-commerce, com WhatsApp, Instagram, agenda e financeiro.',cta:['Criar conta','https://app.gruposax.com.br/cadastro'],duv:'#duvidas',sec:[['#segmentos','Segmentos'],['#whatsapp','WhatsApp'],['#instagram','Instagram'],['#automacao','Automações'],['#site','Site próprio'],['#planos','Planos'],['#duvidas','Dúvidas']]},
     ia:{rot:'IA',path:'/ia/',titulo:'SAX IA | Agentes e modelos de linguagem para o seu negócio',desc:'SAX IA cria agentes de inteligência artificial e modelos de linguagem ajustados ao seu negócio: atendimento no WhatsApp, qualificação de clientes, agendamento e automação da rotina.',cta:['Quero um agente',WA+encodeURIComponent('Oi! Vi o site da SAX IA e quero entender como um agente de IA pode ajudar no meu negócio.')],duv:'#ia-duvidas',sec:[['#ia-agentes','Agentes'],['#ia-como','Como funciona'],['#ia-seguranca','Segurança'],['#ia-duvidas','Dúvidas']]}
