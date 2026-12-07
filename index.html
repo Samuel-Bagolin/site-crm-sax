@@ -432,34 +432,9 @@ html{scroll-padding-top:84px}
 
 /* botões */
 #v-grupo .h-btn{min-height:52px;font-weight:600;box-shadow:none!important}
-#v-grupo .h-btn.lar{background:var(--roxo);color:#fff}
-#v-grupo .h-btn.lar:hover{background:#5b0fc4;transform:none}
-#v-grupo .h-btn.lar:active{transform:scale(.98)}
-#v-grupo .h-btn.vaz{color:var(--tinta);background:var(--claro)}
-#v-grupo .h-btn.vaz:hover{background:#ebe9ef;box-shadow:none}
 #v-grupo .h-btn.wz{color:#062b16}
 
 /* herói branco */
-#v-grupo .h-heroi{color:var(--tinta);background:#fff;padding-top:clamp(64px,9vw,128px)}
-#v-grupo .h-heroi::before{display:none}
-#v-grupo .h-estrela{filter:none;opacity:.9}
-#v-grupo .h-heroi h1{font-size:clamp(40px,6.4vw,96px);letter-spacing:-.05em;line-height:.98}
-#v-grupo .h-heroi h1 em{background:linear-gradient(90deg,#4a03a2,#8a3dff 55%,#ff7a00);-webkit-background-clip:text;background-clip:text}
-#v-grupo .h-heroi-sub{color:var(--cinza);font-size:clamp(17px,1.7vw,22px);max-width:700px}
-#v-grupo .h-player{background:var(--claro);border:1px solid var(--fio);box-shadow:0 60px 120px -60px rgba(23,17,42,.35);backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:32px;padding:14px}
-#v-grupo .h-abas button{background:#fff;box-shadow:inset 0 0 0 1px var(--fio)}
-#v-grupo .h-abas button[aria-selected=true]{background:var(--tinta);color:#fff;box-shadow:none}
-#v-grupo .h-abas button[aria-selected=true] svg{color:#ffb878}
-#v-grupo .h-ctrl button{background:#fff;box-shadow:inset 0 0 0 1px var(--fio)}
-#v-grupo .h-tela{border-radius:20px}
-#v-grupo .h-leg>div{color:var(--tinta)}
-#v-grupo .h-leg p{color:var(--cinza)}
-#v-grupo .h-leg a{color:var(--roxo)}
-#v-grupo .h-clientes{padding-bottom:clamp(64px,8vw,104px)}
-#v-grupo .h-clientes h2{font-size:clamp(24px,2.8vw,36px);color:var(--tinta)}
-#v-grupo .h-cli{box-shadow:none;border:1px solid var(--fio);border-radius:24px}
-#v-grupo .h-cli:hover{box-shadow:0 20px 40px -24px rgba(23,17,42,.3)}
-#v-grupo .h-curva{display:none}
 
 /* barra fixa do produto, embaixo do topo (como a "Muse Charm | botão" da Meta) */
 #v-grupo .h-subbar{position:sticky;top:70px;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-top:1px solid var(--fio);border-bottom:1px solid var(--fio)}
@@ -470,7 +445,6 @@ html{scroll-padding-top:84px}
 html{scroll-padding-top:150px}
 
 /* plataforma: painéis de tela cheia que se cobrem ao rolar */
-#v-grupo .h-plat{background:#fff;padding-top:clamp(72px,9vw,120px);padding-bottom:0}
 #v-grupo .h-plat-grade{grid-template-columns:minmax(0,1fr);gap:0}
 #v-grupo .h-plat-grade>nav{top:134px;z-index:8;margin-inline:calc(50% - 50vw);padding:10px max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad)));background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 #v-grupo .h-plat-nav{flex-direction:row;overflow-x:auto;scrollbar-width:none;justify-content:center;background:none;margin:0;padding:0}
@@ -485,36 +459,25 @@ html{scroll-padding-top:150px}
 #v-grupo .h-vis{border-radius:24px}
 
 /* juntar ferramentas: faixa clara arredondada, como o "Com tecnologia do Muse" */
-#v-grupo .h-unir{background:#fff;color:var(--tinta);padding-block:clamp(72px,9vw,120px)}
-#v-grupo .h-unir .s-wrap{position:relative;border-radius:40px;padding:clamp(56px,7vw,96px) clamp(20px,4vw,64px);background:radial-gradient(600px 300px at 15% 0%,rgba(255,184,120,.45),transparent 70%),radial-gradient(700px 360px at 90% 100%,rgba(138,61,255,.28),transparent 70%),linear-gradient(160deg,#f6efff,#eaf2ff 60%,#fff4ea);max-width:calc(var(--s-max) - 2 * var(--s-pad));margin-inline:max(var(--s-pad),calc((100% - var(--s-max))/2 + var(--s-pad)))}
-#v-grupo .h-unir h2{font-size:clamp(30px,4.2vw,58px);letter-spacing:-.04em;max-width:960px}
-#v-grupo .h-unir h2 em{color:var(--roxo)}
-#v-grupo .h-unir p{color:var(--cinza)}
-#v-grupo .h-unir small{color:#8a8494}
-#v-grupo .h-doc{background:rgba(255,255,255,.6);border-color:rgba(23,17,42,.08);box-shadow:0 30px 60px -30px rgba(74,3,162,.35),inset 0 1px 0 #fff}
-#v-grupo .h-doc-sep{background:rgba(23,17,42,.15)}
-#v-grupo .h-doc-ponto{background:var(--tinta)}
 
 /* WhatsApp: foto grande de um lado, título e blocos cinza do outro (como o "Pequeno e poderoso") */
-#v-grupo .h-wz{background:#fff}
 #v-grupo .h-wz-grade{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
 #v-grupo .h-wz-grade>div:first-child{order:2}
 #v-grupo .h-wz-foto{order:1;border-radius:36px;box-shadow:none;max-width:none}
 #v-grupo .h-wz .h-cab h2{font-size:clamp(34px,4.4vw,60px)}
 #v-grupo .h-wz .h-cab h2 em{background:linear-gradient(90deg,#0f9d58,#25d366);-webkit-background-clip:text;background-clip:text;color:transparent}
 #v-grupo .h-wz-lista{grid-template-columns:1fr 1fr;gap:12px}
-#v-grupo .h-wz-lista li{padding:22px 20px;border-radius:24px;background:var(--claro)}
+#v-grupo .h-wz-lista li{padding:22px 20px;border-radius:24px;background:#fff;box-shadow:0 1px 0 #d3eedc,0 0 0 1px #e3f3e8}
 #v-grupo .h-wz-lista li::before{position:static;display:block;width:30px;height:30px;margin-bottom:14px;background-size:16px}
 #v-grupo .h-wz-lista b{font-size:16px;line-height:1.3;margin-bottom:6px}
 #v-grupo .h-wz-lista span{font-size:14.5px;line-height:1.45}
 
 /* módulos do CRM: título preso à esquerda e cartões coloridos rolando para o lado */
-#v-grupo .h-crm{background:#fff;border-top:0;overflow:hidden}
 #v-grupo .h-car{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 #v-grupo .h-car .h-cab{margin-bottom:0;position:sticky;top:160px}
 #v-grupo .h-car .h-cab h2{font-size:clamp(32px,3.4vw,48px)}
 #v-grupo .h-car-bts{display:flex;gap:10px;margin-top:28px}
-#v-grupo .h-car-bts button{width:46px;height:46px;border-radius:50%;border:1px solid #cfcad6;background:#fff;color:var(--tinta);cursor:pointer;display:grid;place-items:center;transition:background .2s,opacity .2s}
+#v-grupo .h-car-bts button{width:46px;height:46px;border-radius:50%;border:1px solid #d6c8ec;background:#fff;color:var(--tinta);cursor:pointer;display:grid;place-items:center;transition:background .2s,opacity .2s}
 #v-grupo .h-car-bts button:hover{background:var(--claro)}
 #v-grupo .h-car-bts button:disabled{opacity:.35;cursor:default}
 #v-grupo .h-car-bts svg{width:18px;height:18px}
@@ -540,32 +503,21 @@ html{scroll-padding-top:150px}
 #v-grupo .h-mais{margin-top:clamp(40px,5vw,64px);padding-top:28px;border-top:1px solid var(--fio)}
 
 /* segmentos: fundo branco, imagens arredondadas e legenda embaixo */
-#v-grupo .h-segs{color:var(--tinta);background:#fff;padding-top:0}
-#v-grupo .h-segs .h-cab h2{color:inherit}
 #v-grupo .h-seg{background:none;box-shadow:none;border-radius:0;overflow:visible;flex-basis:clamp(270px,30vw,420px)}
 #v-grupo .h-seg:hover{transform:none}
-#v-grupo .h-seg img{border-radius:28px;transition:transform .5s cubic-bezier(.2,.7,.2,1);box-shadow:0 0 0 1px var(--fio)}
+#v-grupo .h-seg img{border-radius:28px;transition:transform .5s cubic-bezier(.2,.7,.2,1);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
 #v-grupo .h-seg:hover img{transform:scale(1.02)}
 #v-grupo .h-seg div{border-top:0;padding:16px 4px 0}
 #v-grupo .h-seg b{font:600 clamp(19px,1.6vw,22px)/1.2 "Inter Tight",system-ui,sans-serif;letter-spacing:-.02em}
 #v-grupo .h-seg b::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:10px;vertical-align:2px}
-#v-grupo .h-seg-ctrl button{border:1px solid #cfcad6;color:var(--tinta)}
-#v-grupo .h-seg-ctrl button:hover{background:var(--claro)}
-#v-grupo .h-outro{background:var(--claro);border:0;border-radius:32px}
-#v-grupo .h-outro p{color:var(--cinza)}
-#v-grupo .h-outro b{font-family:"Inter Tight",system-ui,sans-serif;letter-spacing:-.03em}
 
 /* dúvidas */
-#v-grupo .h-duv{background:#fff;border-top:1px solid var(--fio)}
 #v-grupo .h-faq details{border-bottom:1px solid var(--fio)}
 #v-grupo .h-faq summary{font:600 clamp(17px,1.6vw,21px)/1.3 "Inter Tight",system-ui,sans-serif;letter-spacing:-.02em;padding:26px 0}
 #v-grupo .h-faq summary::after{background:var(--claro);color:var(--tinta)}
 #v-grupo .h-faq details[open] summary::after{background:var(--tinta)}
 
 /* chamada final dentro de um bloco arredondado */
-#v-grupo .h-fim{background:#fff;padding:0 0 clamp(56px,7vw,96px)}
-#v-grupo .h-fim .s-wrap{background:radial-gradient(500px 300px at 90% 0%,#ffb35c,transparent 70%),var(--laranja);border-radius:40px;padding-inline:clamp(24px,5vw,72px);max-width:calc(var(--s-max) - 2 * var(--s-pad));margin-inline:max(var(--s-pad),calc((100% - var(--s-max))/2 + var(--s-pad)));overflow:hidden}
-#v-grupo .h-fim h2{letter-spacing:-.045em}
 
 @media (max-width:1100px){
   #v-grupo .h-plat-nav{justify-content:flex-start}
@@ -586,9 +538,22 @@ html{scroll-padding-top:150px}
   #v-grupo .h-wz-lista{grid-template-columns:1fr}
   #v-grupo .h-mod{flex-basis:78%}
   #v-grupo .h-seg{flex-basis:78vw}
-  #v-grupo .h-unir .s-wrap,#v-grupo .h-fim .s-wrap{border-radius:28px}
   html{scroll-padding-top:140px}
 }
+
+
+/* cores das seções de volta (pedido do Samuel): herói roxo, papel, faixa roxa, verde, lilás, segmentos roxos e chamada laranja */
+#v-grupo .h-plat-grade>nav{background:rgba(246,242,236,.92)}
+#v-grupo .h-plat-nav a{background:#fff}
+#v-grupo .h-segs .h-seg b{color:#fff}
+#v-grupo .h-segs .h-seg span{color:rgba(255,255,255,.72)}
+#v-grupo .h-duv .h-faq summary::after{background:#fff}
+#v-grupo .h-heroi h1{letter-spacing:-.05em}
+#v-grupo .h-clientes p.h-case-sub{max-width:640px;margin:16px auto 0;color:rgba(255,255,255,.8);font-size:clamp(16px,1.5vw,19px)}
+#v-grupo .h-clientes li{display:flex;flex-direction:column;align-items:center;gap:12px}
+#v-grupo .h-case-tag{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:8px 12px;border-radius:999px}
+#v-grupo .h-segs .h-cab h2 em{background:none;color:var(--laranja)}
+#v-grupo .h-case-tag i{width:7px;height:7px;border-radius:50%;background:var(--laranja)}
 
 /* ===== cada solução (estilos originais, valendo só dentro da sua área) ===== */
 #v-agencia{color-scheme:dark;
@@ -1626,10 +1591,11 @@ html,body{overflow-x:clip}
   </div>
 
   <div class="h-clientes s-wrap">
-    <h2 class="rv">Empresas de segmentos diferentes já crescem com o SAX.</h2>
+    <h2 class="rv">Nossos cases: segmentos diferentes, o mesmo SAX.</h2>
+    <p class="h-case-sub rv">Uma imobiliária e uma doceria usam o SAX no dia a dia. A prova de que empresas de segmentos bem diferentes funcionam na SAX.</p>
     <ul>
-      <li class="rv"><a class="h-cli" href="https://www.akgimoveis.com.br/" target="_blank" rel="noopener" aria-label="AKG Imóveis, imobiliária"><img src="/assets/clientes/akg.webp" width="454" height="278" alt="AKG Imóveis" loading="lazy" decoding="async"></a></li>
-      <li class="rv"><a class="h-cli" href="https://opudimperfeito.online/" target="_blank" rel="noopener" aria-label="O Pudim Perfeito, doceria"><img src="/assets/clientes/pudim.webp" width="286" height="180" alt="O Pudim Perfeito" loading="lazy" decoding="async"></a></li>
+      <li class="rv"><a class="h-cli" href="https://www.akgimoveis.com.br/" target="_blank" rel="noopener" aria-label="AKG Imóveis, imobiliária"><img src="/assets/clientes/akg.webp" width="454" height="278" alt="AKG Imóveis" loading="lazy" decoding="async"></a><span class="h-case-tag"><i></i>Case · Imobiliária</span></li>
+      <li class="rv"><a class="h-cli" href="https://opudimperfeito.online/" target="_blank" rel="noopener" aria-label="O Pudim Perfeito, doceria"><img src="/assets/clientes/pudim.webp" width="286" height="180" alt="O Pudim Perfeito" loading="lazy" decoding="async"></a><span class="h-case-tag"><i></i>Case · Doceria</span></li>
     </ul>
   </div>
   <div class="h-curva" aria-hidden="true"></div>
@@ -1919,7 +1885,7 @@ html,body{overflow-x:clip}
   function topos(){var h=window.innerHeight;pain.forEach(function(c){var t=Math.min(196,h-c.offsetHeight);c.style.setProperty('--topo',t+'px');});}
   window.addEventListener('resize',topos);window.addEventListener('load',topos);topos();
   /* ===== texto que acende ao rolar ===== */
-  var acende=[].slice.call(document.querySelectorAll('#v-grupo .h-plat .h-cab h2,#v-grupo .h-plat .h-cab p,#v-grupo .h-wz .h-cab h2,#v-grupo .h-wz .h-cab p,#v-grupo .h-crm .h-cab h2,#v-grupo .h-crm .h-cab p,#v-grupo .h-segs .h-cab h2,#v-grupo .h-segs .h-cab p,#v-grupo .h-duv .h-cab h2,#v-grupo .h-clientes h2'));
+  var acende=[].slice.call(document.querySelectorAll('#v-grupo .h-plat .h-cab h2,#v-grupo .h-plat .h-cab p,#v-grupo .h-wz .h-cab h2,#v-grupo .h-wz .h-cab p,#v-grupo .h-crm .h-cab h2,#v-grupo .h-crm .h-cab p,#v-grupo .h-duv .h-cab h2'));
   acende.forEach(function(el){el.classList.add('lr');});
   var rq3=0;function luz(){rq3=0;var h=window.innerHeight;acende.forEach(function(el){var r=el.getBoundingClientRect();var p=Math.min(1,Math.max(0,(h*.92-r.top)/(h*.42)));el.style.setProperty('--p',p.toFixed(3));});}
   window.addEventListener('scroll',function(){if(!rq3)rq3=requestAnimationFrame(luz);},{passive:true});window.addEventListener('resize',luz);luz();
