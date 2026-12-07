@@ -416,6 +416,180 @@ html{scroll-padding-top:84px}
   #v-grupo .h-outro .h-btn{width:100%}
 }
 
+
+/* ===== visual novo da home (dez/2026, no jeito da página do Muse Charm da Meta): branco, títulos grandes e limpos,
+   barra fixa do produto, painéis de tela cheia que se cobrem ao rolar, carrossel com título preso e texto que acende ao rolar ===== */
+#v-grupo{--cinza:#5f5a69;--claro:#f5f5f7;--fio:#e8e6ec}
+:where(#v-grupo) :where(h1,h2,h3,h4){font-family:"Inter Tight",system-ui,sans-serif;font-weight:700;letter-spacing:-.04em}
+#v-grupo .h-cab h2,#v-grupo .h-heroi h1,#v-grupo .h-fim h2{font-weight:700}
+#v-grupo .h-cab h2{font-size:clamp(36px,5.4vw,72px);line-height:1.02}
+#v-grupo .h-cab p{font-size:clamp(17px,1.6vw,21px);line-height:1.5}
+#v-grupo .h-cab h2 em{background:linear-gradient(90deg,#4a03a2,#8a3dff 55%,#ff7a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.js #v-grupo .rv{filter:none}
+/* texto que acende ao rolar (cinza claro vira tinta) */
+#v-grupo .lr{color:color-mix(in srgb,var(--tinta) calc(var(--p,1) * 100%),#cdc8d4)!important}
+#v-grupo p.lr{color:color-mix(in srgb,var(--cinza) calc(var(--p,1) * 100%),#d6d2dc)!important}
+
+/* botões */
+#v-grupo .h-btn{min-height:52px;font-weight:600;box-shadow:none!important}
+#v-grupo .h-btn.lar{background:var(--roxo);color:#fff}
+#v-grupo .h-btn.lar:hover{background:#5b0fc4;transform:none}
+#v-grupo .h-btn.lar:active{transform:scale(.98)}
+#v-grupo .h-btn.vaz{color:var(--tinta);background:var(--claro)}
+#v-grupo .h-btn.vaz:hover{background:#ebe9ef;box-shadow:none}
+#v-grupo .h-btn.wz{color:#062b16}
+
+/* herói branco */
+#v-grupo .h-heroi{color:var(--tinta);background:#fff;padding-top:clamp(64px,9vw,128px)}
+#v-grupo .h-heroi::before{display:none}
+#v-grupo .h-estrela{filter:none;opacity:.9}
+#v-grupo .h-heroi h1{font-size:clamp(40px,6.4vw,96px);letter-spacing:-.05em;line-height:.98}
+#v-grupo .h-heroi h1 em{background:linear-gradient(90deg,#4a03a2,#8a3dff 55%,#ff7a00);-webkit-background-clip:text;background-clip:text}
+#v-grupo .h-heroi-sub{color:var(--cinza);font-size:clamp(17px,1.7vw,22px);max-width:700px}
+#v-grupo .h-player{background:var(--claro);border:1px solid var(--fio);box-shadow:0 60px 120px -60px rgba(23,17,42,.35);backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:32px;padding:14px}
+#v-grupo .h-abas button{background:#fff;box-shadow:inset 0 0 0 1px var(--fio)}
+#v-grupo .h-abas button[aria-selected=true]{background:var(--tinta);color:#fff;box-shadow:none}
+#v-grupo .h-abas button[aria-selected=true] svg{color:#ffb878}
+#v-grupo .h-ctrl button{background:#fff;box-shadow:inset 0 0 0 1px var(--fio)}
+#v-grupo .h-tela{border-radius:20px}
+#v-grupo .h-leg>div{color:var(--tinta)}
+#v-grupo .h-leg p{color:var(--cinza)}
+#v-grupo .h-leg a{color:var(--roxo)}
+#v-grupo .h-clientes{padding-bottom:clamp(64px,8vw,104px)}
+#v-grupo .h-clientes h2{font-size:clamp(24px,2.8vw,36px);color:var(--tinta)}
+#v-grupo .h-cli{box-shadow:none;border:1px solid var(--fio);border-radius:24px}
+#v-grupo .h-cli:hover{box-shadow:0 20px 40px -24px rgba(23,17,42,.3)}
+#v-grupo .h-curva{display:none}
+
+/* barra fixa do produto, embaixo do topo (como a "Muse Charm | botão" da Meta) */
+#v-grupo .h-subbar{position:sticky;top:70px;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-top:1px solid var(--fio);border-bottom:1px solid var(--fio)}
+#v-grupo .h-subbar .s-wrap{display:flex;align-items:center;gap:16px;height:64px}
+#v-grupo .h-subbar b{font:700 clamp(19px,1.8vw,24px)/1 "Inter Tight",system-ui,sans-serif;letter-spacing:-.03em;margin-right:auto}
+#v-grupo .h-subbar .h-link{font-size:15px;font-weight:600}
+#v-grupo .h-subbar .h-btn{min-height:42px;padding:0 20px;font-size:15px}
+html{scroll-padding-top:150px}
+
+/* plataforma: painéis de tela cheia que se cobrem ao rolar */
+#v-grupo .h-plat{background:#fff;padding-top:clamp(72px,9vw,120px);padding-bottom:0}
+#v-grupo .h-plat-grade{grid-template-columns:minmax(0,1fr);gap:0}
+#v-grupo .h-plat-grade>nav{top:134px;z-index:8;margin-inline:calc(50% - 50vw);padding:10px max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad)));background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+#v-grupo .h-plat-nav{flex-direction:row;overflow-x:auto;scrollbar-width:none;justify-content:center;background:none;margin:0;padding:0}
+#v-grupo .h-plat-nav::-webkit-scrollbar{display:none}
+#v-grupo .h-plat-nav a{flex:none;padding:10px 16px;background:var(--claro);color:var(--cinza)}
+#v-grupo .h-plat-nav a.on{background:var(--tinta);color:#fff;box-shadow:none}
+#v-grupo .h-plat-nav a.on i{background:var(--laranja)}
+#v-grupo .h-pilha{gap:0;margin-inline:calc(50% - 50vw)}
+#v-grupo .h-cartao{top:var(--topo,196px);border-radius:0;min-height:calc(100vh - 196px);padding:clamp(28px,5vh,64px) max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad)));box-shadow:none;align-content:center}
+#v-grupo .h-cartao h3{font-size:clamp(32px,3.6vw,56px);letter-spacing:-.04em;line-height:1.02}
+#v-grupo .h-cartao p.l{font-size:clamp(16px,1.3vw,19px)}
+#v-grupo .h-vis{border-radius:24px}
+
+/* juntar ferramentas: faixa clara arredondada, como o "Com tecnologia do Muse" */
+#v-grupo .h-unir{background:#fff;color:var(--tinta);padding-block:clamp(72px,9vw,120px)}
+#v-grupo .h-unir .s-wrap{position:relative;border-radius:40px;padding:clamp(56px,7vw,96px) clamp(20px,4vw,64px);background:radial-gradient(600px 300px at 15% 0%,rgba(255,184,120,.45),transparent 70%),radial-gradient(700px 360px at 90% 100%,rgba(138,61,255,.28),transparent 70%),linear-gradient(160deg,#f6efff,#eaf2ff 60%,#fff4ea);max-width:calc(var(--s-max) - 2 * var(--s-pad));margin-inline:max(var(--s-pad),calc((100% - var(--s-max))/2 + var(--s-pad)))}
+#v-grupo .h-unir h2{font-size:clamp(30px,4.2vw,58px);letter-spacing:-.04em;max-width:960px}
+#v-grupo .h-unir h2 em{color:var(--roxo)}
+#v-grupo .h-unir p{color:var(--cinza)}
+#v-grupo .h-unir small{color:#8a8494}
+#v-grupo .h-doc{background:rgba(255,255,255,.6);border-color:rgba(23,17,42,.08);box-shadow:0 30px 60px -30px rgba(74,3,162,.35),inset 0 1px 0 #fff}
+#v-grupo .h-doc-sep{background:rgba(23,17,42,.15)}
+#v-grupo .h-doc-ponto{background:var(--tinta)}
+
+/* WhatsApp: foto grande de um lado, título e blocos cinza do outro (como o "Pequeno e poderoso") */
+#v-grupo .h-wz{background:#fff}
+#v-grupo .h-wz-grade{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+#v-grupo .h-wz-grade>div:first-child{order:2}
+#v-grupo .h-wz-foto{order:1;border-radius:36px;box-shadow:none;max-width:none}
+#v-grupo .h-wz .h-cab h2{font-size:clamp(34px,4.4vw,60px)}
+#v-grupo .h-wz .h-cab h2 em{background:linear-gradient(90deg,#0f9d58,#25d366);-webkit-background-clip:text;background-clip:text;color:transparent}
+#v-grupo .h-wz-lista{grid-template-columns:1fr 1fr;gap:12px}
+#v-grupo .h-wz-lista li{padding:22px 20px;border-radius:24px;background:var(--claro)}
+#v-grupo .h-wz-lista li::before{position:static;display:block;width:30px;height:30px;margin-bottom:14px;background-size:16px}
+#v-grupo .h-wz-lista b{font-size:16px;line-height:1.3;margin-bottom:6px}
+#v-grupo .h-wz-lista span{font-size:14.5px;line-height:1.45}
+
+/* módulos do CRM: título preso à esquerda e cartões coloridos rolando para o lado */
+#v-grupo .h-crm{background:#fff;border-top:0;overflow:hidden}
+#v-grupo .h-car{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+#v-grupo .h-car .h-cab{margin-bottom:0;position:sticky;top:160px}
+#v-grupo .h-car .h-cab h2{font-size:clamp(32px,3.4vw,48px)}
+#v-grupo .h-car-bts{display:flex;gap:10px;margin-top:28px}
+#v-grupo .h-car-bts button{width:46px;height:46px;border-radius:50%;border:1px solid #cfcad6;background:#fff;color:var(--tinta);cursor:pointer;display:grid;place-items:center;transition:background .2s,opacity .2s}
+#v-grupo .h-car-bts button:hover{background:var(--claro)}
+#v-grupo .h-car-bts button:disabled{opacity:.35;cursor:default}
+#v-grupo .h-car-bts svg{width:18px;height:18px}
+#v-grupo .h-crm .h-grade{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:calc(-1 * max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad))));padding-right:max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad)));scroll-padding-left:0}
+#v-grupo .h-crm .h-grade::-webkit-scrollbar{display:none}
+#v-grupo .h-mod{flex:0 0 clamp(250px,26vw,330px);scroll-snap-align:start;padding:0;background:none;box-shadow:none;border-radius:0;overflow:visible}
+#v-grupo .h-mod::after{display:none}
+#v-grupo .h-mod:hover{transform:none;box-shadow:none;background:none}
+#v-grupo .h-mod .ic{width:100%;height:auto;aspect-ratio:4/5;border-radius:32px;margin-bottom:18px;background:var(--cm,#4a03a2);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+#v-grupo .h-mod:hover .ic{transform:scale(1.02)}
+#v-grupo .h-mod .ic svg{width:34%;height:auto;stroke-width:1.6}
+#v-grupo .h-mod:nth-child(1){--cm:linear-gradient(160deg,#6a14e0,#4a03a2)}
+#v-grupo .h-mod:nth-child(2){--cm:linear-gradient(160deg,#2fd673,#0f9d58)}
+#v-grupo .h-mod:nth-child(3){--cm:linear-gradient(160deg,#ff9a3c,#ff6a00)}
+#v-grupo .h-mod:nth-child(4){--cm:linear-gradient(160deg,#3d7bff,#1e4fd6)}
+#v-grupo .h-mod:nth-child(5){--cm:linear-gradient(160deg,#ff4f7a,#e0245e)}
+#v-grupo .h-mod:nth-child(6){--cm:linear-gradient(160deg,#ffcb2f,#f5a300)}
+#v-grupo .h-mod:nth-child(7){--cm:linear-gradient(160deg,#27c4c0,#0f8a87)}
+#v-grupo .h-mod:nth-child(8){--cm:linear-gradient(160deg,#9b5cff,#6a14e0)}
+#v-grupo .h-mod:nth-child(9){--cm:linear-gradient(160deg,#2b2537,#17112a)}
+#v-grupo .h-mod h3{font-size:clamp(20px,1.7vw,24px);letter-spacing:-.03em;padding-right:8px}
+#v-grupo .h-mod p{font-size:15.5px;padding-right:8px}
+#v-grupo .h-mais{margin-top:clamp(40px,5vw,64px);padding-top:28px;border-top:1px solid var(--fio)}
+
+/* segmentos: fundo branco, imagens arredondadas e legenda embaixo */
+#v-grupo .h-segs{color:var(--tinta);background:#fff;padding-top:0}
+#v-grupo .h-segs .h-cab h2{color:inherit}
+#v-grupo .h-seg{background:none;box-shadow:none;border-radius:0;overflow:visible;flex-basis:clamp(270px,30vw,420px)}
+#v-grupo .h-seg:hover{transform:none}
+#v-grupo .h-seg img{border-radius:28px;transition:transform .5s cubic-bezier(.2,.7,.2,1);box-shadow:0 0 0 1px var(--fio)}
+#v-grupo .h-seg:hover img{transform:scale(1.02)}
+#v-grupo .h-seg div{border-top:0;padding:16px 4px 0}
+#v-grupo .h-seg b{font:600 clamp(19px,1.6vw,22px)/1.2 "Inter Tight",system-ui,sans-serif;letter-spacing:-.02em}
+#v-grupo .h-seg b::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:10px;vertical-align:2px}
+#v-grupo .h-seg-ctrl button{border:1px solid #cfcad6;color:var(--tinta)}
+#v-grupo .h-seg-ctrl button:hover{background:var(--claro)}
+#v-grupo .h-outro{background:var(--claro);border:0;border-radius:32px}
+#v-grupo .h-outro p{color:var(--cinza)}
+#v-grupo .h-outro b{font-family:"Inter Tight",system-ui,sans-serif;letter-spacing:-.03em}
+
+/* dúvidas */
+#v-grupo .h-duv{background:#fff;border-top:1px solid var(--fio)}
+#v-grupo .h-faq details{border-bottom:1px solid var(--fio)}
+#v-grupo .h-faq summary{font:600 clamp(17px,1.6vw,21px)/1.3 "Inter Tight",system-ui,sans-serif;letter-spacing:-.02em;padding:26px 0}
+#v-grupo .h-faq summary::after{background:var(--claro);color:var(--tinta)}
+#v-grupo .h-faq details[open] summary::after{background:var(--tinta)}
+
+/* chamada final dentro de um bloco arredondado */
+#v-grupo .h-fim{background:#fff;padding:0 0 clamp(56px,7vw,96px)}
+#v-grupo .h-fim .s-wrap{background:radial-gradient(500px 300px at 90% 0%,#ffb35c,transparent 70%),var(--laranja);border-radius:40px;padding-inline:clamp(24px,5vw,72px);max-width:calc(var(--s-max) - 2 * var(--s-pad));margin-inline:max(var(--s-pad),calc((100% - var(--s-max))/2 + var(--s-pad)));overflow:hidden}
+#v-grupo .h-fim h2{letter-spacing:-.045em}
+
+@media (max-width:1100px){
+  #v-grupo .h-plat-nav{justify-content:flex-start}
+}
+@media (max-width:900px){
+  #v-grupo .h-cartao{min-height:0;top:auto}
+  #v-grupo .h-wz-grade{grid-template-columns:minmax(0,1fr)}
+  #v-grupo .h-wz-grade>div:first-child{order:1}
+  #v-grupo .h-wz-foto{order:2}
+  #v-grupo .h-car{grid-template-columns:minmax(0,1fr)}
+  #v-grupo .h-car .h-cab{position:static}
+  #v-grupo .h-car-bts{margin-top:20px}
+}
+@media (max-width:620px){
+  #v-grupo .h-subbar .s-wrap{height:56px}
+  #v-grupo .h-subbar .h-link{display:none}
+  #v-grupo .h-plat-grade>nav{top:126px}
+  #v-grupo .h-wz-lista{grid-template-columns:1fr}
+  #v-grupo .h-mod{flex-basis:78%}
+  #v-grupo .h-seg{flex-basis:78vw}
+  #v-grupo .h-unir .s-wrap,#v-grupo .h-fim .s-wrap{border-radius:28px}
+  html{scroll-padding-top:140px}
+}
+
 /* ===== cada solução (estilos originais, valendo só dentro da sua área) ===== */
 #v-agencia{color-scheme:dark;
   --noite:#140634; --noite-2:#1E0A4A; --noite-3:#2A1261;
@@ -1461,6 +1635,8 @@ html,body{overflow-x:clip}
   <div class="h-curva" aria-hidden="true"></div>
 </section>
 
+<div class="h-subbar"><div class="s-wrap"><b>SAX CRM</b><a class="h-link" href="/crm/#planos">Ver os planos</a><a class="h-btn lar" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20ver%20uma%20demonstra%C3%A7%C3%A3o%20do%20SAX%20CRM." target="_blank" rel="noopener">Pedir demonstração</a></div></div>
+
 <section class="h-sec h-plat" id="g-plataforma">
   <div class="s-wrap">
     <div class="h-cab meio rv">
@@ -1568,11 +1744,13 @@ html,body{overflow-x:clip}
 
 <section class="h-sec h-crm" id="g-crm">
   <div class="s-wrap">
+   <div class="h-car">
     <div class="h-cab rv">
       <h2>Cada módulo conversa com <em>os outros</em>.</h2>
       <p>O que a venda registra, o projeto, o financeiro e o suporte já enxergam. Ninguém precisa perguntar duas vezes para o cliente.</p>
+      <div class="h-car-bts"><button type="button" id="hCarAnt" aria-label="Voltar" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" id="hCarProx" aria-label="Avançar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div>
     </div>
-    <div class="h-grade">
+    <div class="h-grade" id="hCar">
       <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/></svg></span><h3>Leads e negócios</h3><p>Caixa de leads, rodízio, funis por produto ou canal e quadro com arrastar e soltar.</p></div>
       <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span><h3>Conversas</h3><p>WhatsApp, Instagram Direct e Messenger com setores, fluxos e SLA de atendimento.</p></div>
       <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"/></svg></span><h3>Propostas e contratos</h3><p>Proposta em página, aceite online, link de pagamento e contrato para assinar.</p></div>
@@ -1582,6 +1760,7 @@ html,body{overflow-x:clip}
       <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v4a2 2 0 0 0 0 4v4H4v-4a2 2 0 0 0 0-4Z"/></svg></span><h3>Tickets e chat da equipe</h3><p>Chamados com prazo por prioridade e um chat interno com canais e chamadas.</p></div>
       <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9v9Z"/><path d="M14 3a7 7 0 0 1 7 7h-7Z"/></svg></span><h3>Relatórios e metas</h3><p>Gráficos que você monta e arruma, metas comerciais e de Customer Success.</p></div>
       <div class="h-mod rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5a2.5 2.5 0 0 0 0 5H20"/></svg></span><h3>Processos</h3><p>Páginas de procedimento com tarefas que caem na agenda de quem faz.</p></div>
+    </div>
     </div>
     <div class="h-mais rv"><p>E ainda: e-mail pelo Gmail, importação de planilha com desfazer, perfis de acesso, verificação em duas etapas e ferramentas de LGPD.</p><a class="h-btn esc" href="/crm/#planos">Ver os planos do CRM</a></div>
   </div>
@@ -1728,9 +1907,31 @@ html,body{overflow-x:clip}
       function empilha(){rq2=0;var largo=window.innerWidth>900;
         cartoes.forEach(function(c,i){var prox=cartoes[i+1];if(!largo||!prox){c.style.transform='';c.style.filter='';return;}
           var r=c.getBoundingClientRect(),n=prox.getBoundingClientRect();var a=Math.min(1,Math.max(0,(r.bottom-n.top)/r.height));
-          c.style.transform='scale('+(1-.06*a).toFixed(3)+')';c.style.filter='brightness('+(1-.35*a).toFixed(3)+')';});}
+          c.style.filter='brightness('+(1-.35*a).toFixed(3)+')';});}
       window.addEventListener('scroll',function(){if(!rq2)rq2=requestAnimationFrame(empilha);},{passive:true});window.addEventListener('resize',empilha);empilha();
     }
+  }
+
+
+
+  /* painel mais alto que a tela: prende mais acima para o fim (botões) aparecer antes do próximo cobrir */
+  var pain=[].slice.call(document.querySelectorAll('#hPilha .h-cartao'));
+  function topos(){var h=window.innerHeight;pain.forEach(function(c){var t=Math.min(196,h-c.offsetHeight);c.style.setProperty('--topo',t+'px');});}
+  window.addEventListener('resize',topos);window.addEventListener('load',topos);topos();
+  /* ===== texto que acende ao rolar ===== */
+  var acende=[].slice.call(document.querySelectorAll('#v-grupo .h-plat .h-cab h2,#v-grupo .h-plat .h-cab p,#v-grupo .h-wz .h-cab h2,#v-grupo .h-wz .h-cab p,#v-grupo .h-crm .h-cab h2,#v-grupo .h-crm .h-cab p,#v-grupo .h-segs .h-cab h2,#v-grupo .h-segs .h-cab p,#v-grupo .h-duv .h-cab h2,#v-grupo .h-clientes h2'));
+  acende.forEach(function(el){el.classList.add('lr');});
+  var rq3=0;function luz(){rq3=0;var h=window.innerHeight;acende.forEach(function(el){var r=el.getBoundingClientRect();var p=Math.min(1,Math.max(0,(h*.92-r.top)/(h*.42)));el.style.setProperty('--p',p.toFixed(3));});}
+  window.addEventListener('scroll',function(){if(!rq3)rq3=requestAnimationFrame(luz);},{passive:true});window.addEventListener('resize',luz);luz();
+
+  /* ===== carrossel dos módulos ===== */
+  var car=document.getElementById('hCar'),cA=document.getElementById('hCarAnt'),cP=document.getElementById('hCarProx');
+  if(car&&cA&&cP){
+    function cPasso(){var c=car.children[0];return c?c.getBoundingClientRect().width+18:320;}
+    function cEstado(){cA.disabled=car.scrollLeft<4;cP.disabled=car.scrollLeft+car.clientWidth>=car.scrollWidth-4;}
+    cA.addEventListener('click',function(){car.scrollBy({left:-cPasso(),behavior:'smooth'});});
+    cP.addEventListener('click',function(){car.scrollBy({left:cPasso(),behavior:'smooth'});});
+    car.addEventListener('scroll',cEstado,{passive:true});window.addEventListener('resize',cEstado);cEstado();
   }
 
   /* ===== dock no jeito do Mac: os ícones crescem perto do mouse ===== */
