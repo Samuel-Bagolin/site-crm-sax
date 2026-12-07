@@ -436,24 +436,18 @@ html{scroll-padding-top:84px}
 
 /* herói branco */
 
-/* barra fixa do produto, embaixo do topo (como a "Muse Charm | botão" da Meta) */
-#v-grupo .h-subbar{position:sticky;top:70px;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-top:1px solid var(--fio);border-bottom:1px solid var(--fio)}
-#v-grupo .h-subbar .s-wrap{display:flex;align-items:center;gap:16px;height:64px}
-#v-grupo .h-subbar b{font:700 clamp(19px,1.8vw,24px)/1 "Inter Tight",system-ui,sans-serif;letter-spacing:-.03em;margin-right:auto}
-#v-grupo .h-subbar .h-link{font-size:15px;font-weight:600}
-#v-grupo .h-subbar .h-btn{min-height:42px;padding:0 20px;font-size:15px}
-html{scroll-padding-top:150px}
+html{scroll-padding-top:130px}
 
 /* plataforma: painéis de tela cheia que se cobrem ao rolar */
 #v-grupo .h-plat-grade{grid-template-columns:minmax(0,1fr);gap:0}
-#v-grupo .h-plat-grade>nav{top:134px;z-index:8;margin-inline:calc(50% - 50vw);padding:10px max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad)));background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+#v-grupo .h-plat-grade>nav{top:70px;z-index:8;margin-inline:calc(50% - 50vw);padding:10px max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad)));background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 #v-grupo .h-plat-nav{flex-direction:row;overflow-x:auto;scrollbar-width:none;justify-content:center;background:none;margin:0;padding:0}
 #v-grupo .h-plat-nav::-webkit-scrollbar{display:none}
 #v-grupo .h-plat-nav a{flex:none;padding:10px 16px;background:var(--claro);color:var(--cinza)}
 #v-grupo .h-plat-nav a.on{background:var(--tinta);color:#fff;box-shadow:none}
 #v-grupo .h-plat-nav a.on i{background:var(--laranja)}
 #v-grupo .h-pilha{gap:0;margin-inline:calc(50% - 50vw)}
-#v-grupo .h-cartao{top:var(--topo,196px);border-radius:0;min-height:calc(100vh - 196px);padding:clamp(28px,5vh,64px) max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad)));box-shadow:none;align-content:center}
+#v-grupo .h-cartao{top:var(--topo,132px);border-radius:0;min-height:calc(100vh - 132px);padding:clamp(28px,5vh,64px) max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad)));box-shadow:none;align-content:center}
 #v-grupo .h-cartao h3{font-size:clamp(32px,3.6vw,56px);letter-spacing:-.04em;line-height:1.02}
 #v-grupo .h-cartao p.l{font-size:clamp(16px,1.3vw,19px)}
 #v-grupo .h-vis{border-radius:24px}
@@ -532,24 +526,25 @@ html{scroll-padding-top:150px}
   #v-grupo .h-car-bts{margin-top:20px}
 }
 @media (max-width:620px){
-  #v-grupo .h-subbar .s-wrap{height:56px}
-  #v-grupo .h-subbar .h-link{display:none}
-  #v-grupo .h-plat-grade>nav{top:126px}
+  #v-grupo .h-plat-grade>nav{top:70px}
   #v-grupo .h-wz-lista{grid-template-columns:1fr}
   #v-grupo .h-mod{flex-basis:78%}
   #v-grupo .h-seg{flex-basis:78vw}
-  html{scroll-padding-top:140px}
+  html{scroll-padding-top:120px}
 }
 
 
 /* cores das seções de volta (pedido do Samuel): herói roxo, papel, faixa roxa, verde, lilás, segmentos roxos e chamada laranja */
+#v-grupo .h-plat{padding-top:clamp(8px,2vw,24px);padding-bottom:0}
 #v-grupo .h-plat-grade>nav{background:rgba(246,242,236,.92)}
 #v-grupo .h-plat-nav a{background:#fff}
 #v-grupo .h-segs .h-seg b{color:#fff}
 #v-grupo .h-segs .h-seg span{color:rgba(255,255,255,.72)}
 #v-grupo .h-duv .h-faq summary::after{background:#fff}
 #v-grupo .h-heroi h1{letter-spacing:-.05em}
-#v-grupo .h-clientes p.h-case-sub{max-width:640px;margin:16px auto 0;color:rgba(255,255,255,.8);font-size:clamp(16px,1.5vw,19px)}
+#v-grupo .h-clientes h2{font-size:clamp(32px,4.4vw,60px);max-width:980px}
+#v-grupo .h-clientes p.h-case-sub{max-width:760px;margin:20px auto 0;color:rgba(255,255,255,.85);font-size:clamp(18px,1.9vw,24px)}
+#v-grupo .h-cli{width:300px;height:150px}
 #v-grupo .h-clientes li{display:flex;flex-direction:column;align-items:center;gap:12px}
 #v-grupo .h-case-tag{display:inline-flex;align-items:center;gap:8px;font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:8px 12px;border-radius:999px}
 #v-grupo .h-segs .h-cab h2 em{background:none;color:var(--laranja)}
@@ -1591,17 +1586,16 @@ html,body{overflow-x:clip}
   </div>
 
   <div class="h-clientes s-wrap">
-    <h2 class="rv">Nossos cases: segmentos diferentes, o mesmo SAX.</h2>
-    <p class="h-case-sub rv">Uma imobiliária e uma doceria usam o SAX no dia a dia. A prova de que empresas de segmentos bem diferentes funcionam na SAX.</p>
+    <h2 class="rv">Nossos cases: segmentos diferentes, usando o mesmo sistema.</h2>
+    <p class="h-case-sub rv">Uma imobiliária e uma doceria usam a SAX no dia a dia. A prova de que empresas de segmentos bem diferentes funcionam na SAX.</p>
     <ul>
-      <li class="rv"><a class="h-cli" href="https://www.akgimoveis.com.br/" target="_blank" rel="noopener" aria-label="AKG Imóveis, imobiliária"><img src="/assets/clientes/akg.webp" width="454" height="278" alt="AKG Imóveis" loading="lazy" decoding="async"></a><span class="h-case-tag"><i></i>Case · Imobiliária</span></li>
-      <li class="rv"><a class="h-cli" href="https://opudimperfeito.online/" target="_blank" rel="noopener" aria-label="O Pudim Perfeito, doceria"><img src="/assets/clientes/pudim.webp" width="286" height="180" alt="O Pudim Perfeito" loading="lazy" decoding="async"></a><span class="h-case-tag"><i></i>Case · Doceria</span></li>
+      <li class="rv"><a class="h-cli" href="https://www.akgimoveis.com.br/" target="_blank" rel="noopener" aria-label="AKG Imóveis, imobiliária"><img src="/assets/clientes/akg.webp" width="454" height="278" alt="AKG Imóveis" loading="lazy" decoding="async"></a></li>
+      <li class="rv"><a class="h-cli" href="https://opudimperfeito.online/" target="_blank" rel="noopener" aria-label="O Pudim Perfeito, doceria"><img src="/assets/clientes/pudim.webp" width="286" height="180" alt="O Pudim Perfeito" loading="lazy" decoding="async"></a></li>
     </ul>
   </div>
   <div class="h-curva" aria-hidden="true"></div>
 </section>
 
-<div class="h-subbar"><div class="s-wrap"><b>SAX CRM</b><a class="h-link" href="/crm/#planos">Ver os planos</a><a class="h-btn lar" href="https://wa.me/5541991998738?text=Oi%21%20Quero%20ver%20uma%20demonstra%C3%A7%C3%A3o%20do%20SAX%20CRM." target="_blank" rel="noopener">Pedir demonstração</a></div></div>
 
 <section class="h-sec h-plat" id="g-plataforma">
   <div class="s-wrap">
@@ -1882,7 +1876,7 @@ html,body{overflow-x:clip}
 
   /* painel mais alto que a tela: prende mais acima para o fim (botões) aparecer antes do próximo cobrir */
   var pain=[].slice.call(document.querySelectorAll('#hPilha .h-cartao'));
-  function topos(){var h=window.innerHeight;pain.forEach(function(c){var t=Math.min(196,h-c.offsetHeight);c.style.setProperty('--topo',t+'px');});}
+  function topos(){var h=window.innerHeight;pain.forEach(function(c){var t=Math.min(132,h-c.offsetHeight);c.style.setProperty('--topo',t+'px');});}
   window.addEventListener('resize',topos);window.addEventListener('load',topos);topos();
   /* ===== texto que acende ao rolar ===== */
   var acende=[].slice.call(document.querySelectorAll('#v-grupo .h-plat .h-cab h2,#v-grupo .h-plat .h-cab p,#v-grupo .h-wz .h-cab h2,#v-grupo .h-wz .h-cab p,#v-grupo .h-crm .h-cab h2,#v-grupo .h-crm .h-cab p,#v-grupo .h-duv .h-cab h2'));
