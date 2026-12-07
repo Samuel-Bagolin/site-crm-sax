@@ -475,7 +475,7 @@ html{scroll-padding-top:130px}
 #v-grupo .h-car-bts button:hover{background:var(--claro)}
 #v-grupo .h-car-bts button:disabled{opacity:.35;cursor:default}
 #v-grupo .h-car-bts svg{width:18px;height:18px}
-#v-grupo .h-crm .h-grade{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:calc(-1 * max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad))));padding-right:max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad)));scroll-padding-left:0}
+#v-grupo .h-crm .h-grade{cursor:grab;user-select:none;-webkit-user-select:none;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:calc(-1 * max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad))));padding-right:max(var(--s-pad),calc((100vw - var(--s-max))/2 + var(--s-pad)));scroll-padding-left:0}
 #v-grupo .h-crm .h-grade::-webkit-scrollbar{display:none}
 #v-grupo .h-mod{flex:0 0 clamp(250px,26vw,330px);scroll-snap-align:start;padding:0;background:none;box-shadow:none;border-radius:0;overflow:visible}
 #v-grupo .h-mod::after{display:none}
@@ -1892,6 +1892,21 @@ html,body{overflow-x:clip}
     cA.addEventListener('click',function(){car.scrollBy({left:-cPasso(),behavior:'smooth'});});
     cP.addEventListener('click',function(){car.scrollBy({left:cPasso(),behavior:'smooth'});});
     car.addEventListener('scroll',cEstado,{passive:true});window.addEventListener('resize',cEstado);cEstado();
+    /* passa sozinho: um módulo a cada 2,6 s, volta ao começo no fim; para com o mouse em cima, no toque ou fora da tela */
+    var cSobre=false,cVis=false,cToque=0;
+    car.addEventListener('mouseenter',function(){cSobre=true;});car.addEventListener('mouseleave',function(){cSobre=false;});
+    car.addEventListener('touchstart',function(){cToque=Date.now();},{passive:true});
+    [cA,cP].forEach(function(b){b.addEventListener('click',function(){cToque=Date.now();});});
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){cVis=es[0].isIntersecting;},{threshold:.3}).observe(car);}else cVis=true;
+    setInterval(function(){if(!cVis||cSobre||document.hidden||Date.now()-cToque<6000)return;
+      if(car.scrollLeft+car.clientWidth>=car.scrollWidth-4)car.scrollTo({left:0,behavior:'smooth'});else car.scrollBy({left:cPasso(),behavior:'smooth'});},2600);
+    /* arrastar com o mouse */
+    var cArr=false,cX=0,cS=0,cMov=false;
+    car.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button!==0)return;cArr=true;cMov=false;cX=e.clientX;cS=car.scrollLeft;car.style.scrollSnapType='none';car.style.cursor='grabbing';});
+    window.addEventListener('pointermove',function(e){if(!cArr)return;var d=e.clientX-cX;if(Math.abs(d)>4)cMov=true;car.scrollLeft=cS-d;});
+    window.addEventListener('pointerup',function(){if(!cArr)return;cArr=false;car.style.scrollSnapType='';car.style.cursor='';cToque=Date.now();});
+    car.addEventListener('click',function(e){if(cMov){e.preventDefault();e.stopPropagation();cMov=false;}},true);
+    car.addEventListener('dragstart',function(e){e.preventDefault();});
   }
 
   /* ===== dock no jeito do Mac: os ícones crescem perto do mouse ===== */
