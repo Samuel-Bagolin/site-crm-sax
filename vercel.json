@@ -1,8 +1,24 @@
 {
   "trailingSlash": true,
   "rewrites": [
-    { "source": "/agencia/", "destination": "/index.html" },
-    { "source": "/crm/", "destination": "/index.html" },
-    { "source": "/ia/", "destination": "/index.html" }
+    {
+      "source": "/agencia/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/crm/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ia/",
+      "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/crm-para-ecommerce/",
+      "destination": "/sistema-assistencia-tecnica/",
+      "permanent": true
+    }
   ]
 }
